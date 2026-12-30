@@ -130,13 +130,13 @@
 - **TASK-038 数据引用说明**：`/data/citation-policy/`（`scripts/pages/data-citation-policy.js`）：如何引用数据（Dataset/Data Point/Calculator 示例）、如何链接具体页面（canonical URL 表）、如何引用游戏版本、Verified vs Community Reported 区分与引用措辞、如何报告数据错误、如何申请数据集使用；FAQ 6 条。
 - **TASK-040 一致的站点实体描述**：`GardenHorizons.org is an independent Garden Horizons game data, calculator, and strategy resource for Roblox players.` 已统一出现在首页 `index.html` footer、About、Calculator、`/data/` 及所有生成页 footer/JSON-LD `about`；不冒充官方 Wiki/开发者/官方背书。
 - **TASK-041 About / Editorial / Data Policy**：`/about/`（`scripts/pages/about.js`）：About GardenHorizons.org、Data Verification Policy、Editorial Policy、Correction Policy、Source Policy、Game Version Policy、更新流程与 Feedback；FAQ 6 条。
-- **补充交付（英文旧页与多语言页接入）**：`/`, `/codes/`, `/updates/`, `/stock/`, `/secrets/`, `/adminabuse/`, `/feedback/` 及 `/ph/*`、`/vn/*` 全部 18 个多语言页面现由 `scripts/lib/legacy-pages.js` + `scripts/pages/legacy.js` / `localized.js` 从 `data/*.json`（含新增 `data/codes.json`、`data/sources.json` 的 `legacy-site-content`）统一生成；新增 `assets/copy-code.js` 复用复制交互，去掉手写页面里的实时库存/自动更新/未核实日期与“官方”宣称，保留 YouTube 嵌入、5 分钟计时器、Formspree 表单与 FAQ；统一输出 Direct Answer、canonical、hreflang（en/tl/vi/x-default）、本地化导航与页脚，并补充 6 项集成测试（共 31 项通过）与本地抓取监控 40/40 通过。
+- **补充交付（英文旧页与多语言页接入）**：`/`, `/codes/`, `/updates/`, `/stock/`, `/secrets/`, `/adminabuse/`, `/feedback/` 及 `/ph/*`、`/vn/*` 全部 18 个多语言页面现由 `scripts/lib/legacy-pages.js` + `scripts/pages/legacy.js` / `localized.js` 从 `data/*.json`（含新增 `data/codes.json`、`data/sources.json` 的 `legacy-site-content`）统一生成；新增 `assets/copy-code.js` 复用复制交互，去掉手写页面里的实时库存/自动更新/未核实日期与“官方”宣称，保留 YouTube 嵌入、5 分钟计时器、Formspree 表单与 FAQ；统一输出 Direct Answer、canonical、hreflang（en/tl/vi/x-default）、本地化导航与页脚，并补充 7 项集成测试（共 32 项通过）与本地抓取监控 40/40 通过；`llms.txt` 与 `llms-full.txt` 现由 `scripts/lib/llms.js` 在构建时从 `data/*.json` 生成，不再保留手写旧宣称。
 
 ### Sprint 5
 
 - **TASK-034 固定 ChatGPT Prompt Benchmark**：`docs/ai-prompt-benchmark.md` 固定 GH-001 ~ GH-020 共 20 条 Prompt 与目标页面（逐字按清单），记录运行频率与需记录的模型/搜索模式/日期字段。
-- **TASK-035 Benchmark 结果数据库（进行中）**：`docs/benchmark-results.csv` 已按清单建立 14 列字段模板（Prompt ID / Prompt / Test Date / AI Platform / Model / Search Mode / GardenHorizons Mentioned / GardenHorizons URL Cited / Cited Page / Competitor Mentioned / Competitor URL / Answer Accuracy / Missing Content / Test Notes）；尚无真实 ChatGPT 运行记录。
-- **TASK-036 AI 回答反向补内容工作流（进行中）**：8 步每周流程已写入 `docs/ai-prompt-benchmark.md`；等待 TASK-035 首次真实测试结果填写内容缺口并转为具体任务。
+- **TASK-035 Benchmark 结果数据库（暂缓）**：`docs/benchmark-results.csv` 已按清单建立 14 列字段模板（Prompt ID / Prompt / Test Date / AI Platform / Model / Search Mode / GardenHorizons Mentioned / GardenHorizons URL Cited / Cited Page / Competitor Mentioned / Competitor URL / Answer Accuracy / Missing Content / Test Notes）；尚无真实 ChatGPT 运行记录，用户决定暂缓，不编造数据。
+- **TASK-036 AI 回答反向补内容工作流（暂缓）**：8 步每周流程已写入 `docs/ai-prompt-benchmark.md`；依赖 TASK-035 真实结果，用户决定暂缓。
 - **TASK-039 社区数据引用追踪（进行中）**：`docs/external-reference-tracking.md` + `docs/external-references.csv`（平台 / URL / 引用页面或 API / 是否署名 / 引用数据版本 / 状态标签是否保留 / 备注）；当前无真实外部引用记录，不编造。
 
 ---

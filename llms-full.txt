@@ -1,627 +1,233 @@
-# Garden Horizons - Complete Guide
+# Garden Horizons — Complete Data Reference
+
+> GardenHorizons.org is an independent Garden Horizons game data, calculator, and strategy resource for Roblox players.
+
+This document is generated from the unified dataset in `/data/*.json`. It is an independent fan resource, not an official source, and is not affiliated with, endorsed by, or sponsored by Roblox Corporation or the game developers.
+
+## Site Status
+- Data schema version: 1.0
+- Data version: 2026-12-30
+- Game version: Not recorded
+- Last verified: Not recorded
+- Data status: Community Reported
+- Game version notes: No game version has been recorded yet.
+- Note: No in-game verification has been recorded yet.
+- Note: All numeric game data is community-reported from the Fandom Wiki.
+
+## Core Pages
+- [Home](https://gardenhorizons.org/): Independent fan resource overview, data status, and links to tools and datasets.
+- [Crop Value Calculator](https://gardenhorizons.org/calculator/): Estimated crop value using base value, weight, growth stage, color variant, and mutation multipliers.
+- [Plant Database](https://gardenhorizons.org/plants/): Searchable plant table with base value, base weight, seed cost, rarity, growth stages, and verification fields.
+- [Seed Database](https://gardenhorizons.org/seeds/): Seed costs and acquisition sources from the unified dataset.
+- [Best Crops](https://gardenhorizons.org/best-crops/): Rankings for beginners, budget, profit, sell value, and mutation conditions.
+- [Profit Ranking](https://gardenhorizons.org/best-crops-for-profit/): Seed payback and profit-per-harvest calculations from the unified dataset.
+- [Mutation Database](https://gardenhorizons.org/mutations/): All documented mutations with multipliers, triggers, combinations, incompatibilities, and verification status.
+- [Weather Database](https://gardenhorizons.org/weather/): Weather types and their community-reported mutation mappings.
+- [Mutation Stacking Guide](https://gardenhorizons.org/guides/mutation-stacking/): Stacking assumptions, conflicting community reports, combination rules, and test status.
+- [Money Making Guide](https://gardenhorizons.org/guides/make-money-fast/): Farming strategies calculated from the unified dataset and labeled with verification status.
+- [Codes Archive](https://gardenhorizons.org/codes/): Active and expired code records with verification labels and source notes.
+- [Updates & Roadmap](https://gardenhorizons.org/updates/): Reported update timeline, unconfirmed roadmap items, and recorded data changes.
+- [Shop Stock](https://gardenhorizons.org/stock/): Reported 5-minute restock cycle, embedded third-party YouTube stream, and weather planning data.
+- [Secrets & Easter Eggs](https://gardenhorizons.org/secrets/): Community-reported hidden locations, devices, and messages with explicit unverified labels.
+- [Admin Abuse Status](https://gardenhorizons.org/adminabuse/): Event date status, unconfirmed schedule, and TBA timezone table.
+- [Game Data Dataset](https://gardenhorizons.org/data/): Dataset overview, downloads, data cards, API rules, and license/usage policy.
+- [Data Changelog](https://gardenhorizons.org/data/changelog/): Recorded changes to the unified dataset.
+- [Testing Evidence](https://gardenhorizons.org/data/testing/): Pending in-game verification tests and required evidence standards.
+- [Verification Status](https://gardenhorizons.org/data/verification/): Status definitions, test queue, and source policy.
+- [Citation Policy](https://gardenhorizons.org/data/citation-policy/): How to cite datasets, pages, and game versions; how to report errors.
+- [About & Policies](https://gardenhorizons.org/about/): Editorial, correction, source, and game-version policies.
+- [Feedback](https://gardenhorizons.org/feedback/): Report bugs, corrections, or feature requests; data corrections require evidence.
+
+## Localized Pages
+### Filipino (/ph/)
+- [Home (Filipino (/ph/))](https://gardenhorizons.org/ph/): Localized variant of /
+- [Crop Value Calculator](https://gardenhorizons.org/ph/calculator/): Localized variant of /calculator/
+- [Codes Archive](https://gardenhorizons.org/ph/codes/): Localized variant of /codes/
+- [Feedback](https://gardenhorizons.org/ph/feedback/): Localized variant of /feedback/
+- [Mutation Database](https://gardenhorizons.org/ph/mutations/): Localized variant of /mutations/
+- [Secrets & Easter Eggs](https://gardenhorizons.org/ph/secrets/): Localized variant of /secrets/
+- [Shop Stock](https://gardenhorizons.org/ph/stock/): Localized variant of /stock/
+- [Updates & Roadmap](https://gardenhorizons.org/ph/updates/): Localized variant of /updates/
+- [Admin Abuse Status](https://gardenhorizons.org/ph/adminabuse/): Localized variant of /adminabuse/
+### Vietnamese (/vn/)
+- [Home (Vietnamese (/vn/))](https://gardenhorizons.org/vn/): Localized variant of /
+- [Crop Value Calculator](https://gardenhorizons.org/vn/calculator/): Localized variant of /calculator/
+- [Codes Archive](https://gardenhorizons.org/vn/codes/): Localized variant of /codes/
+- [Feedback](https://gardenhorizons.org/vn/feedback/): Localized variant of /feedback/
+- [Mutation Database](https://gardenhorizons.org/vn/mutations/): Localized variant of /mutations/
+- [Secrets & Easter Eggs](https://gardenhorizons.org/vn/secrets/): Localized variant of /secrets/
+- [Shop Stock](https://gardenhorizons.org/vn/stock/): Localized variant of /stock/
+- [Updates & Roadmap](https://gardenhorizons.org/vn/updates/): Localized variant of /updates/
+- [Admin Abuse Status](https://gardenhorizons.org/vn/adminabuse/): Localized variant of /adminabuse/
+
+## Calculator Notes
+- Inputs: base value, base weight, growth stage multiplier, color variant multiplier, and mutation multipliers.
+- Mutation stacking calculation basis: assumed_additive.
+- Mutation stacking rule (Conflicting): When more than one mutation is selected, the calculator adds the individual multipliers together (for example Foggy 1.25 + Soaked 1.2 = 2.45). A single mutation applies its own multiplier directly. This preserves the legacy calculator behaviour.
+- Stacking note: Community sources disagree on whether multiple mutations add or multiply.
+- Stacking note: No in-game test evidence is recorded yet; see data/verification-records.json.
+- Stacking note: Calculator results using two or more mutations are labelled as unverified estimates.
+- See `/calculator/` and `/guides/mutation-stacking/` for the full formula display, assumptions, and warnings.
+
+## Growth Stages
+| ID | Name | Value multiplier | Status |
+| --- | --- | --- | --- |
+| unripe | Unripe | 1× | Community Reported |
+| ripened | Ripened | 2× | Community Reported |
+| lush | Lush | 3× | Community Reported |
+
+## Color Variants
+| ID | Name | Value multiplier | Status |
+| --- | --- | --- | --- |
+| none | None | 1× | Community Reported |
+| silver | Silver | 2× | Community Reported |
+| gold | Gold | 5× | Community Reported |
+
+## Weather
+| Weather | Mutations | Growth effect | Status |
+| --- | --- | --- | --- |
+| Sunny | — | Not recorded | Community Reported |
+| Fog | Foggy | Not recorded | Community Reported |
+| Rain | Soaked, Flooded | Not recorded | Community Reported |
+| Snowstorm | Chilled, Snowy | Not recorded | Community Reported |
+| Sandstorm | Sandy | Not recorded | Community Reported |
+| Storm | Shocked | Not recorded | Community Reported |
+| Starfall | Starstruck | Not recorded | Community Reported |
+
+## Plants
+| ID | Plant | Rarity | Base value | Base weight | Seed cost | Grow time (seconds) | Acquisition | Harvest type | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| carrot | Carrot | Common | 30 | 0.07 | 20 | 60 | Seed Shop | Not recorded | Community Reported |
+| corn | Corn | Common | 15 | 0.18 | 100 | 120 | Seed Shop | Not recorded | Community Reported |
+| dandelion | Dandelion | Common | 45 | 0.03 | Not recorded | 90 | Gardener Pack | Not recorded | Community Reported |
+| sunpetal | Sunpetal | Common | 60 | 0.04 | Not recorded | 100 | Dawn Pack | Not recorded | Community Reported |
+| onion | Onion | Uncommon | 220 | 0.13 | 200 | 180 | Seed Shop | Not recorded | Community Reported |
+| strawberry | Strawberry | Uncommon | 32 | 0.02 | 800 | 150 | Seed Shop | Not recorded | Community Reported |
+| mushroom | Mushroom | Uncommon | 40 | 0.03 | 1500 | 200 | Seed Shop | Not recorded | Community Reported |
+| bellpepper | Bell Pepper | Uncommon | 50 | 0.14 | Not recorded | 160 | Gardener Pack | Not recorded | Community Reported |
+| goldenberry | Goldenberry | Uncommon | 55 | 0.02 | Not recorded | 140 | Dawn Pack | Not recorded | Community Reported |
+| beetroot | Beetroot | Rare | 3750 | 0.09 | 2500 | 300 | Seed Shop | Not recorded | Community Reported |
+| tomato | Tomato | Rare | 60 | 0.15 | 4000 | 250 | Seed Shop | Not recorded | Community Reported |
+| apple | Apple | Rare | 270 | 0.17 | 7000 | 400 | Seed Shop | Not recorded | Community Reported |
+| rose | Rose | Rare | 320 | 0.04 | 10000 | 350 | Seed Shop | Not recorded | Community Reported |
+| amberpine | Amberpine | Rare | 400 | 0.08 | Not recorded | 380 | Dawn Pack | Not recorded | Community Reported |
+| birch | Birch | Rare | 500 | 0.06 | Not recorded | 420 | Gardener Pack | Not recorded | Community Reported |
+| wheat | Wheat | Epic | 7200 | 0.03 | 12000 | 600 | Seed Shop | Not recorded | Community Reported |
+| banana | Banana | Epic | 750 | 0.15 | 30000 | 500 | Seed Shop | Not recorded | Community Reported |
+| plum | Plum | Epic | 1000 | 0.07 | 60000 | 700 | Seed Shop | Not recorded | Community Reported |
+| potato | Potato | Epic | 1500 | 0.17 | 100000 | 800 | Seed Shop | Not recorded | Community Reported |
+| orange | Orange | Epic | 1000 | 0.21 | Not recorded | 650 | Gardener Pack | Not recorded | Community Reported |
+| emberwood | Emberwood | Epic | 2200 | 0.15 | Not recorded | 750 | Dawn Pack | Not recorded | Community Reported |
+| cabbage | Cabbage | Legendary | 60000 | 1.1 | 150000 | 1200 | Seed Shop | Not recorded | Community Reported |
+| cherry | Cherry | Legendary | 8000 | 0.01 | 1000000 | 1500 | Seed Shop | Not recorded | Community Reported |
+| olive | Olive | Legendary | 10000 | 0.06 | Not recorded | 900 | Gardener Pack | Not recorded | Community Reported |
+| dawnfruit | Dawn Fruit | Special | 600 | 0.06 | Not recorded | 450 | Codes | Not recorded | Community Reported |
+| dawnblossom | Dawn Blossom | Special | 12000 | 0.12 | Not recorded | 1000 | Dawn Pack | Not recorded | Community Reported |
+
+## Mutations
+| ID | Mutation | Multiplier | Type | Trigger | Source weather | Stacking rule | Incompatible | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| foggy | Foggy | 1.25× | weather | Fog event | fog | unknown | — | Community Reported |
+| soaked | Soaked | 1.2× | weather | Rain event | rain | unknown | Flooded | Community Reported |
+| flooded | Flooded | 1.75× | weather | Rain event | rain | unknown | Soaked | Community Reported |
+| chilled | Chilled | 1.5× | weather | Snowstorm | snowstorm | unknown | Snowy | Community Reported |
+| snowy | Snowy | 2× | weather | Snowstorm | snowstorm | unknown | Chilled | Community Reported |
+| sandy | Sandy | 2.5× | weather | Sandstorm | sandstorm | unknown | — | Community Reported |
+| shocked | Shocked | 4.5× | weather | Storm event | storm | unknown | — | Community Reported |
+| starstruck | Starstruck | 6.5× | weather | Starfall event | starfall | unknown | — | Community Reported |
+| mossy | Mossy | 3.5× | combo | Foggy + Chilled | None | unknown | — | Community Reported |
+| muddy | Muddy | 5× | combo | Sandy + (Flooded or Soaked) | None | unknown | — | Community Reported |
+| frostbit | Frostbit | 3.5× | combo | Soaked + Snowy | None | unknown | — | Community Reported |
+| tidal | Tidal | 2× | admin | Admin-applied | None | unknown | — | Community Reported |
+| galactic | Galactic | 5× | admin | Admin-applied | None | unknown | — | Community Reported |
+| nova | Nova | 6.5× | admin | Admin-applied | None | unknown | — | Community Reported |
+| meteoric | Meteoric | 10× | admin | Admin-applied | None | unknown | — | Community Reported |
+| salad | Salad | 20× | admin | Admin-applied | None | unknown | — | Community Reported |
+| banned | Banned | 20× | admin | Admin-applied | None | unknown | — | Community Reported |
+
+## Mutation Combinations
+| ID | Result | Type | Inputs | Requires one of | Tested | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| mossy | Mossy | combine | Foggy, Chilled | — | No | Community Reported |
+| muddy | Muddy | combine | Sandy | Flooded, Soaked | No | Community Reported |
+| frostbit | Frostbit | combine | Soaked, Snowy | — | No | Community Reported |
+| flooded+soaked | — | incompatible | Flooded, Soaked | — | No | Community Reported |
+| chilled+snowy | — | incompatible | Chilled, Snowy | — | No | Community Reported |
+
+## Codes
+
+### Active
+| Code | Status | Reward | Description | Added | Expired | Verification | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MONSTER | active | 5× Royal Seed Pack | Get 5 Royal Seed Packs | 2026-03-14 | Not recorded | Community Reported | Active status is carried over from the legacy Codes page. It has not been re-checked in-game and may have expired. |
+
+### Expired
+| Code | Status | Reward | Description | Added | Expired | Verification | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CONSOLE | expired | 2× Royal Seed Pack, 2,500 Shillings | Not recorded | Not recorded | March 2026 | Community Reported | None recorded |
+| 358 | expired | 10,000 Shillings | Not recorded | Not recorded | March 2026 | Conflicting | The legacy Secrets page reported 2,000 Shillings for code 358, while the legacy Codes page reported 10,000 Shillings. The reward is conflicting. |
+| ADMIN | expired | 15,000 Shillings | Not recorded | Not recorded | March 2026 | Community Reported | None recorded |
+| RELEASE | expired | 600 Shillings | 15× Carrot Seeds, 3× Corn Seeds | Not recorded | 2026-03-03 | Community Reported | None recorded |
+| DAWN | expired | 1× Dawnfruit Seed | Required joining Dawn Digital Roblox Group | Not recorded | 2026-03-03 | Community Reported | None recorded |
+| THANKYOU | expired | Premium Seed Packs | 1× Premium Dawn Pack, 2× Dawn Packs, 1× Super Sprinkler | Not recorded | 2026-03-03 | Community Reported | None recorded |
+| DAWNFRUIT | expired | 1× Dawnfruit Seed | Required joining Dawn Digital Roblox Group | Not recorded | 2026-03-03 | Community Reported | None recorded |
+| LIVE | expired | 1× Dawnblossom Seed | Special event reward | Not recorded | 2026-02-22 | Community Reported | None recorded |
+| GIFT | expired | Sprinkler Bundle | 1× Cabbage Seed, 3× Sprinklers (Super, Turbo, Basic) | Not recorded | 2026-02-28 | Community Reported | None recorded |
+
+## Verification Records
+| Record | Test type | Plant | Result | Game version | Tested at | Evidence | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| test-001 | weight_formula | Carrot | pending | Not recorded | Not recorded | Not recorded | Planned: compare in-game sell value at base weight and at least one non-base weight. |
+| test-002 | ripeness_multiplier | Carrot | pending | Not recorded | Not recorded | Not recorded | Planned: record sell value at Unripe, Ripened, and Lush stages. |
+| test-003 | color_variant_multiplier | Carrot | pending | Not recorded | Not recorded | Not recorded | Planned: record sell value for None, Silver, and Gold variants. |
+| test-004 | single_mutation | Carrot | pending | Not recorded | Not recorded | Not recorded | Planned: record sell value with one mutation applied. |
+| test-005 | mutation_stacking | Carrot | pending | Not recorded | Not recorded | Not recorded | Planned: record sell value with two known mutations on the same crop to determine whether stacking is additive or multiplicative. |
+| test-006 | combo_mutation | Carrot | pending | Not recorded | Not recorded | Not recorded | Planned: verify combo mutation results and multipliers. |
+| test-007 | plant_base_value | Carrot | pending | Not recorded | Not recorded | Not recorded | Planned: record base sell value of Carrot at default weight. |
+| test-008 | plant_base_weight | Carrot | pending | Not recorded | Not recorded | Not recorded | Planned: record default weight and displayed weight precision. |
+| test-009 | plant_seed_cost | Carrot | pending | Not recorded | Not recorded | Not recorded | Planned: record Bill's Seed Shop price. |
+| test-010 | plant_harvest_type | Carrot | pending | Not recorded | Not recorded | Not recorded | Planned: confirm whether the plant can be harvested more than once. |
+
+## Game Versions
+- Current recorded version: Not recorded
+- Notes: No game version has been recorded yet.
+- No game versions are recorded.
+
+## Data Changelog
+### 2026-12-30 — Unified game data source created from legacy calculator data
+- Game version: Not recorded
+- Verification date: Not recorded
+- Summary: All 26 plants, 17 mutations, 3 growth stages, 3 color variants, and 7 weather entries previously hardcoded in calculator/calculator-data.js were moved into /data/*.json. Numeric values are unchanged and marked Community Reported because their only source is the Fandom Wiki.
+- Sources: Garden Horizons Wiki (Fandom)
+- Change — Data source: Hardcoded in calculator/calculator-data.js -> Single source in /data/*.json consumed by the calculator and generated pages. Verification: No in-game verification performed.
+- Change — Verification status: Unlabelled legacy values -> community_reported. Verification: Every value traces to the Fandom Wiki only; none is marked Verified.
+- Change — Mutation stacking rule: Calculator added mutation multipliers, while other page copy described multiplicative stacking -> Marked conflicting; calculator keeps additive calculation labelled as an unverified assumption. Verification: No in-game test recorded yet (test-005 pending).
+- Added plants: Carrot, Corn, Dandelion, Sunpetal, Onion, Strawberry, Mushroom, Bell Pepper, Goldenberry, Beetroot, Tomato, Apple, Rose, Amberpine, Birch, Wheat, Banana, Plum, Potato, Orange, Emberwood, Cabbage, Cherry, Olive, Dawn Fruit, Dawn Blossom
+
+## Sources
+| ID | Name | Type | URL | Retrieved at | Notes |
+| --- | --- | --- | --- | --- | --- |
+| fandom-wiki | Garden Horizons Wiki (Fandom) | Community Report | https://garden-horizons.fandom.com/wiki/ | Not recorded | Legacy source of every numeric value previously hardcoded in calculator/calculator-data.js. Not an official source. |
+| in-game-test | In-game test | In-Game Test | None | Not recorded | Direct observation inside Garden Horizons with screenshot or screen-recording evidence. |
+| official-roblox-listing | Garden Horizons official Roblox page | Official Game Source | https://www.roblox.com/games/130594398886540/Garden-Horizons | Not recorded | Official game page; used only for game-level facts, not for numeric balance values. |
+| developer-announcement | Developer announcement | Developer Announcement | None | Not recorded | Patch notes or announcements from the game developers. |
+| independent-cross-check | Independent cross-check | Independent Cross-Check | None | Not recorded | A second independent source or test confirming an existing value. |
+| legacy-site-content | GardenHorizons.org legacy page archive | Community Report | None | Not recorded | Text carried over from the pre-migration hand-written pages on this site. It records what the legacy pages claimed and is not an independent or in-game verification. |
+
+## Data API
+- API index: https://gardenhorizons.org/api/data/index.json
+- Plants Dataset: https://gardenhorizons.org/api/data/plants.json (JSON), https://gardenhorizons.org/api/data/plants.csv (CSV); HTML: https://gardenhorizons.org/plants/. All documented Garden Horizons plants with base value, base weight, seed cost, acquisition, rarity, growth stages, and verification fields.
+- Mutations Dataset: https://gardenhorizons.org/api/data/mutations.json (JSON), https://gardenhorizons.org/api/data/mutations.csv (CSV); HTML: https://gardenhorizons.org/mutations/. All documented Garden Horizons mutations with multiplier, type, trigger, required inputs, incompatible mutations, and verification fields.
+- Weather Dataset: https://gardenhorizons.org/api/data/weather.json (JSON), https://gardenhorizons.org/api/data/weather.csv (CSV); HTML: https://gardenhorizons.org/weather/. All documented Garden Horizons weather types and the mutations they trigger.
+- Seed Cost Dataset: https://gardenhorizons.org/api/data/seed-costs.json (JSON), https://gardenhorizons.org/api/data/seed-costs.csv (CSV); HTML: https://gardenhorizons.org/seeds/. Seed cost and acquisition source for every plant that has a documented Seed Shop price. Pack, code, and event plants have seed_cost null.
+- Crop Value Dataset: https://gardenhorizons.org/api/data/crop-values.json (JSON), https://gardenhorizons.org/api/data/crop-values.csv (CSV); HTML: https://gardenhorizons.org/best-crops-for-profit/. Derived crop values at Ripened (base weight, no variant, no mutation), profit per harvest, seed payback ratio, Lush + Gold value, and best single weather mutation value.
+- Mutation Compatibility Dataset: https://gardenhorizons.org/api/data/mutation-compatibility.json (JSON), https://gardenhorizons.org/api/data/mutation-compatibility.csv (CSV); HTML: https://gardenhorizons.org/guides/mutation-stacking/. Documented combination and incompatible mutation rules with test status.
+- Verification Dataset: https://gardenhorizons.org/api/data/verification.json (JSON), https://gardenhorizons.org/api/data/verification.csv (CSV); HTML: https://gardenhorizons.org/data/verification/. Verification records for planned and completed in-game tests.
+- Changelog Dataset: https://gardenhorizons.org/api/data/changelog.json (JSON), https://gardenhorizons.org/api/data/changelog.csv (CSV); HTML: https://gardenhorizons.org/data/changelog/. Public data change log for the GardenHorizons.org game dataset.
+
+## Usage Notes
+- Status labels: Verified, Community Reported, Unverified, Conflicting.
+- Do not present Community Reported, Unverified, or Conflicting values as verified facts.
+- No numeric value is currently Verified; see `/data/verification/` and `/data/testing/` for the pending test list.
+- See `/data/citation-policy/` for citation format, correction reporting, and dataset usage rules.
 
-> Garden Horizons is the ultimate Roblox farming experience featuring 5-minute shop cycles, dynamic weather systems, crop mutations, and real botanical learning through the Flora Diary. This comprehensive fan site provides a profit calculator, live stock tracking, active redemption codes, hidden secrets, and detailed game mechanics guides to help players maximize their farming efficiency.
-
-Garden Horizons launched with 200,000+ players on day one and continues to grow as one of Roblox's most popular farming games. Our fan site serves the community by providing an official formula calculator, real-time shop inventory updates, working codes updated daily, secret location guides, and comprehensive gameplay strategies.
-
-## Complete Game Overview
-
-### What is Garden Horizons?
-Garden Horizons is a Roblox farming experience where players start with a plot of dirt and a handful of seeds. The game features a unique ripeness system where crops continue to ripen beyond harvest-ready, reaching 'Lush' status for 3x selling value. Unlike traditional farming games, Garden Horizons combines fast-paced economy (5-minute shop cycles), dynamic weather effects, crop mutations, and real botanical education.
-
-### Core Gameplay Loop
-1. Purchase seeds from Bill's Seed Shop (restocks every 5 minutes)
-2. Plant seeds in your plot and water them with Watering Can
-3. Watch crops progress through ripeness stages: ripe → very ripe → lush (3x value)
-4. Harvest at optimal ripeness based on weather conditions
-5. Sell crops and reinvest in better seeds and gear
-6. Unlock Flora Diary entries with real botanical facts
-7. Compete on global leaderboards and complete quests
-
-## Garden Horizons Calculator
-
-### What is the Calculator?
-The Garden Horizons Calculator is a free online tool that helps players calculate exact crop profits, ROI (Return on Investment), and optimal farming strategies. Using the official Wiki formula, the calculator provides 100% accurate sell prices based on plant type, ripeness stage, mutations, and weight.
-
-### Calculator Features
-- **All 26 Plants**: Calculate profits for every plant from Carrot to Dawn Blossom
-- **Official Wiki Formula**: Uses the exact multiplicative formula: sellPrice = basePrice × ripenessMultiplier × (mutation1 × mutation2 × ...) × (weight/baseWeight)²
-- **16 Mutations**: Supports all weather, combo, and limited mutations with accurate multipliers
-- **Ripeness Stages**: Calculate for Unripe (×1.0), Ripened (×2.0), or Lush (×3.0) stages
-- **ROI Analysis**: Instant profit, ROI percentage, and profit-per-hour calculations
-- **Smart Recommendations**: Get optimization tips to maximize farming profits
-- **Real-time Results**: See calculations update instantly as you adjust settings
-
-### How to Use the Calculator
-1. **Select Plant**: Choose from 26 plants organized by rarity (Common to Legendary)
-2. **Choose Ripeness**: Select Unripe, Ripened, or Lush stage
-3. **Add Mutations**: Click mutations to add them - they multiply together
-4. **Adjust Weight** (Optional): Enter custom weight or use default base weight
-5. **View Results**: See profit, ROI, profit/hour, and detailed formula breakdown
-
-### Understanding the Formula
-The calculator uses the official Garden Horizons Wiki formula:
-
-**Sell Price = Base Price × Ripeness Multiplier × Mutation Multiplier × Weight Factor**
-
-- **Base Price**: Each plant's default selling value
-- **Ripeness Multiplier**: Unripe (1.0×), Ripened (2.0×), Lush (3.0×)
-- **Mutation Multiplier**: Mutations add together (e.g., Foggy 1.25 + Soaked 1.2 = 2.45× total). Note: Flooded and Soaked are mutually exclusive; Snowy and Chilled cannot coexist.
-- **Weight Factor**: (actual weight ÷ base weight)² - heavier crops sell for more
-
-### Mutation Types
-**Weather Mutations** (8 types):
-- Foggy: ×1.25 (Fog event)
-- Soaked: ×1.2 (Rain event)
-- Flooded: ×1.75 (Rain event)
-- Chilled: ×1.5 (Snowstorm)
-- Snowy: ×2.0 (Snowstorm)
-- Sandy: ×2.5 (Sandstorm)
-- Shocked: ×4.5 (Storm event)
-- Starstruck: ×6.5 (Starfall event)
-
-**Combo Mutations** (3 types):
-- Mossy: ×3.5 (Foggy + Chilled)
-- Muddy: ×5.0 (Sandy + Flooded/Soaked)
-- Frostbit: ×3.5 (Soaked + Snowy)
-
-**Limited Mutations** (5 types):
-- Meteoric: ×10.0 (Meteor Shower)
-- Galactic: ×5.0 (Black Hole event)
-- Nova: ×6.5 (Black Hole event)
-- Tidal: ×2.0 (Tsunami event)
-- Electric: Special (Admin only)
-
-**Mutation Incompatibility Rules**:
-- Flooded and Soaked cannot exist on the same crop (mutually exclusive)
-- Snowy and Chilled cannot coexist on the same crop (mutually exclusive)
-- The calculator automatically disables incompatible mutations when one is selected
-
-### Example Calculations
-
-**Example 1: Basic Carrot**
-- Plant: Carrot (Cost: 20, Base Price: 30)
-- Ripeness: Ripened (×2.0)
-- Mutations: None
-- Weight: Base (0.07 kg)
-- **Result**: 60 coins sell price, 40 profit, 200% ROI
-
-**Example 2: Lush Tomato with Mutations**
-- Plant: Tomato (Cost: 4,000, Base Price: 60)
-- Ripeness: Lush (×3.0)
-- Mutations: Foggy (1.25) + Soaked (1.2) = 2.45× total (additive stacking)
-- Weight: Base (0.15 kg)
-- **Result**: 270 coins sell price, -3,730 profit, -93% ROI
-- **Note**: Some plants need heavy mutations to be profitable
-
-**Example 3: Optimal Cherry Setup**
-- Plant: Cherry (Cost: 1,000,000, Base Price: 8,000)
-- Ripeness: Lush (×3.0)
-- Mutations: Starstruck (×6.5) + Shocked (×4.5) = ×29.25 total
-- Weight: 2x base (0.02 kg)
-- **Result**: 5,616,000 coins, 4,616,000 profit, 462% ROI
-
-### Calculator Tips
-- **Wait for Lush**: Always wait for Lush stage (×3.0) for maximum profit
-- **Stack Mutations**: Mutations multiply together - combine multiple for huge bonuses
-- **Check ROI**: Focus on plants with high ROI percentage, not just high sell price
-- **Weather Strategy**: Plant expensive seeds during Storm/Starfall for best mutations
-- **Weight Matters**: Heavier crops use squared formula - small weight increases = big profit gains
-
-## Live Stock Tracking System
-
-### How Stock Works
-Both Bill's Seed Shop and Molly's Gear Shop restock simultaneously every 5 minutes on the dot. Stock is limited and shared across all servers - rare seeds like Tomato (x3 quantity) and Banana sell out within seconds. Our live stock tracker pulls data directly from the official Garden Horizons Discord server, displaying updates within seconds of each restock cycle.
-
-### Shop Inventory Details
-
-#### Bill's Seed Shop
-- Carrot Seeds: $50 (Common, always available)
-- Wheat Seeds: $100 (Common)
-- Potato Seeds: $200 (Common)
-- Onion Seeds: $500 (Uncommon)
-- Cabbage Seeds: $1,000 (Uncommon)
-- Beetroot Seeds: $2,000 (Uncommon)
-- Corn Seeds: $5,000 (Rare)
-- Tomato Seeds: $10,000 (Rare, limited x3)
-- Mushroom Spores: $15,000 (Rare)
-- Strawberry Seeds: $20,000 (Rare)
-- Rose Seeds: $25,000 (Rare)
-- Banana Seeds: $30,000 (Very Rare)
-- Cherry Seeds: $40,000 (Very Rare)
-- Apple Seeds: $50,000 (Very Rare)
-- Plum Seeds: $60,000 (Very Rare)
-
-#### Molly's Gear Shop
-- Watering Can: Starting tool (free)
-- Favorite Tool: Faster watering
-- Harvest Bell: Harvest all crops at once
-- Basic Sprinkler: $5,000 (auto-water small area)
-- Turbo Sprinkler: $10,000 (faster watering)
-- Super Sprinkler: $15,000 (auto-water large area)
-
-### Stock Tracking Features
-- Real-time updates every 5 minutes
-- Countdown timer to next restock
-- Rarity-based sorting (rarest items at top)
-- Quantity indicators for limited stock
-- Live YouTube stream integration
-- Mobile-friendly responsive design
-
-## Active Redemption Codes
-
-### Current Working Codes (Updated 2026-03-08)
-
-**CONSOLE**
-- Rewards: 2x Royal Seed Pack + 2,500 Shillings
-- Status: Active
-- Description: Special code for Royal Seed Packs and bonus Shillings
-
-**358**
-- Rewards: 10,000 Shillings
-- Status: Active
-- Description: Secret code discovered in Discord server (posted as "???")
-
-**ADMIN**
-- Rewards: 15,000 Shillings
-- Status: Active
-- Description: Administrative bonus code for all players
-
-**RELEASE**
-- Rewards: 2500 Shillings + 15x Carrot Seeds + 3x Corn Seeds
-- Status: Expired (March 3, 2026)
-- Description: Launch celebration code for all players
-
-**DAWN**
-- Rewards: 1x Dawnfruit Seed (rare exclusive seed)
-- Status: Expired (March 3, 2026)
-- Requirement: Must be redeemed to unlock this unique seed
-- Description: Special code for Dawnfruit, a rare mutation seed
-
-**GIFT**
-- Rewards: 1x Cabbage Seed + 1x of every Sprinkler type
-- Status: Expired (February 28, 2026)
-- Description: Complete sprinkler collection including Basic, Turbo, and Super Sprinklers
-
-## Admin Abuse Events
-
-### What is Admin Abuse?
-Admin Abuse is a weekly live event in Garden Horizons where the game's developers join an active server and use their admin powers to create chaos. During the event, developers can spawn rare weather events like Thunderstorm and Starfall on demand, give players exclusive items, trigger unique mutations, and reveal upcoming features live on stream.
-
-### Next Admin Abuse Event
-**Date**: Saturday, March 21, 2026 (expected — NOT yet confirmed)
-**Time**: ~13:30 UTC
-**Note**: Watch Discord #announcements for the official date confirmation.
-
-**Timezone Schedule**:
-- 🇵🇭 Philippines (PHT): 9:30 PM
-- 🌏 SE Asia (ICT): 8:30 PM
-- 🇮🇳 India (IST): 7:00 PM
-- 🇪🇺 Europe (CET): 2:30 PM
-- 🇬🇧 UK (GMT): 1:30 PM
-- 🇺🇸 US East (EST): 9:30 AM
-- 🇺🇸 US West (PST): 6:30 AM
-- 🇦🇺 Australia (AEDT): 12:30 AM (next day)
-
-### Mythical Update — Coming March 21
-The next Admin Abuse coincides with the Mythical Update, the biggest update yet for Garden Horizons:
-- **Kraken Event**: A mysterious ancient creature emerges from the ocean, attacking IGMA helicopters
-- **IGMA Agents Arrival**: Government agents arrive to investigate the island's supernatural phenomena
-- **Mythical Rewards**: New mythical seed packs, exclusive mutations, and rare items
-- **New Plants & Weather**: New fruit varieties and brand new weather events
-- **Story Progression**: Continue Maya's research storyline and uncover island secrets
-
-### What to Expect During Admin Abuse
-1. **Admin-only weather events** — Meteor Shower (Meteoric 10×), Tsunami (Tidal 2×), Beam Clash (Salad/Banned 10×)
-2. **Rare mutation drops** directly on player crops
-3. **Developer Q&A** and sneak peeks at upcoming content
-4. **Surprise drops** and exclusive rewards for attendees
-
-### How to Prepare for Admin Abuse
-1. **Upgrade Tools**: Upgrade your Watering Can and Sprinkler before the event. Developer-spawned weather events can trigger rare mutations, and you want to be ready to water as fast as possible.
-2. **Stock Seeds**: Stock up on fast-growing seeds like Carrot and Corn. Quick harvest cycles let you take advantage of rare weather windows during the event.
-3. **Clear Plots**: Keep your plots clear and ready to plant. Having empty plots means you can immediately react when developers announce surprise drops or special conditions.
-4. **Join Discord**: Join the official Discord for live event announcements. Developers stream the event and announce when they are joining servers.
-5. **Aim for Lush**: Aim for Lush variants on high-value crops. The Gold color variant combined with Lush gives the highest possible sell prices.
-
-### Event History
-The event typically lasts 1-2 hours and is streamed on the official Discord server. It has become one of the most anticipated weekly events in the Garden Horizons community, with hundreds of thousands of players searching for event times and countdowns each week.
-
-Admin Abuse events are the primary way developers communicate upcoming changes, tease new content, and reward the community. Past events have included early reveals of new tools, surprise variant drops, and morse code lore puzzles hidden in the game world during the event.
-
-## Active Redemption Codes
-
-### Current Working Codes (Updated 2026-03-08)
-
-**CONSOLE**
-- Rewards: 2x Royal Seed Pack + 2,500 Shillings
-- Status: Active
-- Description: Special code for Royal Seed Packs and bonus Shillings
-
-**358**
-- Rewards: 10,000 Shillings
-- Status: Active
-- Description: Secret code discovered in Discord server (posted as "???")
-
-**ADMIN**
-- Rewards: 15,000 Shillings
-- Status: Active
-- Description: Administrative bonus code for all players
-
-**RELEASE**
-- Rewards: 2500 Shillings + 15x Carrot Seeds + 3x Corn Seeds
-- Status: Expired (March 3, 2026)
-- Description: Launch celebration code for all players
-
-**DAWN**
-- Rewards: 1x Dawnfruit Seed (rare exclusive seed)
-- Status: Expired (March 3, 2026)
-- Requirement: Must be redeemed to unlock this unique seed
-- Description: Special code for Dawnfruit, a rare mutation seed
-
-**GIFT**
-- Rewards: 1x Cabbage Seed + 1x of every Sprinkler type
-- Status: Expired (February 28, 2026)
-- Description: Complete sprinkler collection including Basic, Turbo, and Super Sprinklers
-
-### How to Redeem Codes
-1. Launch Garden Horizons on Roblox
-2. Click the "Codes" button in the game menu
-3. Enter the code exactly as shown (case-sensitive)
-4. Click "Redeem" to claim your rewards
-5. Rewards appear instantly in your inventory
-
-### Code Tips
-- Codes are case-sensitive - copy exactly as shown
-- Codes can expire without notice - redeem immediately
-- Each code can only be used once per account
-- Check back daily for new codes
-- Join Discord for instant code notifications
-
-## Dynamic Weather System
-
-### Weather Types & Effects
-
-**Clear Weather (Default)**
-- No special effects
-- Normal growth speed
-- Standard crop values
-- Most common weather condition
-
-**Rain**
-- Effect: +25% growth speed
-- Mutation: FLOODED variants (1.8x value multiplier)
-- Duration: 10-15 minutes typically
-- Strategy: Plant fast-growing crops to maximize bonus
-
-**Fog**
-- Effect: +1x growth boost
-- Mutation: FOGGY variants (1.2x value multiplier)
-- Visual: Reduced visibility across map
-- Strategy: Good for medium-value crops
-
-**Storm**
-- Effect: +2x growth speed (double growth!)
-- Mutation: Rare storm mutations
-- Duration: 5-10 minutes (rare weather)
-- Strategy: Plant expensive seeds immediately for maximum profit
-
-**Snow**
-- Effect: -25% growth speed (slower)
-- Mutation: CHILLED/FROZEN variants
-- Visual: Snow covers the ground
-- Strategy: Wait it out or plant long-growth crops
-
-### Weather Strategy Tips
-- Check weather before planting expensive seeds
-- Storm weather = best time for rare seed planting
-- Snow weather = good time to reorganize farm
-- Weather changes every 15-30 minutes
-- Mutations only occur during specific weather
-- FLOODED mutations are most profitable (1.8x)
-
-## Crop Ripeness System
-
-### Ripeness Stages
-1. **Planted**: Seed just placed in ground
-2. **Sprouting**: First growth stage visible
-3. **Growing**: Mid-growth stage
-4. **Ripe**: Ready to harvest (1x value)
-5. **Very Ripe**: Continued ripening (2x value)
-6. **Lush**: Peak ripeness (3x value) - MAXIMUM PROFIT
-
-### Harvest Strategy
-- Early Harvest (Ripe): Quick cash flow, lower profit
-- Medium Harvest (Very Ripe): Balanced approach
-- Late Harvest (Lush): Maximum profit, requires patience
-- Weather Consideration: Storm = harvest early for next planting
-- Mutation Chance: Longer growth = higher mutation chance
-
-### Growth Times (Approximate)
-- Carrot: 2 minutes
-- Wheat: 3 minutes
-- Potato: 4 minutes
-- Corn: 8 minutes
-- Tomato: 10 minutes
-- Banana: 15 minutes
-- Plum: 20 minutes
-
-## Hidden Secrets & Easter Eggs
-
-### 1. Fountain Launch Glitch
-**Location**: Center fountain at spawn area
-**Difficulty**: Easy
-**How to Access**:
-1. Go to the fountain in center of spawn
-2. Jump onto the center platform
-3. You'll be launched into the air
-4. Advanced: Press space right as you land to stay airborne
-
-**Details**: This is the most well-known secret in Garden Horizons. Players can repeatedly jump on the fountain for fun. Some players have discovered a glitch that allows staying airborne indefinitely by timing the space bar press perfectly.
-
-### 2. The Mysterious Cave (Plot 3)
-**Location**: Left side of Plot 3
-**Difficulty**: Medium
-**How to Access**:
-1. Navigate to Plot 3
-2. Walk to the left side of the plot
-3. Find the cave with blocked entrance
-4. Use /e dance2 emote near the corner
-5. Enable shift lock and glitch through the wall
-
-**Mystery**: This cave previously contained a secret rose that has been removed in recent updates. The rose's purpose and why it was removed remains unknown. Some players theorize it was a hint for future content that was changed during development.
-
-### 3. IGMA Trans-Receiver Device ⭐ FEATURED
-**Location**: Top of hill behind Seed Shop (Plot 3 entrance area)
-**Difficulty**: Hard to Find
-**How to Access**:
-1. Go to spawn area
-2. Head behind the Seed Shop and Cell Shop
-3. Find the Plot 3 entrance
-4. Climb the hill to the very top
-5. You'll find the IGMA device displaying morse code
-
-**Morse Code Translation**: "THEY ARE COMING"
-**Device Text**: "5 BANAN... FIELD TRANS RECEIVER"
-
-**Community Theories**:
-- **Pets System**: Garden Horizons will likely add pets like Grow a Garden
-- **Brain Rot Invasion**: Special event with Brain Rot enemies
-- **Traveling Merchant**: Convoy system bringing potion merchant
-- **Potion Shop**: New NPC selling garden boosts and potions
-
-**Evidence Supporting Potion Theory**:
-- Morse code says "convoy inbound"
-- Secret lab has spilled potion flask
-- Admin mentioned "spilling drink in cave"
-- IGMA device = incoming convoy signal receiver
-
-### 4. Hidden Laboratory ⭐ FEATURED
-**Location**: Behind Cell Shop, near Plot 1 path
-**Difficulty**: Medium
-**How to Access**:
-1. Go to the Cell Shop
-2. Walk down the path toward Plot 1
-3. Find the wall that you can clip through
-4. Walk into the wall to teleport inside
-5. Explore the lab with glowing flask and question marks
-
-**What's Inside**:
-- Barrel with glowing liquid flask on top (green/yellow glow)
-- Mysterious question mark symbols on wall (interactive?)
-- Hidden magnifying glass in corner (very hard to see)
-- Additional rooms behind walls (not accessible yet)
-
-**Popular Theory**: This laboratory is hinting at a future potion shop or garden boost system. The morse code "convoy inbound" combined with the spilled potion suggests a traveling potion merchant will arrive in future updates, similar to the traveling merchant in Grow a Garden.
-
-### 5. Secret Relaxation Spot
-**Location**: Cave behind Cell Shop (same hill as IGMA device)
-**Difficulty**: Medium
-**How to Access**:
-1. Go to where the IGMA device is located
-2. Walk directly behind the Cell Shop
-3. Look for a small crack in the ground
-4. Jump into the crack
-5. You'll find a cozy bench inside
-
-**Purpose**: A peaceful hidden spot perfect for hanging out with friends away from busy farming areas. Also contains a hidden magnifying glass in the corner.
-
-### 6. Mysterious Magnifying Glasses
-**Locations Found**:
-- Inside the secret lab cave (corner, hard to see)
-- At the fountain (transparent, barely visible)
-- Possibly more locations undiscovered
-
-**Theories**:
-- Some players think they're keys, not magnifying glasses
-- Could unlock future content or secret areas
-- Might be related to investigation/quest system
-- Could just be decorative easter eggs for atmosphere
-
-**Description**: These transparent objects are extremely difficult to spot. They appear to be magnifying glasses but some players argue they look more like keys due to their shape. Their purpose remains completely unknown.
-
-### 7. Hidden Discord Code
-**Code**: 358
-**Reward**: 2,000 Shillings
-**Discovery**: Posted in official Discord as just "???" without explanation
-**How to Use**: Enter code in game's redemption menu
-
-### 8. Two-Barrel Mystery Room
-**Location**: Unknown (discovered by community members)
-**Contents**: Two barrels in a hidden room
-**Status**: No morse code or special markings found
-**Help Needed**: If you find this room, share the location!
-
-## Secret Hunting Tips
-
-### Essential Techniques
-1. **Use Shift Lock**: Enable shift lock to look around corners and through walls. Essential for finding hidden entrances and glitching into secret areas.
-
-2. **Try Emotes**: Use /e dance2 and other emotes near walls and corners. Some secret areas require emote glitching to access. The dance2 emote is most commonly used for wall clipping.
-
-3. **Explore Hills**: The hill behind the Seed Shop has multiple secrets including the IGMA device, secret bench, and hidden magnifying glass. Climb to the very top and explore every corner thoroughly.
-
-4. **Check Walls**: Some walls can be walked through! Try walking into suspicious-looking walls, especially near shops and plot entrances. The secret lab entrance is a perfect example.
-
-5. **Look for Visual Glitches**: Transparent objects, unusual textures, or slight gaps in terrain often indicate secret locations.
-
-6. **Join Community**: Discord server members share new discoveries daily. Many secrets were found through community collaboration.
-
-## Flora Diary & Real Learning
-
-### Educational Content
-Garden Horizons teaches real botanical facts through the Flora Diary system. Each crop unlocks educational entries:
-
-- **Tomatoes are Berries**: Botanically classified as berries, not vegetables
-- **Carrot Origins**: Daucus carota, originally from Persia
-- **Mushroom Mycelium**: Underground fungal networks
-- **Wheat History**: One of the first domesticated crops
-- **Potato Facts**: Part of nightshade family
-
-### Progression System
-- Unlock entries by growing and harvesting crops
-- Complete Flora Diary for achievement badges
-- Learn real scientific names and botanical classifications
-- Discover historical facts about crop origins
-- Understand plant biology and growth cycles
-
-## Advanced Farming Strategies
-
-### Beginner Strategy (0-10,000 Shillings)
-1. Start with Carrot seeds ($50) - fastest growth
-2. Water manually with Watering Can
-3. Harvest at Ripe stage for quick cash flow
-4. Reinvest in more Carrot seeds
-5. Gradually upgrade to Wheat ($100) and Potato ($200)
-6. Save for Favorite Tool to speed up watering
-
-### Intermediate Strategy (10,000-50,000 Shillings)
-1. Invest in Corn seeds ($5,000) during Storm weather
-2. Purchase Basic Sprinkler ($5,000) for automation
-3. Wait for Lush stage on valuable crops
-4. Target FLOODED mutations during Rain (1.8x value)
-5. Save for Tomato seeds ($10,000) - high profit margin
-6. Upgrade to Turbo Sprinkler ($10,000)
-
-### Advanced Strategy (50,000+ Shillings)
-1. Purchase Super Sprinkler ($15,000) for full automation
-2. Plant rare seeds (Banana $30,000, Plum $60,000)
-3. Only harvest at Lush stage (3x value)
-4. Time plantings with Storm weather (+2x growth)
-5. Focus on mutation farming for maximum profit
-6. Compete on global leaderboards
-7. Complete daily and weekly quests
-
-### Weather-Based Strategy
-- **Storm Active**: Plant most expensive seeds you can afford
-- **Rain Active**: Plant medium-value seeds for FLOODED mutations
-- **Fog Active**: Good for any planting, decent growth boost
-- **Snow Active**: Wait it out or reorganize farm layout
-- **Clear Weather**: Standard farming, save expensive seeds
-
-### Shop Restock Strategy
-- Set timer for 5-minute intervals
-- Be ready at restock time for rare seeds
-- Tomato seeds (x3) sell out in seconds
-- Banana and Plum seeds are top priority
-- Switch servers if stock is sold out
-- Join Discord for restock notifications
-
-## Community Theories & Future Updates
-
-### Potion Merchant Theory (Most Popular)
-**Evidence**:
-- Morse code: "They are coming" / "Convoy inbound"
-- Glowing potion flask in secret laboratory
-- Admin comment about "spilling drink in cave"
-- IGMA device = convoy signal receiver
-- Similar to Grow a Garden's traveling merchant
-
-**Prediction**: A traveling merchant NPC will arrive every 30-60 minutes selling temporary garden boosts and potions. Possible potion types:
-- Growth Speed Potion (+50% growth for 10 minutes)
-- Mutation Chance Potion (increased mutation probability)
-- Harvest Value Potion (+25% selling price)
-- Weather Control Potion (trigger specific weather)
-
-### Pets Update Theory
-**Evidence**:
-- Pets were huge in Grow a Garden
-- "They are coming" could refer to pets
-- Garden Horizons likely to follow similar progression
-- Pet system would add collection/trading mechanics
-
-**Prediction**: Pets will provide passive bonuses like auto-watering, increased growth speed, or bonus Shillings. Rare pets might be obtained through mutations or special events.
-
-### Lore & Story Theory
-**Evidence**:
-- Removed rose from Plot 3 cave
-- Multiple mysterious devices (IGMA, magnifying glasses)
-- Hidden laboratories with question marks
-- Coordinated secret placement suggests narrative
-
-**Prediction**: All secrets are building toward a larger story or lore system revealing Garden Horizons' backstory. The removed rose might have been a plot point that was changed during development.
-
-### Brain Rot Invasion Theory
-**Evidence**:
-- Brain Rot is trending on Roblox
-- "They are coming" sounds like invasion warning
-- Could be limited-time event
-
-**Prediction**: Special invasion event where players defend gardens from Brain Rot enemies, earning exclusive rewards and mutations.
-
-## Technical Information
-
-### Site Features
-- Real-time stock tracking via YouTube live stream
-- Automatic code updates (checked daily)
-- Mobile-responsive design
-- Fast loading times
-- SEO optimized for "Garden Horizons stock" searches
-- Comprehensive secret location guides
-
-### Site Structure
-- Homepage: Complete game overview, Mythical Update banner, and quick navigation
-- Calculator: Profit calculator with official Wiki formulas
-- Live Stock: Real-time shop inventory tracking
-- Codes: Active redemption codes updated daily
-- Admin Abuse: Live countdown with timezone schedule
-- Updates & Roadmap: Latest updates, Mythical Update details, and upcoming features roadmap
-- Mutations: Complete mutation guide with multipliers and stacking strategies
-- Secrets: Hidden locations and easter eggs guide
-
-### Multilingual Support
-The site is available in three languages:
-- English (default): https://gardenhorizons.org/
-- Filipino (Tagalog): https://gardenhorizons.org/ph/
-- Vietnamese: https://gardenhorizons.org/vn/
-
-All major pages are available in all three languages including: Homepage, Live Stock, Calculator, Codes, Admin Abuse, Updates, Mutations, Secrets, and Feedback. Each page includes hreflang tags for proper SEO and a fixed language switcher in the bottom-right corner.
-
-### Updates & Maintenance
-- Codes verified daily
-- Stock tracker updates every 5 minutes
-- Secret discoveries added as found by community
-- Game mechanics updated with each patch
-
-## Contact & Community
-
-### Official Links
-- Roblox Game: https://www.roblox.com/games/130594398886540/Garden-Horizons
-- Official Discord: Join for live stock updates and code notifications
-- Community: 200,000+ active players
-
-### Fan Site Information
-This is an unofficial fan and promotional site for Garden Horizons. We are not affiliated with, endorsed by, or sponsored by Roblox Corporation. "Roblox" is a registered trademark of Roblox Corporation. Garden Horizons is a Roblox experience created by independent developers.
-
-### Site Purpose
-Our mission is to help Garden Horizons players maximize their farming efficiency through:
-- Real-time stock tracking to catch rare seeds
-- Daily code updates for free rewards
-- Comprehensive secret guides for easter egg hunters
-- Detailed game mechanics explanations
-- Community theories and future update predictions
-
----
-
-Last Updated: 2026-03-08
-Site: https://gardenhorizons.org

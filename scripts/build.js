@@ -6,6 +6,7 @@ const crypto = require('crypto');
 
 const { ROOT, loadData, STATUS_LABELS, SOURCE_TYPE_LABELS } = require('./lib/data');
 const { API_ROUTE_PREFIX, API_OUTPUT_DIR, writeApiFiles } = require('./lib/api');
+const { buildLlmsFiles } = require('./lib/llms');
 const { BASE_URL, escapeHtml } = require('./lib/html');
 const {
   SITEMAP_GROUPS,
@@ -299,6 +300,8 @@ function main() {
   }
   writeFile('calculator/calculator-data.js', generateCalculatorData(data));
   const apiFileCount = writeApiFiles(data);
+  const llmsFiles = buildLlmsFiles(data);
+  for (const file of llmsFiles) writeFile(file.relPath, file.content);
   updateSearchIndex(renderedPages);
 
   const groups = buildSitemaps(ctx, renderedPages, lastmodMap);
@@ -314,6 +317,7 @@ function main() {
   }
   console.log(`sitemaps: tools=${groups.tools.length} data=${groups.data.length} guides=${groups.guides.length} pages=${groups.pages.length}`);
   console.log(`api: ${apiFileCount} static files under /${API_OUTPUT_DIR}/ (served at ${API_ROUTE_PREFIX}*)`);
+  console.log(`llms: ${llmsFiles.map((file) => file.relPath).join(', ')} generated from /data/*.json`);
   console.log('build complete');
 }
 

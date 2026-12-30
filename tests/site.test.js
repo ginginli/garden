@@ -8,6 +8,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const { loadData } = require('../scripts/lib/data');
 const { DATASETS, buildApiFiles, apiPaths } = require('../scripts/lib/api');
+const { renderLlmsTxt, renderLlmsFullTxt } = require('../scripts/lib/llms');
 
 const data = loadData();
 const read = (rel) => fs.readFileSync(path.join(ROOT, rel), 'utf8');
@@ -282,5 +283,39 @@ test('sitemaps include migrated legacy and localized pages', () => {
   const pagesSitemap = read('sitemap-pages.xml');
   for (const route of ['/', '/codes/', '/updates/', '/stock/', '/secrets/', '/adminabuse/', '/feedback/', '/ph/', '/vn/', '/ph/codes/', '/vn/mutations/']) {
     assert.ok(pagesSitemap.includes(`https://gardenhorizons.org${route}`), route);
+  }
+});
+
+test('llms.txt and llms-full.txt are generated from the unified data source', () => {
+  const llms = read('llms.txt');
+  const full = read('llms-full.txt');
+  assert.equal(llms, renderLlmsTxt(data));
+  assert.equal(full, renderLlmsFullTxt(data));
+
+  for (const plant of data.plants) {
+    assert.ok(full.includes(`| ${plant.id} | ${plant.name} |`), plant.id);
+  }
+  for (const mutation of data.mutations) {
+    assert.ok(full.includes(`| ${mutation.id} | ${mutation.name} | ${mutation.multiplier}× |`), mutation.id);
+  }
+  for (const source of data.sources) {
+    assert.ok(llms.includes(source.name), source.id);
+  }
+
+  const activeStart = llms.indexOf('### Active');
+  const expiredStart = llms.indexOf('### Expired archive');
+  assert.ok(activeStart > 0 && expiredStart > activeStart);
+  const activeSection = llms.slice(activeStart, expiredStart);
+  const expiredSection = llms.slice(expiredStart);
+  assert.ok(activeSection.includes('- MONSTER: '));
+  assert.equal((activeSection.match(/^- [A-Z0-9]+: /gm) || []).length, 1);
+  for (const entry of data.codes.filter((code) => code.status === 'expired')) {
+    assert.ok(expiredSection.includes(`- ${entry.code}: `), entry.code);
+  }
+
+  const stale = ['200,000', 'updated daily', 'tested daily', 'Official Roblox Experience', 'official formula', 'Dawnbot', 'pulled directly from Discord'];
+  for (const phrase of stale) {
+    assert.ok(!llms.includes(phrase), `llms.txt still mentions ${phrase}`);
+    assert.ok(!full.includes(phrase), `llms-full.txt still mentions ${phrase}`);
   }
 });
