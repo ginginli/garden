@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".qoder/hooks/fandom-sync-catchup.sh",
+            "timeout": 300,
+            "statusMessage": "Checking weekly Fandom Wiki sync..."
+          }
+        ]
+      }
+    ]
+  }
+}
