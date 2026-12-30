@@ -1,0 +1,576 @@
+{
+  "dataset": "crop-values",
+  "title": "Crop Value Dataset",
+  "description": "Derived crop values at Ripened (base weight, no variant, no mutation), profit per harvest, seed payback ratio, Lush + Gold value, and best single weather mutation value.",
+  "data_version": "2026-12-30",
+  "schema_version": "1.0",
+  "game_version": null,
+  "last_verified": null,
+  "updated_at": "2026-12-30",
+  "verification_status": "community_reported",
+  "verification_status_label": "Community Reported",
+  "source_ids": [
+    "fandom-wiki"
+  ],
+  "sources": [
+    {
+      "id": "fandom-wiki",
+      "name": "Garden Horizons Wiki (Fandom)",
+      "type": "community_report",
+      "type_label": "Community Report",
+      "url": "https://garden-horizons.fandom.com/wiki/"
+    }
+  ],
+  "citation_url": "https://gardenhorizons.org/api/data/crop-values.json",
+  "html_url": "https://gardenhorizons.org/best-crops-for-profit/",
+  "license_url": "https://gardenhorizons.org/data/citation-policy/",
+  "record_count": 26,
+  "records": [
+    {
+      "plant_id": "carrot",
+      "plant_name": "Carrot",
+      "base_value": 30,
+      "base_weight": 0.07,
+      "seed_cost": 20,
+      "ripened_value": 60,
+      "profit_per_harvest": 40,
+      "payback_ratio": 3,
+      "seed_payback_harvests": 1,
+      "lush_gold_value": 450,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 2925,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "corn",
+      "plant_name": "Corn",
+      "base_value": 15,
+      "base_weight": 0.18,
+      "seed_cost": 100,
+      "ripened_value": 30,
+      "profit_per_harvest": -70,
+      "payback_ratio": 0.3,
+      "seed_payback_harvests": 4,
+      "lush_gold_value": 225,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 1463,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "dandelion",
+      "plant_name": "Dandelion",
+      "base_value": 45,
+      "base_weight": 0.03,
+      "seed_cost": null,
+      "ripened_value": 90,
+      "profit_per_harvest": null,
+      "payback_ratio": null,
+      "seed_payback_harvests": null,
+      "lush_gold_value": 675,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 4388,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "sunpetal",
+      "plant_name": "Sunpetal",
+      "base_value": 60,
+      "base_weight": 0.04,
+      "seed_cost": null,
+      "ripened_value": 120,
+      "profit_per_harvest": null,
+      "payback_ratio": null,
+      "seed_payback_harvests": null,
+      "lush_gold_value": 900,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 5850,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "onion",
+      "plant_name": "Onion",
+      "base_value": 220,
+      "base_weight": 0.13,
+      "seed_cost": 200,
+      "ripened_value": 440,
+      "profit_per_harvest": 240,
+      "payback_ratio": 2.2,
+      "seed_payback_harvests": 1,
+      "lush_gold_value": 3300,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 21450,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "strawberry",
+      "plant_name": "Strawberry",
+      "base_value": 32,
+      "base_weight": 0.02,
+      "seed_cost": 800,
+      "ripened_value": 64,
+      "profit_per_harvest": -736,
+      "payback_ratio": 0.08,
+      "seed_payback_harvests": 13,
+      "lush_gold_value": 480,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 3120,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "mushroom",
+      "plant_name": "Mushroom",
+      "base_value": 40,
+      "base_weight": 0.03,
+      "seed_cost": 1500,
+      "ripened_value": 80,
+      "profit_per_harvest": -1420,
+      "payback_ratio": 0.0533,
+      "seed_payback_harvests": 19,
+      "lush_gold_value": 600,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 3900,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "bellpepper",
+      "plant_name": "Bell Pepper",
+      "base_value": 50,
+      "base_weight": 0.14,
+      "seed_cost": null,
+      "ripened_value": 100,
+      "profit_per_harvest": null,
+      "payback_ratio": null,
+      "seed_payback_harvests": null,
+      "lush_gold_value": 750,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 4875,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "goldenberry",
+      "plant_name": "Goldenberry",
+      "base_value": 55,
+      "base_weight": 0.02,
+      "seed_cost": null,
+      "ripened_value": 110,
+      "profit_per_harvest": null,
+      "payback_ratio": null,
+      "seed_payback_harvests": null,
+      "lush_gold_value": 825,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 5363,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "beetroot",
+      "plant_name": "Beetroot",
+      "base_value": 3750,
+      "base_weight": 0.09,
+      "seed_cost": 2500,
+      "ripened_value": 7500,
+      "profit_per_harvest": 5000,
+      "payback_ratio": 3,
+      "seed_payback_harvests": 1,
+      "lush_gold_value": 56250,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 365625,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "tomato",
+      "plant_name": "Tomato",
+      "base_value": 60,
+      "base_weight": 0.15,
+      "seed_cost": 4000,
+      "ripened_value": 120,
+      "profit_per_harvest": -3880,
+      "payback_ratio": 0.03,
+      "seed_payback_harvests": 34,
+      "lush_gold_value": 900,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 5850,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "apple",
+      "plant_name": "Apple",
+      "base_value": 270,
+      "base_weight": 0.17,
+      "seed_cost": 7000,
+      "ripened_value": 540,
+      "profit_per_harvest": -6460,
+      "payback_ratio": 0.0771,
+      "seed_payback_harvests": 13,
+      "lush_gold_value": 4050,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 26325,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "rose",
+      "plant_name": "Rose",
+      "base_value": 320,
+      "base_weight": 0.04,
+      "seed_cost": 10000,
+      "ripened_value": 640,
+      "profit_per_harvest": -9360,
+      "payback_ratio": 0.064,
+      "seed_payback_harvests": 16,
+      "lush_gold_value": 4800,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 31200,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "amberpine",
+      "plant_name": "Amberpine",
+      "base_value": 400,
+      "base_weight": 0.08,
+      "seed_cost": null,
+      "ripened_value": 800,
+      "profit_per_harvest": null,
+      "payback_ratio": null,
+      "seed_payback_harvests": null,
+      "lush_gold_value": 6000,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 39000,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "birch",
+      "plant_name": "Birch",
+      "base_value": 500,
+      "base_weight": 0.06,
+      "seed_cost": null,
+      "ripened_value": 1000,
+      "profit_per_harvest": null,
+      "payback_ratio": null,
+      "seed_payback_harvests": null,
+      "lush_gold_value": 7500,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 48750,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "wheat",
+      "plant_name": "Wheat",
+      "base_value": 7200,
+      "base_weight": 0.03,
+      "seed_cost": 12000,
+      "ripened_value": 14400,
+      "profit_per_harvest": 2400,
+      "payback_ratio": 1.2,
+      "seed_payback_harvests": 1,
+      "lush_gold_value": 108000,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 702000,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "banana",
+      "plant_name": "Banana",
+      "base_value": 750,
+      "base_weight": 0.15,
+      "seed_cost": 30000,
+      "ripened_value": 1500,
+      "profit_per_harvest": -28500,
+      "payback_ratio": 0.05,
+      "seed_payback_harvests": 20,
+      "lush_gold_value": 11250,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 73125,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "plum",
+      "plant_name": "Plum",
+      "base_value": 1000,
+      "base_weight": 0.07,
+      "seed_cost": 60000,
+      "ripened_value": 2000,
+      "profit_per_harvest": -58000,
+      "payback_ratio": 0.0333,
+      "seed_payback_harvests": 30,
+      "lush_gold_value": 15000,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 97500,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "potato",
+      "plant_name": "Potato",
+      "base_value": 1500,
+      "base_weight": 0.17,
+      "seed_cost": 100000,
+      "ripened_value": 3000,
+      "profit_per_harvest": -97000,
+      "payback_ratio": 0.03,
+      "seed_payback_harvests": 34,
+      "lush_gold_value": 22500,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 146250,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "orange",
+      "plant_name": "Orange",
+      "base_value": 1000,
+      "base_weight": 0.21,
+      "seed_cost": null,
+      "ripened_value": 2000,
+      "profit_per_harvest": null,
+      "payback_ratio": null,
+      "seed_payback_harvests": null,
+      "lush_gold_value": 15000,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 97500,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "emberwood",
+      "plant_name": "Emberwood",
+      "base_value": 2200,
+      "base_weight": 0.15,
+      "seed_cost": null,
+      "ripened_value": 4400,
+      "profit_per_harvest": null,
+      "payback_ratio": null,
+      "seed_payback_harvests": null,
+      "lush_gold_value": 33000,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 214500,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "cabbage",
+      "plant_name": "Cabbage",
+      "base_value": 60000,
+      "base_weight": 1.1,
+      "seed_cost": 150000,
+      "ripened_value": 120000,
+      "profit_per_harvest": -30000,
+      "payback_ratio": 0.8,
+      "seed_payback_harvests": 2,
+      "lush_gold_value": 900000,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 5850000,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "cherry",
+      "plant_name": "Cherry",
+      "base_value": 8000,
+      "base_weight": 0.01,
+      "seed_cost": 1000000,
+      "ripened_value": 16000,
+      "profit_per_harvest": -984000,
+      "payback_ratio": 0.016,
+      "seed_payback_harvests": 63,
+      "lush_gold_value": 120000,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 780000,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "olive",
+      "plant_name": "Olive",
+      "base_value": 10000,
+      "base_weight": 0.06,
+      "seed_cost": null,
+      "ripened_value": 20000,
+      "profit_per_harvest": null,
+      "payback_ratio": null,
+      "seed_payback_harvests": null,
+      "lush_gold_value": 150000,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 975000,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "dawnfruit",
+      "plant_name": "Dawn Fruit",
+      "base_value": 600,
+      "base_weight": 0.06,
+      "seed_cost": null,
+      "ripened_value": 1200,
+      "profit_per_harvest": null,
+      "payback_ratio": null,
+      "seed_payback_harvests": null,
+      "lush_gold_value": 9000,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 58500,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "dawnblossom",
+      "plant_name": "Dawn Blossom",
+      "base_value": 12000,
+      "base_weight": 0.12,
+      "seed_cost": null,
+      "ripened_value": 24000,
+      "profit_per_harvest": null,
+      "payback_ratio": null,
+      "seed_payback_harvests": null,
+      "lush_gold_value": 180000,
+      "best_weather_mutation": "Starstruck",
+      "best_mutation_value": 1170000,
+      "harvest_type": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    }
+  ]
+}

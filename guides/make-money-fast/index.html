@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fastest way to make money in Garden Horizons by budget and game stage: profit per harvest, seed payback, mutation profit, and the exact crop profit formula. All strategies use the unified data source with verification status shown.">
+    <link rel="canonical" href="https://gardenhorizons.org/guides/make-money-fast/">
+    <link rel="icon" type="image/png" href="/icon.png">
+    <link rel="apple-touch-icon" href="/icon.png">
+    <title>How to Make Money Fast in Garden Horizons – Farming Strategies &amp; Profit Math</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/answer-pages.css">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://gardenhorizons.org/guides/make-money-fast/#webpage",
+      "url": "https://gardenhorizons.org/guides/make-money-fast/",
+      "name": "How to Make Money Fast in Garden Horizons – Farming Strategies & Profit Math",
+      "description": "Fastest way to make money in Garden Horizons by budget and game stage: profit per harvest, seed payback, mutation profit, and the exact crop profit formula. All strategies use the unified data source with verification status shown.",
+      "isPartOf": {
+        "@id": "https://gardenhorizons.org/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the fastest way to make money in Garden Horizons?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At base conditions, Onion (seed 200 coins, Ripened sell value 440 coins, profit 240 coins) is the best profitable seed in the ≤500-coin tier, and Beetroot (seed 2,500 coins, profit 5,000 coins) is the best in the mid-game tier. Late-game seeds cost more than their base Ripened value and need Lush, Gold, weight, or mutations to profit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which crop should a beginner farm first?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Carrot needs only 20 coins and returns 60 coins at Ripened (40 coins profit, 3.00× payback). Onion is the next step at 200 coins (240 coins profit). Avoid Corn: it loses 70 coins at base conditions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do mutations increase profit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, mutations multiply sell value. Onion jumps from 440 coins at Ripened to 2,200 coins with Gold (×5.0) and 2,860 coins with Starstruck (×6.5). Combining mutations is unverified and is not recommended as a guaranteed strategy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is there no profit per hour ranking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Profit per hour needs grow time, and grow time is not documented for any plant in the dataset. Ranking by profit per hour would require guessing growth durations, so only profit per harvest and seed payback are published."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Cabbage profitable to farm?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not at base conditions: seed 150,000 coins vs Ripened sell value 120,000 coins. It becomes profitable with a 1.25× multiplier over Ripened value — Lush (×3.0) already gives 360,000 coins — but those multipliers are Community Reported, not verified."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I calculate profit for a specific crop and weight?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the Crop Value Calculator to get the sell value for your plant, weight, ripeness, variant, and mutation, then subtract the seed cost. The Crop Profit Ranking lists seed costs for every documented seed."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gardenhorizons.org/guides/make-money-fast/">
+    <meta property="og:title" content="How to Make Money Fast in Garden Horizons – Farming Strategies &amp; Profit Math">
+    <meta property="og:description" content="Fastest way to make money in Garden Horizons by budget and game stage: profit per harvest, seed payback, mutation profit, and the exact crop profit formula. All strategies use the unified data source with verification status shown.">
+    <meta property="og:image" content="https://gardenhorizons.org/hero.webp">
+    <meta property="og:site_name" content="GardenHorizons.org">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How to Make Money Fast in Garden Horizons – Farming Strategies &amp; Profit Math">
+    <meta name="twitter:description" content="Fastest way to make money in Garden Horizons by budget and game stage: profit per harvest, seed payback, mutation profit, and the exact crop profit formula. All strategies use the unified data source with verification status shown.">
+    <meta name="twitter:image" content="https://gardenhorizons.org/hero.webp">
+
+    <!-- Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QYW046RLDK"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-QYW046RLDK');
+    </script>
+    <script src="https://analytics.ahrefs.com/analytics.js" data-key="qkyXit7blqJxnl5ayssTNA" async></script>
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a href="/" class="logo">
+                <span class="text-green">Garden</span> <span class="text-orange">Horizons</span>
+            </a>
+            <nav class="nav-menu" aria-label="Main navigation">
+                <a href="/">Home</a>
+                <a href="/stock/">Live Stock</a>
+                <a href="/calculator/">Calculator</a>
+                <a href="/codes/">Codes</a>
+                <a href="/adminabuse/">Admin Abuse</a>
+                <a href="/updates/">Updates</a>
+                <a href="/mutations/">Mutations</a>
+                <a href="/secrets/">Secrets</a>
+                <a href="/feedback/">Feedback</a>
+            </nav>
+            <div class="header-right">
+                <div class="nav-search-wrapper" id="navSearchWrapper">
+                    <svg class="nav-search-icon" viewBox="0 0 24 24" width="18" height="18">
+                        <path fill="currentColor" d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                    </svg>
+                    <input type="text" class="nav-search-input" id="navSearchInput" placeholder="Search pages..." autocomplete="off">
+                    <kbd class="nav-search-kbd">Ctrl+K</kbd>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+<main>
+    <section class="hero-section answer-hero">
+        <div class="container">
+            <div class="hero-content answer-hero-content">
+                <div class="hero-text">
+                    <span class="badge">Money Making Guide</span>
+                    <h1>How to Make Money Fast in Garden Horizons</h1>
+                    <p>Budget tiers, early-to-late game strategies, mutation math, and the profit formula — with explicit conditions and data caveats.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<section class="direct-answer" id="direct-answer" aria-label="Direct answer">
+        <div class="container">
+            <p class="direct-answer-label">Direct Answer</p>
+            <p>The fastest way to make money in Garden Horizons depends on your available seed budget, harvest cycle, crop selling value, and whether you can repeatedly harvest the same plant.</p>
+            <p>At base conditions (Ripened, base weight, no variant, no mutation, single harvest), Beetroot has the highest documented profit per harvest (5,000 coins), and Beetroot and Carrot lead seed payback at 3.00×. All values are Community Reported and not yet verified in-game.</p>
+        </div>
+    </section>
+<section id="key-facts" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Key Facts</h2></div>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Fastest early-game seed (≤500 coins)</th><td>Onion — 240 coins profit per harvest</td></tr>
+                <tr><th scope="row">Best mid-game seed (501–20,000 coins)</th><td>Beetroot — 5,000 coins profit per harvest</td></tr>
+                <tr><th scope="row">Late-game seeds (&gt;20,000 coins) with positive base profit</th><td>None at base conditions</td></tr>
+                <tr><th scope="row">Highest single weather mutation</th><td>Starstruck ×6.5</td></tr>
+                <tr><th scope="row">Harvest Type / Grow Time</th><td>Not documented</td></tr>
+                <tr><th scope="row">Current game version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last verification date</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Data status</th><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+        </div>
+    </section>
+<div class="coverage-panel" id="data-coverage">
+        <h3>Data Coverage</h3>
+        <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Plants</th><td>0 verified / 26 total known (26 community reported)</td></tr>
+                <tr><th scope="row">Mutations</th><td>0 verified / 17 total known (17 community reported)</td></tr>
+                <tr><th scope="row">Mutation Combinations</th><td>0 tested / 5 documented</td></tr>
+                <tr><th scope="row">Current Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last Verification</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Data Status</th><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="coverage-note">Data coverage counts how many entries are documented and tested. It is not a measure of accuracy: Verified, Community Reported, and Unverified entries are listed separately. Source: GardenHorizons.org unified data source (/data).</p>
+        <p class="coverage-legend"><strong>Coverage Status:</strong> <span class="status-badge status-verified">Verified</span> <span class="status-badge status-community_reported">Community Reported</span> <span class="status-badge status-unverified">Unverified</span> <span class="status-badge status-conflicting">Conflicting</span></p>
+    </div>
+<section id="best-farming-method-by-budget" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Best Farming Method by Budget</h2></div>
+            <p>Each row picks the seed-shop plant within the budget that has the highest documented profit per harvest at Ripened, base weight, no variant, and no mutations. Negative-profit plants are excluded.</p>
+        <div class="table-scroll">
+            <table class="data-table">
+                
+                <thead><tr><th scope="col">Seed Budget</th><th scope="col">Best Crop at Base Conditions</th><th scope="col">Seed Cost</th><th scope="col">Profit per Harvest</th><th scope="col">Payback Ratio</th></tr></thead>
+                <tbody>
+                <tr><td>100 coins</td><td><a href="/plants/#plant-carrot">🥕 Carrot</a></td><td>20</td><td>40 coins</td><td>3.00×</td></tr>
+                <tr><td>200 coins</td><td><a href="/plants/#plant-onion">🧅 Onion</a></td><td>200</td><td>240 coins</td><td>2.20×</td></tr>
+                <tr><td>1,000 coins</td><td><a href="/plants/#plant-onion">🧅 Onion</a></td><td>200</td><td>240 coins</td><td>2.20×</td></tr>
+                <tr><td>5,000 coins</td><td><a href="/plants/#plant-beetroot">🥬 Beetroot</a></td><td>2,500</td><td>5,000 coins</td><td>3.00×</td></tr>
+                <tr><td>50,000 coins</td><td><a href="/plants/#plant-beetroot">🥬 Beetroot</a></td><td>2,500</td><td>5,000 coins</td><td>3.00×</td></tr>
+                <tr><td>200,000 coins</td><td><a href="/plants/#plant-beetroot">🥬 Beetroot</a></td><td>2,500</td><td>5,000 coins</td><td>3.00×</td></tr>
+                <tr><td>1,000,000 coins</td><td><a href="/plants/#plant-beetroot">🥬 Beetroot</a></td><td>2,500</td><td>5,000 coins</td><td>3.00×</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="coverage-note">A budget is a seed-price ceiling, not a full strategy: the table does not compound leftover coins or assume you can afford only one seed. Full tables are on <a href="/best-crops-for-profit/">Crop Profit Ranking</a>.</p>
+        </div>
+    </section><section id="best-early-game-farming-strategy" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Best Early Game Farming Strategy</h2></div>
+            <p><strong>Strategy:</strong> buy the highest-profit seed you can afford within the early budget (seed cost ≤ 500 coins), sell at Ripened, then reinvest until you can afford a Beetroot seed.</p>
+        <ul class="answer-list">
+            <li><strong>Onion</strong> (seed 200 coins): Ripened sell value 440 coins, profit 240 coins per harvest, payback ratio 2.20×.</li>
+            <li><strong>Carrot</strong> (seed 20 coins): Ripened sell value 60 coins, profit 40 coins, payback ratio 3.00× — the lowest entry cost.</li>
+            <li><strong>Avoid Corn early:</strong> seed 100 coins but Ripened sell value is only 30 coins, a loss of 70 coins at base conditions.</li>
+            <li>Waiting for Ripened doubles the Unripe sell value (×2.0 vs ×1.0) at no extra seed cost, so never sell immediately unless you need the coins for the next seed.</li>
+        </ul>
+        <p class="coverage-note">Early-game numbers assume single harvest and base weight because harvest type and grow time are not documented.</p>
+        </div>
+    </section><section id="best-mid-game-farming-strategy" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Best Mid Game Farming Strategy</h2></div>
+            <p><strong>Strategy:</strong> move to seeds between 501 and 20,000 coins. Only two documented seeds in this range have positive base profit, so check payback before spending.</p>
+        <ul class="answer-list">
+            <li><strong>Beetroot</strong> (seed 2,500 coins): Ripened sell value 7,500 coins, profit 5,000 coins, payback ratio 3.00×.</li>
+            <li><strong>Wheat</strong> (seed 12,000 coins): Ripened sell value 14,400 coins, profit 2,400 coins, payback ratio 1.20×.</li>
+            <li><strong>Check break-even first:</strong> Tomato (seed 4,000, Ripened 120), Strawberry (seed 800, Ripened 64), Mushroom (seed 1,500, Ripened 80), Apple (seed 7,000, Ripened 540), and Rose (seed 10,000, Ripened 640) all lose coins at base conditions. They need Gold variants, Lush ripeness, weight, or mutations to break even.</li>
+            <li>See the full list on <a href="/best-crops-for-profit/#profit-per-harvest">Crop Profit Ranking</a> before buying a mid-game seed.</li>
+        </ul>
+        </div>
+    </section><section id="best-late-game-farming-strategy" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Best Late Game Farming Strategy</h2></div>
+            <p><strong>Strategy:</strong> late-game seeds cost more than their base Ripened value, so profit depends on multipliers rather than the seed alone. Compare the break-even multiplier (Seed Cost ÷ Ripened sell value) with the multipliers you can reliably apply.</p>
+        <div class="table-scroll">
+            <table class="data-table">
+                
+                <thead><tr><th scope="col">Plant</th><th scope="col">Seed Cost</th><th scope="col">Ripened Sell Value</th><th scope="col">Base Profit</th><th scope="col">Break-even Multiplier Needed</th><th scope="col">Verified</th></tr></thead>
+                <tbody>
+                <tr><td><a href="/plants/#plant-banana">🍌 Banana</a></td><td>30,000</td><td>1,500</td><td>-28,500 coins</td><td>20.00× (seed cost ÷ Ripened value)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-plum">🍑 Plum</a></td><td>60,000</td><td>2,000</td><td>-58,000 coins</td><td>30.00× (seed cost ÷ Ripened value)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-potato">🥔 Potato</a></td><td>100,000</td><td>3,000</td><td>-97,000 coins</td><td>33.33× (seed cost ÷ Ripened value)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-cabbage">🥬 Cabbage</a></td><td>150,000</td><td>120,000</td><td>-30,000 coins</td><td>1.25× (seed cost ÷ Ripened value)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-cherry">🍒 Cherry</a></td><td>1,000,000</td><td>16,000</td><td>-984,000 coins</td><td>62.50× (seed cost ÷ Ripened value)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+        <ul class="answer-list">
+            <li><strong>Cabbage</strong> needs ×1.25 over its Ripened value: Lush ripeness alone (×3.0) turns 120,000 into 360,000 against a 150,000 seed cost, and Gold (×5.0) multiplies it further.</li>
+            <li><strong>Cherry</strong> needs ×62.5: even Lush + Gold (×15.0) only reaches 240,000 against a 1,000,000 seed cost, so it needs verified high mutations or much larger weight. Do not assume it is profitable.</li>
+            <li>Weight matters quadratically: doubling crop weight multiplies value by ×4 at any rarity.</li>
+            <li>Multi-mutation stacking is unverified. The <a href="/calculator/">Calculator</a> labels two or more mutations as Unverified/Conflicting.</li>
+        </ul>
+        </div>
+    </section>
+<section id="single-vs-multi-harvest" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Single Harvest vs Multi Harvest</h2></div>
+            <p><strong>Cannot be determined yet.</strong> Harvest Type is <code>null</code> for all 26 plants, so the dataset does not say which crops are single-harvest or multi-harvest.</p>
+        <ul class="answer-list">
+            <li>If a crop is multi-harvest, the first sale recovers the seed cost and later harvests add profit, which changes the best money strategy.</li>
+            <li>Because that is unconfirmed, every calculation on this page assumes one harvest and labels it as such.</li>
+            <li>Test <code>test-010</code> is queued on the <a href="/data/verification/#records">Verification Status page</a>; the ranking will be updated once harvest type is verified.</li>
+        </ul>
+        </div>
+    </section><section id="best-crops-for-seed-payback" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Best Crops for Seed Payback</h2></div>
+            <p>Seed payback ratio = Ripened sell value ÷ Seed Cost. Top 8 seed-shop plants:</p>
+        <div class="table-scroll">
+            <table class="data-table rank-table">
+                
+                <thead><tr><th scope="col">Rank</th><th scope="col">Plant</th><th scope="col">Seed Cost</th><th scope="col">Ripened Sell Value</th><th scope="col">Payback Ratio</th></tr></thead>
+                <tbody>
+                <tr><td>1</td><td><a href="/plants/#plant-beetroot">🥬 Beetroot</a></td><td>2,500</td><td>7,500</td><td>3.00×</td></tr>
+                <tr><td>2</td><td><a href="/plants/#plant-carrot">🥕 Carrot</a></td><td>20</td><td>60</td><td>3.00×</td></tr>
+                <tr><td>3</td><td><a href="/plants/#plant-onion">🧅 Onion</a></td><td>200</td><td>440</td><td>2.20×</td></tr>
+                <tr><td>4</td><td><a href="/plants/#plant-wheat">🌾 Wheat</a></td><td>12,000</td><td>14,400</td><td>1.20×</td></tr>
+                <tr><td>5</td><td><a href="/plants/#plant-cabbage">🥬 Cabbage</a></td><td>150,000</td><td>120,000</td><td>0.80×</td></tr>
+                <tr><td>6</td><td><a href="/plants/#plant-corn">🌽 Corn</a></td><td>100</td><td>30</td><td>0.30×</td></tr>
+                <tr><td>7</td><td><a href="/plants/#plant-strawberry">🍓 Strawberry</a></td><td>800</td><td>64</td><td>0.08×</td></tr>
+                <tr><td>8</td><td><a href="/plants/#plant-apple">🍎 Apple</a></td><td>7,000</td><td>540</td><td>0.08×</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="coverage-note">Full table for all 15 seeds on <a href="/best-crops-for-profit/#seed-payback-ranking">Seed Payback Ranking</a>.</p>
+        </div>
+    </section><section id="best-crops-for-profit-per-hour" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Best Crops for Profit per Hour</h2></div>
+            <p><strong>Not ranked yet.</strong> Grow time is not recorded in the dataset for any plant, so profit per hour cannot be calculated.</p>
+        <ul class="answer-list">
+            <li>The intended formula is <code>Profit per Hour = Profit per Harvest × (3600 ÷ grow time in seconds)</code>.</li>
+            <li>Without grow time, ranking crops by profit per hour would require guessing growth durations, which the site does not do.</li>
+            <li>Until grow time is tested, use <a href="/best-crops-for-profit/#profit-per-harvest">Profit per Harvest</a> and <a href="/best-crops-for-profit/#seed-payback-ranking">Seed Payback</a> as the available measures.</li>
+        </ul>
+        </div>
+    </section><section id="how-mutations-affect-profit" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>How Mutations Affect Profit</h2></div>
+            <p>Mutations multiply the crop's sell value, so for a seed with positive profit they increase profit by the same multiplier. Using Onion (seed 200 coins, base value 220) as an example:</p>
+        <div class="example-grid">
+            <div class="example-card"><h4>Ripened, no mutation</h4><p>Sell value: 440 coins</p><p>Profit: 240 coins</p></div>
+            <div class="example-card"><h4>Ripened + Foggy (×1.25)</h4><p>Sell value: 550 coins</p><p>Profit: 350 coins</p></div>
+            <div class="example-card"><h4>Lush, no mutation</h4><p>Sell value: 660 coins</p><p>Profit: 460 coins</p></div>
+            <div class="example-card"><h4>Ripened + Gold (×5.0)</h4><p>Sell value: 2,200 coins</p><p>Profit: 2,000 coins</p></div>
+            <div class="example-card"><h4>Lush + Gold (×15.0)</h4><p>Sell value: 3,300 coins</p><p>Profit: 3,100 coins</p></div>
+            <div class="example-card"><h4>Ripened + Starstruck (×6.5)</h4><p>Sell value: 2,860 coins</p><p>Profit: 2,660 coins</p></div>
+        </div>
+        <ul class="answer-list">
+            <li>Weather mutations are single multipliers: Foggy ×1.25, Soaked ×1.2, Flooded ×1.75, Chilled ×1.5, Snowy ×2, Sandy ×2.5, Shocked ×4.5, Starstruck ×6.5 (all Community Reported).</li>
+            <li>Admin mutations (Salad ×20, Banned ×20, Meteoric ×10, Nova ×6.5, Galactic ×5, Tidal ×2) are admin-applied and are not part of normal farming income.</li>
+            <li>Combining two mutations is unverified: additive and multiplicative stacking produce different results. See the <a href="/guides/mutation-stacking/">Mutation Stacking Guide</a> and <a href="/mutations/">Mutation Database</a>.</li>
+            <li>For a negative-profit seed, mutations can turn a loss into a profit: Cabbage at Lush (×3.0) sells for 360,000 against a 150,000 seed cost.</li>
+        </ul>
+        </div>
+    </section><section id="how-to-calculate-crop-profit" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>How to Calculate Crop Profit</h2></div>
+            <ol class="answer-steps">
+            <li><strong>Sell value:</strong> <code>round(Base Value × Ripeness × Color Variant × Mutation × (Weight ÷ Base Weight)²)</code>.</li>
+            <li><strong>Profit per harvest:</strong> <code>Sell value − Seed Cost</code>. Plants without a documented seed cost cannot be compared this way.</li>
+            <li><strong>Seed payback:</strong> <code>Sell value ÷ Seed Cost</code>; higher is faster. Harvests to recover seed = <code>ceiling(Seed Cost ÷ Sell value)</code>.</li>
+            <li>Enter your plant and conditions in the <a href="/calculator/">Crop Value Calculator</a>; the formula breakdown shows each factor and its source.</li>
+        </ol>
+        </div>
+    </section><section id="common-farming-mistakes" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Common Farming Mistakes</h2></div>
+            <ul class="answer-list">
+            <li>Buying Corn early: seed 100 coins, Ripened sell value 30 coins — a 70-coin loss at base conditions.</li>
+            <li>Ignoring seed cost when comparing crops: high sell value does not mean high profit (Cabbage sells for 120,000 at Ripened but costs 150,000).</li>
+            <li>Assuming two mutations stack additively or multiplicatively: stacking is unverified and sources conflict.</li>
+            <li>Selling at Unripe: Ripened doubles value (×2.0) and Lush triples it (×3.0) for free.</li>
+            <li>Ignoring weight: the weight factor is squared, so doubling weight quadruples value.</li>
+            <li>Expecting a profit-per-hour answer without grow times, or a repeat-harvest answer without documented harvest types — both are currently unknown.</li>
+            <li>Treating Community Reported numbers as verified: 0 of 26 plant entries and 0 of 17 mutation entries are Verified so far.</li>
+        </ul>
+        </div>
+    </section><section id="methodology" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Methodology &amp; Limitations</h2></div>
+            <ul class="answer-list">
+            <li>All strategies are computed from <code>data/plants.json</code> and <code>data/mutations.json</code> with the shared calculation core.</li>
+            <li>Profit and payback assume one harvest at Ripened, base weight, no color variant, and no mutations unless a section says otherwise.</li>
+            <li>Early, mid, and late game tiers are defined by seed price: ≤500 coins, 501–20,000 coins, and &gt;20,000 coins.</li>
+            <li>Grow time, harvest type, pack contents, and drop rates are not documented and are not estimated.</li>
+        </ul>
+        </div>
+    </section>
+<section id="verification" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Sources &amp; Verification</h2></div>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last Verified</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Method</th><td>Strategies are derived mathematically from community-reported base values, weights, seed costs, ripeness, variants, and mutation multipliers. No in-game test has been recorded yet.</td></tr>
+                <tr><th scope="row">Source Type</th><td><a href="https://garden-horizons.fandom.com/wiki/" target="_blank" rel="noopener">Garden Horizons Wiki (Fandom)</a> <span class="source-type">(Community Report)</span></td></tr>
+                <tr><th scope="row">Evidence</th><td>10 verification records exist, all pending; see /data/verification/.</td></tr>
+                <tr><th scope="row">Known Exceptions</th><td>Harvest type and grow time are missing; seed costs are missing for pack, code, and event plants; mutation stacking is unverified.</td></tr>
+                <tr><th scope="row">Data Status</th><td><span class="status-badge status-Community Reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+        </div>
+    </section>
+
+<section id="faq" class="answer-section faq-section">
+        <div class="container">
+            <div class="section-header"><h2>Money Making FAQ</h2></div>
+            <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    What is the fastest way to make money in Garden Horizons?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>At base conditions, Onion (seed 200 coins, Ripened sell value 440 coins, profit 240 coins) is the best profitable seed in the ≤500-coin tier, and Beetroot (seed 2,500 coins, profit 5,000 coins) is the best in the mid-game tier. Late-game seeds cost more than their base Ripened value and need Lush, Gold, weight, or mutations to profit.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Which crop should a beginner farm first?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Carrot needs only 20 coins and returns 60 coins at Ripened (40 coins profit, 3.00× payback). Onion is the next step at 200 coins (240 coins profit). Avoid Corn: it loses 70 coins at base conditions.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Do mutations increase profit?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes, mutations multiply sell value. Onion jumps from 440 coins at Ripened to 2,200 coins with Gold (×5.0) and 2,860 coins with Starstruck (×6.5). Combining mutations is unverified and is not recommended as a guaranteed strategy.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Why is there no profit per hour ranking?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Profit per hour needs grow time, and grow time is not documented for any plant in the dataset. Ranking by profit per hour would require guessing growth durations, so only profit per harvest and seed payback are published.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Is Cabbage profitable to farm?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Not at base conditions: seed 150,000 coins vs Ripened sell value 120,000 coins. It becomes profitable with a 1.25× multiplier over Ripened value — Lush (×3.0) already gives 360,000 coins — but those multipliers are Community Reported, not verified.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    How do I calculate profit for a specific crop and weight?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Use the <a href="/calculator/">Crop Value Calculator</a> to get the sell value for your plant, weight, ripeness, variant, and mutation, then subtract the seed cost. The <a href="/best-crops-for-profit/">Crop Profit Ranking</a> lists seed costs for every documented seed.</p>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+<section id="related" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Related Pages</h2></div>
+            <div class="related-grid">
+            <a class="related-card" href="/best-crops-for-profit/">
+                <strong>Crop Profit Ranking</strong>
+                <span>Full profit per harvest and seed payback tables.</span>
+            </a>
+            <a class="related-card" href="/best-crops/">
+                <strong>Best Crops</strong>
+                <span>Best crops by sell value, beginners, budget, packs, and mutations.</span>
+            </a>
+            <a class="related-card" href="/calculator/">
+                <strong>Crop Value Calculator</strong>
+                <span>Calculate profit for custom weight, ripeness, variant, and mutation.</span>
+            </a>
+            <a class="related-card" href="/guides/mutation-stacking/">
+                <strong>Mutation Stacking Guide</strong>
+                <span>How multiple mutations combine and what is unverified.</span>
+            </a>
+            <a class="related-card" href="/seeds/">
+                <strong>Seed Database</strong>
+                <span>Seed costs, sources, and payback for every buyable seed.</span>
+            </a>
+            <a class="related-card" href="/plants/">
+                <strong>Plant Database</strong>
+                <span>Base value, base weight, and details for all 26 plants.</span>
+            </a>
+            </div>
+        </div>
+    </section>
+<section id="data-changelog" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Data Changelog</h2></div>
+            <ul class="changelog-list">
+            <li><strong>2026-12-30</strong> — Unified game data source created from legacy calculator data. All 26 plants, 17 mutations, 3 growth stages, 3 color variants, and 7 weather entries previously hardcoded in calculator/calculator-data.js were moved into /data/*.json. Numeric values are unchanged and marked Community Reported because their only source is the Fandom Wiki. Pages: <a href="/calculator/">/calculator/</a>, <a href="/mutations/">/mutations/</a>, <a href="/data/changelog/">/data/changelog/</a>.</li>
+            </ul>
+            <p><a href="/data/changelog/">View the full Garden Horizons Data Changelog →</a></p>
+        </div>
+    </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-entity">
+                <p>GardenHorizons.org is an independent Garden Horizons game data, calculator, and strategy resource for Roblox players.</p>
+            </div>
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>Core Pages</h4>
+                    <div class="footer-links">
+                    <a href="/calculator/">Crop Value Calculator</a>
+                    <a href="/plants/">Plant Database</a>
+                    <a href="/mutations/">Mutation Database</a>
+                    <a href="/best-crops/">Best Crops</a>
+                    <a href="/codes/">Active Codes</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Guides &amp; Rankings</h4>
+                    <div class="footer-links">
+                    <a href="/best-crops-for-profit/">Profit Ranking</a>
+                    <a href="/guides/make-money-fast/">Money Making Guide</a>
+                    <a href="/guides/mutation-stacking/">Mutation Stacking Guide</a>
+                    <a href="/weather/">Weather Database</a>
+                    <a href="/seeds/">Seed Database</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Data &amp; Verification</h4>
+                    <div class="footer-links">
+                    <a href="/data/">Game Data Dataset</a>
+                    <a href="/data/changelog/">Data Changelog</a>
+                    <a href="/data/testing/">Testing Evidence</a>
+                    <a href="/data/verification/">Verification Status</a>
+                    <a href="/data/citation-policy/">Citation Policy</a>
+                    <a href="/about/">About &amp; Policies</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GardenHorizons.org. All rights reserved.</p>
+                <p class="disclaimer">This is an unofficial fan site for Garden Horizons. We are not affiliated with, endorsed by, or sponsored by Roblox Corporation. "Roblox" is a registered trademark of Roblox Corporation.</p>
+            </div>
+        </div>
+    </footer>
+    <div class="lang-selector" id="langSelector" aria-label="Language selector">
+        <button class="lang-selector-btn" id="langSelectorBtn">
+            <span class="lang-current-flag">🌐</span>
+            <span class="lang-current-text">EN</span>
+            <span class="lang-arrow">▾</span>
+        </button>
+        <div class="lang-dropdown" id="langDropdown">
+            <a href="/" class="lang-option active" data-lang="en">🇺🇸 English</a>
+            <a href="/ph/" class="lang-option" data-lang="fil">🇵🇭 Filipino</a>
+            <a href="/vn/" class="lang-option" data-lang="vi">🇻🇳 Tiếng Việt</a>
+        </div>
+    </div>
+    <script src="/main.js"></script>
+    <script src="/search.js"></script>
+    <script src="/highlight.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,6 @@
+id,type,result_mutation_id,inputs,requires_one_of,stacking_result,tested,game_version,verification_status,last_verified,source_ids,notes
+mossy,combine,mossy,"[""foggy"",""chilled""]",[],,false,,community_reported,,"[""fandom-wiki""]","[""Legacy calculator combination rule; not independently verified in-game.""]"
+muddy,combine,muddy,"[""sandy""]","[""flooded"",""soaked""]",,false,,community_reported,,"[""fandom-wiki""]","[""Legacy calculator combination rule; not independently verified in-game.""]"
+frostbit,combine,frostbit,"[""soaked"",""snowy""]",[],,false,,community_reported,,"[""fandom-wiki""]","[""Legacy calculator combination rule; not independently verified in-game.""]"
+flooded+soaked,incompatible,,"[""flooded"",""soaked""]",[],,false,,community_reported,,"[""fandom-wiki""]","[""Legacy calculator incompatibility rule; not independently verified in-game.""]"
+chilled+snowy,incompatible,,"[""chilled"",""snowy""]",[],,false,,community_reported,,"[""fandom-wiki""]","[""Legacy calculator incompatibility rule; not independently verified in-game.""]"

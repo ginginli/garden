@@ -24,3 +24,6 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
+
+# Crawl monitor output (generated daily, kept as CI artifacts)
+reports/

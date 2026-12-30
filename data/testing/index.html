@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Garden Horizons in-game test evidence for the crop value formula: planned tests for weight, ripeness, color variants, mutations, seed cost, and harvest type, with the required evidence format and current results.">
+    <link rel="canonical" href="https://gardenhorizons.org/data/testing/">
+    <link rel="icon" type="image/png" href="/icon.png">
+    <link rel="apple-touch-icon" href="/icon.png">
+    <title>Garden Horizons Testing Evidence – In-Game Formula Tests &amp; Results</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/answer-pages.css">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://gardenhorizons.org/data/testing/#webpage",
+      "url": "https://gardenhorizons.org/data/testing/",
+      "name": "Garden Horizons Testing Evidence – In-Game Formula Tests & Results",
+      "description": "Garden Horizons in-game test evidence for the crop value formula: planned tests for weight, ripeness, color variants, mutations, seed cost, and harvest type, with the required evidence format and current results.",
+      "isPartOf": {
+        "@id": "https://gardenhorizons.org/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Has the Garden Horizons crop value formula been tested in-game?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not yet. All 10 verification records are pending, so the formula and every plant and mutation value remain Community Reported rather than Verified."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a test record need to count as evidence?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A test scenario, game version, test date, public screenshot or recording URL, input conditions, in-game sell value, calculator value, the difference, and a passed or failed conclusion. See Required Evidence Standard."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do pending test cards show \"Not recorded\" everywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because a pending record is a plan, not a result. It has no observed values, no evidence URL, and no tester; showing placeholder results would misrepresent the test as completed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which formulas are queued for testing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ten tests are queued: weight formula, ripeness multiplier, color variant multiplier, single mutation, mutation stacking, combination mutation, plant base value, plant base weight, plant seed cost, and plant harvest type. See the test cards."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "If a test fails, will the site hide it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Failed results are recorded with notes, kept in the Verification Dataset, and linked from the Data Changelog. They trigger a data correction rather than being discarded."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I submit my own test screenshot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Send the plant or mutation, observed value, game version, date, and screenshot or video link through the Feedback page. A reviewer checks the evidence and records it with the verification CLI; it is not marked Verified automatically."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gardenhorizons.org/data/testing/">
+    <meta property="og:title" content="Garden Horizons Testing Evidence – In-Game Formula Tests &amp; Results">
+    <meta property="og:description" content="Garden Horizons in-game test evidence for the crop value formula: planned tests for weight, ripeness, color variants, mutations, seed cost, and harvest type, with the required evidence format and current results.">
+    <meta property="og:image" content="https://gardenhorizons.org/hero.webp">
+    <meta property="og:site_name" content="GardenHorizons.org">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Garden Horizons Testing Evidence – In-Game Formula Tests &amp; Results">
+    <meta name="twitter:description" content="Garden Horizons in-game test evidence for the crop value formula: planned tests for weight, ripeness, color variants, mutations, seed cost, and harvest type, with the required evidence format and current results.">
+    <meta name="twitter:image" content="https://gardenhorizons.org/hero.webp">
+
+    <!-- Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QYW046RLDK"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-QYW046RLDK');
+    </script>
+    <script src="https://analytics.ahrefs.com/analytics.js" data-key="qkyXit7blqJxnl5ayssTNA" async></script>
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a href="/" class="logo">
+                <span class="text-green">Garden</span> <span class="text-orange">Horizons</span>
+            </a>
+            <nav class="nav-menu" aria-label="Main navigation">
+                <a href="/">Home</a>
+                <a href="/stock/">Live Stock</a>
+                <a href="/calculator/">Calculator</a>
+                <a href="/codes/">Codes</a>
+                <a href="/adminabuse/">Admin Abuse</a>
+                <a href="/updates/">Updates</a>
+                <a href="/mutations/">Mutations</a>
+                <a href="/secrets/">Secrets</a>
+                <a href="/feedback/">Feedback</a>
+            </nav>
+            <div class="header-right">
+                <div class="nav-search-wrapper" id="navSearchWrapper">
+                    <svg class="nav-search-icon" viewBox="0 0 24 24" width="18" height="18">
+                        <path fill="currentColor" d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                    </svg>
+                    <input type="text" class="nav-search-input" id="navSearchInput" placeholder="Search pages..." autocomplete="off">
+                    <kbd class="nav-search-kbd">Ctrl+K</kbd>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+<main>
+    <section class="hero-section answer-hero">
+        <div class="container">
+            <div class="hero-content answer-hero-content">
+                <div class="hero-text">
+                    <span class="badge">Verification Evidence</span>
+                    <h1>Garden Horizons Testing Evidence</h1>
+                    <p>Planned in-game tests, the evidence format each test requires, and the current confirmed results (none completed yet).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<section class="direct-answer" id="direct-answer" aria-label="Direct answer">
+        <div class="container">
+            <p class="direct-answer-label">Direct Answer</p>
+            <p>No in-game Garden Horizons test has been completed yet. The Verification Dataset lists 10 planned tests covering the weight formula, ripeness, color variants, single mutations, mutation stacking, combo mutations, base value, base weight, seed cost, and harvest type.</p>
+            <p>This page defines the required evidence format — game version, date, screenshot or recording, inputs, observed value, calculated value, and difference — so results can be recorded honestly instead of claiming &quot;tested&quot; without evidence.</p>
+        </div>
+    </section>
+<section id="key-facts" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Key Facts</h2></div>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Planned tests (pending)</th><td>10</td></tr>
+                <tr><th scope="row">Completed tests</th><td>0</td></tr>
+                <tr><th scope="row">Passed tests</th><td>0</td></tr>
+                <tr><th scope="row">Evidence links recorded</th><td>0</td></tr>
+                <tr><th scope="row">Game version recorded</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last verification date</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Data status</th><td><span class="status-badge status-unverified">Unverified</span></td></tr>
+                <tr><th scope="row">Verification dataset</th><td><a href="/api/data/verification.json">JSON</a> · <a href="/api/data/verification.csv">CSV</a></td></tr>
+                </tbody>
+            </table>
+        </div>
+        </div>
+    </section>
+
+<div class="table-scroll">
+            <table class="data-table">
+                <caption>All 10 verification records (pending records contain no results)</caption>
+                <thead><tr><th scope="col">Record</th><th scope="col">Test</th><th scope="col">Plant</th><th scope="col">Game Version</th><th scope="col">Tested At</th><th scope="col">Expected</th><th scope="col">Observed</th><th scope="col">Difference</th><th scope="col">Evidence</th><th scope="col">Result</th><th scope="col">Tester</th></tr></thead>
+                <tbody>
+                <tr><td><a href="#test-001">test-001</a></td><td>Crop Weight Formula Test</td><td>Carrot</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>pending</td><td>Not recorded</td></tr>
+                <tr><td><a href="#test-002">test-002</a></td><td>Ripeness Multiplier Test</td><td>Carrot</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>pending</td><td>Not recorded</td></tr>
+                <tr><td><a href="#test-003">test-003</a></td><td>Color Variant Multiplier Test</td><td>Carrot</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>pending</td><td>Not recorded</td></tr>
+                <tr><td><a href="#test-004">test-004</a></td><td>Single Mutation Multiplier Test</td><td>Carrot</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>pending</td><td>Not recorded</td></tr>
+                <tr><td><a href="#test-005">test-005</a></td><td>Mutation Stacking Test</td><td>Carrot</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>pending</td><td>Not recorded</td></tr>
+                <tr><td><a href="#test-006">test-006</a></td><td>Combination Mutation Test</td><td>Carrot</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>pending</td><td>Not recorded</td></tr>
+                <tr><td><a href="#test-007">test-007</a></td><td>Plant Base Value Test</td><td>Carrot</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>pending</td><td>Not recorded</td></tr>
+                <tr><td><a href="#test-008">test-008</a></td><td>Plant Base Weight Test</td><td>Carrot</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>pending</td><td>Not recorded</td></tr>
+                <tr><td><a href="#test-009">test-009</a></td><td>Plant Seed Cost Test</td><td>Carrot</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>pending</td><td>Not recorded</td></tr>
+                <tr><td><a href="#test-010">test-010</a></td><td>Plant Harvest Type Test</td><td>Carrot</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td><td>pending</td><td>Not recorded</td></tr>
+                </tbody>
+            </table>
+        </div><section id="test-cards" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Test Records</h2></div>
+            <p>Each card follows the same evidence template. Pending tests are a published test queue: fields stay "Not recorded" until a real in-game test is logged.</p>
+        <div class="plant-grid">
+        <article class="plant-card" id="test-001">
+            <h3>test-001 — Crop Weight Formula Test</h3>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Test</th><td>test-001 — Crop Weight Formula Test</td></tr>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Date</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Plant</th><td>Carrot</td></tr>
+                <tr><th scope="row">Base Weight</th><td>0.07</td></tr>
+                <tr><th scope="row">Input Conditions</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Observed Weight</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Observed Sell Value</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Calculated Sell Value</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Difference</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Evidence</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Result</th><td>pending</td></tr>
+                <tr><th scope="row">Tester</th><td>Not recorded</td></tr>
+                </tbody>
+            </table>
+        </div>
+            <ul class="answer-list plant-notes">
+                <li><strong>Notes:</strong> Planned: compare in-game sell value at base weight and at least one non-base weight.</li>
+                <li><strong>Status:</strong> Planned test — no result or evidence recorded yet. This card is not a test result.</li>
+            </ul>
+            <p class="plant-actions">
+                <a href="/data/verification/#records">Verification records</a>
+                <a href="/calculator/">Open Calculator</a>
+                <a href="/data/citation-policy/">Citation policy</a>
+            </p>
+        </article>
+        <article class="plant-card" id="test-002">
+            <h3>test-002 — Ripeness Multiplier Test</h3>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Test</th><td>test-002 — Ripeness Multiplier Test</td></tr>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Date</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Plant</th><td>Carrot</td></tr>
+                <tr><th scope="row">Base Weight</th><td>0.07</td></tr>
+                <tr><th scope="row">Input Conditions</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Observed Weight</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Observed Sell Value</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Calculated Sell Value</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Difference</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Evidence</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Result</th><td>pending</td></tr>
+                <tr><th scope="row">Tester</th><td>Not recorded</td></tr>
+                </tbody>
+            </table>
+        </div>
+            <ul class="answer-list plant-notes">
+                <li><strong>Notes:</strong> Planned: record sell value at Unripe, Ripened, and Lush stages.</li>
+                <li><strong>Status:</strong> Planned test — no result or evidence recorded yet. This card is not a test result.</li>
+            </ul>
+            <p class="plant-actions">
+                <a href="/data/verification/#records">Verification records</a>
+                <a href="/calculator/">Open Calculator</a>
+                <a href="/data/citation-policy/">Citation policy</a>
+            </p>
+        </article>
+        <article class="plant-card" id="test-003">
+            <h3>test-003 — Color Variant Multiplier Test</h3>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Test</th><td>test-003 — Color Variant Multiplier Test</td></tr>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Date</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Plant</th><td>Carrot</td></tr>
+                <tr><th scope="row">Base Weight</th><td>0.07</td></tr>
+                <tr><th scope="row">Input Conditions</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Observed Weight</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Observed Sell Value</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Calculated Sell Value</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Difference</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Evidence</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Result</th><td>pending</td></tr>
+                <tr><th scope="row">Tester</th><td>Not recorded</td></tr>
+                </tbody>
+            </table>
+        </div>
+            <ul class="answer-list plant-notes">
+                <li><strong>Notes:</strong> Planned: record sell value for None, Silver, and Gold variants.</li>
+                <li><strong>Status:</strong> Planned test — no result or evidence recorded yet. This card is not a test result.</li>
+            </ul>
+            <p class="plant-actions">
+                <a href="/data/verification/#records">Verification records</a>
+                <a href="/calculator/">Open Calculator</a>
+                <a href="/data/citation-policy/">Citation policy</a>
+            </p>
+        </article>
+        <article class="plant-card" id="test-004">
+            <h3>test-004 — Single Mutation Multiplier Test</h3>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Test</th><td>test-004 — Single Mutation Multiplier Test</td></tr>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Date</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Plant</th><td>Carrot</td></tr>
+                <tr><th scope="row">Base Weight</th><td>0.07</td></tr>
+                <tr><th scope="row">Input Conditions</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Observed Weight</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Observed Sell Value</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Calculated Sell Value</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Difference</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Evidence</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Result</th><td>pending</td></tr>
+                <tr><th scope="row">Tester</th><td>Not recorded</td></tr>
+                </tbody>
+            </table>
+        </div>
+            <ul class="answer-list plant-notes">
+                <li><strong>Notes:</strong> Planned: record sell value with one mutation applied.</li>
+                <li><strong>Status:</strong> Planned test — no result or evidence recorded yet. This card is not a test result.</li>
+            </ul>
+            <p class="plant-actions">
+                <a href="/data/verification/#records">Verification records</a>
+                <a href="/calculator/">Open Calculator</a>
+                <a href="/data/citation-policy/">Citation policy</a>
+            </p>
+        </article>
+        <article class="plant-card" id="test-005">
+            <h3>test-005 — Mutation Stacking Test</h3>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Test</th><td>test-005 — Mutation Stacking Test</td></tr>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Date</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Plant</th><td>Carrot</td></tr>
+                <tr><th scope="row">Base Weight</th><td>0.07</td></tr>
+                <tr><th scope="row">Input Conditions</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Observed Weight</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Observed Sell Value</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Calculated Sell Value</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Difference</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Evidence</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Result</th><td>pending</td></tr>
+                <tr><th scope="row">Tester</th><td>Not recorded</td></tr>
+                </tbody>
+            </table>
+        </div>
+            <ul class="answer-list plant-notes">
+                <li><strong>Notes:</strong> Planned: record sell value with two known mutations on the same crop to determine whether stacking is additive or multiplicative.</li>
+                <li><strong>Status:</strong> Planned test — no result or evidence recorded yet. This card is not a test result.</li>
+            </ul>
+            <p class="plant-actions">
+                <a href="/data/verification/#records">Verification records</a>
+                <a href="/calculator/">Open Calculator</a>
+                <a href="/data/citation-policy/">Citation policy</a>
+            </p>
+        </article>
+        <article class="plant-card" id="test-006">
+            <h3>test-006 — Combination Mutation Test</h3>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Test</th><td>test-006 — Combination Mutation Test</td></tr>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Date</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Plant</th><td>Carrot</td></tr>
+                <tr><th scope="row">Base Weight</th><td>0.07</td></tr>
+                <tr><th scope="row">Input Conditions</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Observed Weight</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Observed Sell Value</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Calculated Sell Value</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Difference</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Evidence</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Result</th><td>pending</td></tr>
+                <tr><th scope="row">Tester</th><td>Not recorded</td></tr>
+                </tbody>
+            </table>
+        </div>
+            <ul class="answer-list plant-notes">
+                <li><strong>Notes:</strong> Planned: verify combo mutation results and multipliers.</li>
+                <li><strong>Status:</strong> Planned test — no result or evidence recorded yet. This card is not a test result.</li>
+            </ul>
+            <p class="plant-actions">
+                <a href="/data/verification/#records">Verification records</a>
+                <a href="/calculator/">Open Calculator</a>
+                <a href="/data/citation-policy/">Citation policy</a>
+            </p>
+        </article>
+        <article class="plant-card" id="test-007">
+            <h3>test-007 — Plant Base Value Test</h3>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Test</th><td>test-007 — Plant Base Value Test</td></tr>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Date</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Plant</th><td>Carrot</td></tr>
+                <tr><th scope="row">Base Weight</th><td>0.07</td></tr>
+                <tr><th scope="row">Input Conditions</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Observed Weight</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Observed Sell Value</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Calculated Sell Value</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Difference</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Evidence</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Result</th><td>pending</td></tr>
+                <tr><th scope="row">Tester</th><td>Not recorded</td></tr>
+                </tbody>
+            </table>
+        </div>
+            <ul class="answer-list plant-notes">
+                <li><strong>Notes:</strong> Planned: record base sell value of Carrot at default weight.</li>
+                <li><strong>Status:</strong> Planned test — no result or evidence recorded yet. This card is not a test result.</li>
+            </ul>
+            <p class="plant-actions">
+                <a href="/data/verification/#records">Verification records</a>
+                <a href="/calculator/">Open Calculator</a>
+                <a href="/data/citation-policy/">Citation policy</a>
+            </p>
+        </article>
+        <article class="plant-card" id="test-008">
+            <h3>test-008 — Plant Base Weight Test</h3>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Test</th><td>test-008 — Plant Base Weight Test</td></tr>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Date</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Plant</th><td>Carrot</td></tr>
+                <tr><th scope="row">Base Weight</th><td>0.07</td></tr>
+                <tr><th scope="row">Input Conditions</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Observed Weight</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Observed Sell Value</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Calculated Sell Value</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Difference</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Evidence</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Result</th><td>pending</td></tr>
+                <tr><th scope="row">Tester</th><td>Not recorded</td></tr>
+                </tbody>
+            </table>
+        </div>
+            <ul class="answer-list plant-notes">
+                <li><strong>Notes:</strong> Planned: record default weight and displayed weight precision.</li>
+                <li><strong>Status:</strong> Planned test — no result or evidence recorded yet. This card is not a test result.</li>
+            </ul>
+            <p class="plant-actions">
+                <a href="/data/verification/#records">Verification records</a>
+                <a href="/calculator/">Open Calculator</a>
+                <a href="/data/citation-policy/">Citation policy</a>
+            </p>
+        </article>
+        <article class="plant-card" id="test-009">
+            <h3>test-009 — Plant Seed Cost Test</h3>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Test</th><td>test-009 — Plant Seed Cost Test</td></tr>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Date</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Plant</th><td>Carrot</td></tr>
+                <tr><th scope="row">Base Weight</th><td>0.07</td></tr>
+                <tr><th scope="row">Input Conditions</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Observed Weight</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Observed Sell Value</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Calculated Sell Value</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Difference</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Evidence</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Result</th><td>pending</td></tr>
+                <tr><th scope="row">Tester</th><td>Not recorded</td></tr>
+                </tbody>
+            </table>
+        </div>
+            <ul class="answer-list plant-notes">
+                <li><strong>Notes:</strong> Planned: record Bill&#39;s Seed Shop price.</li>
+                <li><strong>Status:</strong> Planned test — no result or evidence recorded yet. This card is not a test result.</li>
+            </ul>
+            <p class="plant-actions">
+                <a href="/data/verification/#records">Verification records</a>
+                <a href="/calculator/">Open Calculator</a>
+                <a href="/data/citation-policy/">Citation policy</a>
+            </p>
+        </article>
+        <article class="plant-card" id="test-010">
+            <h3>test-010 — Plant Harvest Type Test</h3>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Test</th><td>test-010 — Plant Harvest Type Test</td></tr>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Date</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Plant</th><td>Carrot</td></tr>
+                <tr><th scope="row">Base Weight</th><td>0.07</td></tr>
+                <tr><th scope="row">Input Conditions</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Observed Weight</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Observed Sell Value</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Calculated Sell Value</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Difference</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Evidence</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Result</th><td>pending</td></tr>
+                <tr><th scope="row">Tester</th><td>Not recorded</td></tr>
+                </tbody>
+            </table>
+        </div>
+            <ul class="answer-list plant-notes">
+                <li><strong>Notes:</strong> Planned: confirm whether the plant can be harvested more than once.</li>
+                <li><strong>Status:</strong> Planned test — no result or evidence recorded yet. This card is not a test result.</li>
+            </ul>
+            <p class="plant-actions">
+                <a href="/data/verification/#records">Verification records</a>
+                <a href="/calculator/">Open Calculator</a>
+                <a href="/data/citation-policy/">Citation policy</a>
+            </p>
+        </article>
+        </div>
+        </div>
+    </section>
+<section id="evidence-standard" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Required Evidence Standard</h2></div>
+            <ol class="answer-steps">
+            <li><strong>Test scenario:</strong> one clear question per record, such as "Crop Weight Formula" or "Mutation Stacking Test".</li>
+            <li><strong>Game version:</strong> the version shown in the Roblox experience at test time. If it cannot be determined, record that limitation instead of guessing.</li>
+            <li><strong>Test date:</strong> the real date the test was performed in-game.</li>
+            <li><strong>In-game screenshot or recording:</strong> a public URL to an unedited image or clip showing the crop, its weight or sell value, and the inputs (stage, variant, mutation).</li>
+            <li><strong>Input conditions:</strong> plant, observed weight, ripeness, color variant, and mutation selection.</li>
+            <li><strong>In-game displayed value vs Calculator value:</strong> record the sell value shown in-game and the value calculated with the published formula, then compute the difference.</li>
+            <li><strong>Conclusion:</strong> <code>passed</code> only when observed and calculated values match within rounding; <code>failed</code> when they do not, with notes explaining the mismatch. A failed test is kept, not deleted.</li>
+        </ol>
+        </div>
+    </section><section id="submission" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>How Test Evidence Is Recorded</h2></div>
+            <p>Verification records are edited only through the local review CLI so every change is validated and logged. Run these commands from the site repository:</p>
+        <pre class="formula-box"><code>node scripts/verify-data.js list --status pending
+node scripts/verify-data.js complete test-001 \
+  --result passed \
+  --game-version "&lt;observed version&gt;" \
+  --expected 60 \
+  --observed 60 \
+  --evidence "&lt;public screenshot or video URL&gt;" \
+  --tester "&lt;name&gt;" \
+  --date 2026-12-30 \
+  --verify-target plants:carrot</code></pre>
+        <ul class="answer-list">
+            <li>Completing a record requires observed value, expected value, game version, test date, evidence URL, and tester. The CLI refuses incomplete records.</li>
+            <li>Promoting a data entry to Verified requires a completed, passed test with evidence; a pending record never changes data status.</li>
+            <li>Every completion appends an entry to the <a href="/data/changelog/">Data Changelog</a> and regenerates <a href="/data/verification/">Verification Status</a> and this page.</li>
+            <li>To suggest a new test or submit evidence without editing files, use the <a href="/feedback/">Feedback page</a>. Community submissions are reviewed before they enter the dataset and are not marked Verified automatically.</li>
+        </ul>
+        </div>
+    </section><section id="methodology" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Methodology &amp; Limitations</h2></div>
+            <ul class="answer-list">
+            <li>Generated from <code>data/verification-records.json</code> by <code>node scripts/build.js</code>; this page does not maintain separate test data.</li>
+            <li>The calculator implements the published formula: <code>round(Base Value × Ripeness × Variant × Mutation × (Weight ÷ Base Weight)²)</code>.</li>
+            <li>No in-game test has been performed yet, so every test card shows "Not recorded" for game version, evidence, expected value, and observed value.</li>
+            <li>Calculator expected values become meaningful once input conditions and the current formula version are recorded alongside the test.</li>
+            <li>Community Reported data is not upgraded to Verified by adding a planned test; only completed, passed records with evidence can do that.</li>
+        </ul>
+        </div>
+    </section>
+<section id="verification" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Sources &amp; Verification</h2></div>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last Verified</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Method</th><td>In-game testing against the published crop value formula, recorded through node scripts/verify-data.js with screenshots or recordings. No test has been completed yet.</td></tr>
+                <tr><th scope="row">Source Type</th><td>In-game test <span class="source-type">(In-Game Test)</span><br><a href="https://garden-horizons.fandom.com/wiki/" target="_blank" rel="noopener">Garden Horizons Wiki (Fandom)</a> <span class="source-type">(Community Report)</span></td></tr>
+                <tr><th scope="row">Evidence</th><td>10 verification records exist: 10 pending, 0 completed, 0 with evidence URLs.</td></tr>
+                <tr><th scope="row">Known Exceptions</th><td>No observed values, test dates, game versions, or evidence are recorded yet; all test cards are plans.</td></tr>
+                <tr><th scope="row">Data Status</th><td><span class="status-badge status-unverified">Unverified</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+        </div>
+    </section>
+
+<section id="faq" class="answer-section faq-section">
+        <div class="container">
+            <div class="section-header"><h2>Testing Evidence FAQ</h2></div>
+            <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Has the Garden Horizons crop value formula been tested in-game?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Not yet. All 10 verification records are pending, so the formula and every plant and mutation value remain Community Reported rather than Verified.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    What does a test record need to count as evidence?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>A test scenario, game version, test date, public screenshot or recording URL, input conditions, in-game sell value, calculator value, the difference, and a passed or failed conclusion. See <a href="#evidence-standard">Required Evidence Standard</a>.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Why do pending test cards show &quot;Not recorded&quot; everywhere?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Because a pending record is a plan, not a result. It has no observed values, no evidence URL, and no tester; showing placeholder results would misrepresent the test as completed.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Which formulas are queued for testing?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Ten tests are queued: weight formula, ripeness multiplier, color variant multiplier, single mutation, mutation stacking, combination mutation, plant base value, plant base weight, plant seed cost, and plant harvest type. See the <a href="#test-cards">test cards</a>.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    If a test fails, will the site hide it?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>No. Failed results are recorded with notes, kept in the Verification Dataset, and linked from the Data Changelog. They trigger a data correction rather than being discarded.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    How can I submit my own test screenshot?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Send the plant or mutation, observed value, game version, date, and screenshot or video link through the <a href="/feedback/">Feedback page</a>. A reviewer checks the evidence and records it with the verification CLI; it is not marked Verified automatically.</p>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+<section id="related" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Related Pages</h2></div>
+            <div class="related-grid">
+            <a class="related-card" href="/data/verification/">
+                <strong>Verification Status</strong>
+                <span>Status definitions and all verification records.</span>
+            </a>
+            <a class="related-card" href="/data/">
+                <strong>Game Data Dataset</strong>
+                <span>Download plants, mutations, and verification datasets.</span>
+            </a>
+            <a class="related-card" href="/data/changelog/">
+                <strong>Data Changelog</strong>
+                <span>Track data and verification changes.</span>
+            </a>
+            <a class="related-card" href="/calculator/">
+                <strong>Crop Value Calculator</strong>
+                <span>Reproduce the formula for any input combination.</span>
+            </a>
+            <a class="related-card" href="/plants/">
+                <strong>Plant Database</strong>
+                <span>Base values and base weights used in tests.</span>
+            </a>
+            <a class="related-card" href="/mutations/">
+                <strong>Mutation Database</strong>
+                <span>Multipliers and triggers used in mutation tests.</span>
+            </a>
+            </div>
+        </div>
+    </section>
+<section id="data-changelog" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Data Changelog</h2></div>
+            <ul class="changelog-list">
+            <li><strong>2026-12-30</strong> — Unified game data source created from legacy calculator data. All 26 plants, 17 mutations, 3 growth stages, 3 color variants, and 7 weather entries previously hardcoded in calculator/calculator-data.js were moved into /data/*.json. Numeric values are unchanged and marked Community Reported because their only source is the Fandom Wiki. Pages: <a href="/calculator/">/calculator/</a>, <a href="/mutations/">/mutations/</a>, <a href="/data/changelog/">/data/changelog/</a>.</li>
+            </ul>
+            <p><a href="/data/changelog/">View the full Garden Horizons Data Changelog →</a></p>
+        </div>
+    </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-entity">
+                <p>GardenHorizons.org is an independent Garden Horizons game data, calculator, and strategy resource for Roblox players.</p>
+            </div>
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>Core Pages</h4>
+                    <div class="footer-links">
+                    <a href="/calculator/">Crop Value Calculator</a>
+                    <a href="/plants/">Plant Database</a>
+                    <a href="/mutations/">Mutation Database</a>
+                    <a href="/best-crops/">Best Crops</a>
+                    <a href="/codes/">Active Codes</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Guides &amp; Rankings</h4>
+                    <div class="footer-links">
+                    <a href="/best-crops-for-profit/">Profit Ranking</a>
+                    <a href="/guides/make-money-fast/">Money Making Guide</a>
+                    <a href="/guides/mutation-stacking/">Mutation Stacking Guide</a>
+                    <a href="/weather/">Weather Database</a>
+                    <a href="/seeds/">Seed Database</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Data &amp; Verification</h4>
+                    <div class="footer-links">
+                    <a href="/data/">Game Data Dataset</a>
+                    <a href="/data/changelog/">Data Changelog</a>
+                    <a href="/data/testing/">Testing Evidence</a>
+                    <a href="/data/verification/">Verification Status</a>
+                    <a href="/data/citation-policy/">Citation Policy</a>
+                    <a href="/about/">About &amp; Policies</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GardenHorizons.org. All rights reserved.</p>
+                <p class="disclaimer">This is an unofficial fan site for Garden Horizons. We are not affiliated with, endorsed by, or sponsored by Roblox Corporation. "Roblox" is a registered trademark of Roblox Corporation.</p>
+            </div>
+        </div>
+    </footer>
+    <div class="lang-selector" id="langSelector" aria-label="Language selector">
+        <button class="lang-selector-btn" id="langSelectorBtn">
+            <span class="lang-current-flag">🌐</span>
+            <span class="lang-current-text">EN</span>
+            <span class="lang-arrow">▾</span>
+        </button>
+        <div class="lang-dropdown" id="langDropdown">
+            <a href="/" class="lang-option active" data-lang="en">🇺🇸 English</a>
+            <a href="/ph/" class="lang-option" data-lang="fil">🇵🇭 Filipino</a>
+            <a href="/vn/" class="lang-option" data-lang="vi">🇻🇳 Tiếng Việt</a>
+        </div>
+    </div>
+    <script src="/main.js"></script>
+    <script src="/search.js"></script>
+    <script src="/highlight.js"></script>
+
+</body>
+</html>

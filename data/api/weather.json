@@ -1,0 +1,156 @@
+{
+  "dataset": "weather",
+  "title": "Weather Dataset",
+  "description": "All documented Garden Horizons weather types and the mutations they trigger.",
+  "data_version": "2026-12-30",
+  "schema_version": "1.0",
+  "game_version": null,
+  "last_verified": null,
+  "updated_at": "2026-12-30",
+  "verification_status": "community_reported",
+  "verification_status_label": "Community Reported",
+  "source_ids": [
+    "fandom-wiki"
+  ],
+  "sources": [
+    {
+      "id": "fandom-wiki",
+      "name": "Garden Horizons Wiki (Fandom)",
+      "type": "community_report",
+      "type_label": "Community Report",
+      "url": "https://garden-horizons.fandom.com/wiki/"
+    }
+  ],
+  "citation_url": "https://gardenhorizons.org/api/data/weather.json",
+  "html_url": "https://gardenhorizons.org/weather/",
+  "license_url": "https://gardenhorizons.org/data/citation-policy/",
+  "record_count": 7,
+  "records": [
+    {
+      "id": "sunny",
+      "name": "Sunny",
+      "emoji": "☀️",
+      "mutations": [],
+      "growth_effect": null,
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Weather-to-mutation mapping inherited from legacy calculator trigger labels; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "fog",
+      "name": "Fog",
+      "emoji": "🌫️",
+      "mutations": [
+        "foggy"
+      ],
+      "growth_effect": null,
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Weather-to-mutation mapping inherited from legacy calculator trigger labels; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "rain",
+      "name": "Rain",
+      "emoji": "🌧️",
+      "mutations": [
+        "soaked",
+        "flooded"
+      ],
+      "growth_effect": null,
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Weather-to-mutation mapping inherited from legacy calculator trigger labels; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "snowstorm",
+      "name": "Snowstorm",
+      "emoji": "❄️",
+      "mutations": [
+        "chilled",
+        "snowy"
+      ],
+      "growth_effect": null,
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Weather-to-mutation mapping inherited from legacy calculator trigger labels; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "sandstorm",
+      "name": "Sandstorm",
+      "emoji": "🏜️",
+      "mutations": [
+        "sandy"
+      ],
+      "growth_effect": null,
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Weather-to-mutation mapping inherited from legacy calculator trigger labels; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "storm",
+      "name": "Storm",
+      "emoji": "⛈️",
+      "mutations": [
+        "shocked"
+      ],
+      "growth_effect": null,
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Weather-to-mutation mapping inherited from legacy calculator trigger labels; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "starfall",
+      "name": "Starfall",
+      "emoji": "🌠",
+      "mutations": [
+        "starstruck"
+      ],
+      "growth_effect": null,
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Weather-to-mutation mapping inherited from legacy calculator trigger labels; not independently verified in-game."
+      ]
+    }
+  ]
+}

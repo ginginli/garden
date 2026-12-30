@@ -4,155 +4,1536 @@
       "url": "/",
       "title": "Garden Horizons | The Ultimate Roblox Farming Experience",
       "headings": [
-        {"level": 1, "text": "Garden Horizons"},
-        {"level": 2, "text": "Features about Garden Horizons"},
-        {"level": 3, "text": "The 5-Minute Rush"},
-        {"level": 3, "text": "Dynamic Weather in Garden Horizons"},
-        {"level": 3, "text": "Flora Diary & Real Learning"},
-        {"level": 2, "text": "What is Garden Horizons?"},
-        {"level": 2, "text": "How to Play Garden Horizons"},
-        {"level": 3, "text": "Choose & Plant in Garden Horizons"},
-        {"level": 3, "text": "Tend & Ripen"},
-        {"level": 3, "text": "Harvest & Expand"},
-        {"level": 2, "text": "Why Garden Horizons?"},
-        {"level": 3, "text": "Fast-Paced Economy"},
-        {"level": 3, "text": "Ripeness Strategy"},
-        {"level": 3, "text": "Real Learning"},
-        {"level": 3, "text": "Mutation System"},
-        {"level": 2, "text": "Frequently Asked Questions"},
-        {"level": 2, "text": "Garden Horizons - Complete Game Guide & Free Tools"}
+        {
+          "level": 1,
+          "text": "Garden Horizons"
+        },
+        {
+          "level": 2,
+          "text": "Features about Garden Horizons"
+        },
+        {
+          "level": 3,
+          "text": "The 5-Minute Rush"
+        },
+        {
+          "level": 3,
+          "text": "Dynamic Weather in Garden Horizons"
+        },
+        {
+          "level": 3,
+          "text": "Flora Diary & Real Learning"
+        },
+        {
+          "level": 2,
+          "text": "What is Garden Horizons?"
+        },
+        {
+          "level": 2,
+          "text": "How to Play Garden Horizons"
+        },
+        {
+          "level": 3,
+          "text": "Choose & Plant in Garden Horizons"
+        },
+        {
+          "level": 3,
+          "text": "Tend & Ripen"
+        },
+        {
+          "level": 3,
+          "text": "Harvest & Expand"
+        },
+        {
+          "level": 2,
+          "text": "Why Garden Horizons?"
+        },
+        {
+          "level": 3,
+          "text": "Fast-Paced Economy"
+        },
+        {
+          "level": 3,
+          "text": "Ripeness Strategy"
+        },
+        {
+          "level": 3,
+          "text": "Real Learning"
+        },
+        {
+          "level": 3,
+          "text": "Mutation System"
+        },
+        {
+          "level": 2,
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": 2,
+          "text": "Garden Horizons - Complete Game Guide & Free Tools"
+        }
       ]
     },
     {
-      "url": "/calculator/",
-      "title": "Garden Horizons Calculator - Profit & Value Calculator",
+      "url": "/about/",
+      "title": "About GardenHorizons.org – Editorial, Data Verification & Correction Policies",
       "headings": [
-        {"level": 1, "text": "Garden Horizons Calculator"},
-        {"level": 2, "text": "Calculate Your Profit"},
-        {"level": 2, "text": "Crop Value Chart"},
-        {"level": 2, "text": "How to Use the Calculator"},
-        {"level": 3, "text": "Select Your Crop"},
-        {"level": 3, "text": "Enter Growth Time"},
-        {"level": 3, "text": "Calculate Profit"}
-      ]
-    },
-    {
-      "url": "/stock/",
-      "title": "Garden Horizons Live Stock Tracker - Real-Time Updates",
-      "headings": [
-        {"level": 1, "text": "Live Stock Tracker"},
-        {"level": 2, "text": "Current Stock Status"},
-        {"level": 3, "text": "Bill's Seed Shop"},
-        {"level": 3, "text": "Molly's Gear Shop"},
-        {"level": 3, "text": "Weather System"},
-        {"level": 2, "text": "What is Live Stock?"},
-        {"level": 2, "text": "How to Track Stock"},
-        {"level": 2, "text": "Why Live Stock Matters"},
-        {"level": 2, "text": "Frequently Asked Questions"}
-      ]
-    },
-    {
-      "url": "/codes/",
-      "title": "Garden Horizons Codes - Free Rewards & Gems",
-      "headings": [
-        {"level": 1, "text": "Garden Horizons Codes"},
-        {"level": 2, "text": "Active Codes"},
-        {"level": 2, "text": "Expired Codes"},
-        {"level": 2, "text": "How to Redeem Codes"},
-        {"level": 2, "text": "Codes Information"}
+        {
+          "level": 1,
+          "text": "About GardenHorizons.org"
+        },
+        {
+          "level": 2,
+          "text": "Key Facts"
+        },
+        {
+          "level": 2,
+          "text": "About GardenHorizons.org"
+        },
+        {
+          "level": 2,
+          "text": "Data Verification Policy"
+        },
+        {
+          "level": 2,
+          "text": "Editorial Policy"
+        },
+        {
+          "level": 2,
+          "text": "Correction Policy"
+        },
+        {
+          "level": 2,
+          "text": "Source Policy"
+        },
+        {
+          "level": 2,
+          "text": "Game Version Policy"
+        },
+        {
+          "level": 2,
+          "text": "Sources & Verification"
+        },
+        {
+          "level": 2,
+          "text": "About GardenHorizons.org FAQ"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
+        },
+        {
+          "level": 2,
+          "text": "Data Changelog"
+        }
       ]
     },
     {
       "url": "/adminabuse/",
       "title": "Garden Horizons Admin Abuse - Event Countdown",
       "headings": [
-        {"level": 1, "text": "Admin Abuse Event Countdown"},
-        {"level": 2, "text": "The Mythical Update"},
-        {"level": 3, "text": "Countdown to Mythical Update"},
-        {"level": 2, "text": "What to Expect"},
-        {"level": 2, "text": "Event Timeline"},
-        {"level": 2, "text": "Community Theories"}
+        {
+          "level": 1,
+          "text": "Admin Abuse Event Countdown"
+        },
+        {
+          "level": 2,
+          "text": "The Mythical Update"
+        },
+        {
+          "level": 3,
+          "text": "Countdown to Mythical Update"
+        },
+        {
+          "level": 2,
+          "text": "What to Expect"
+        },
+        {
+          "level": 2,
+          "text": "Event Timeline"
+        },
+        {
+          "level": 2,
+          "text": "Community Theories"
+        }
       ]
     },
     {
-      "url": "/updates/",
-      "title": "Garden Horizons Updates - Latest Game News",
+      "url": "/best-crops-for-profit/",
+      "title": "Garden Horizons Crop Profit Ranking – Profit per Harvest & Seed Payback",
       "headings": [
-        {"level": 1, "text": "Garden Horizons Updates"},
-        {"level": 2, "text": "Latest Updates"},
-        {"level": 3, "text": "The Mythical Update"},
-        {"level": 2, "text": "Update History"},
-        {"level": 2, "text": "Coming Soon"}
+        {
+          "level": 1,
+          "text": "Garden Horizons Crop Profit Ranking"
+        },
+        {
+          "level": 2,
+          "text": "Key Facts"
+        },
+        {
+          "level": 3,
+          "text": "Data Coverage"
+        },
+        {
+          "level": 2,
+          "text": "Profit Formula"
+        },
+        {
+          "level": 2,
+          "text": "Full Profit per Harvest Ranking"
+        },
+        {
+          "level": 2,
+          "text": "Seed Payback Ranking"
+        },
+        {
+          "level": 2,
+          "text": "Profit Metrics That Are Not Ranked Yet"
+        },
+        {
+          "level": 2,
+          "text": "Methodology & Data Status"
+        },
+        {
+          "level": 2,
+          "text": "Sources & Verification"
+        },
+        {
+          "level": 2,
+          "text": "Crop Profit FAQ"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
+        },
+        {
+          "level": 2,
+          "text": "Data Changelog"
+        }
       ]
     },
     {
-      "url": "/mutations/",
-      "title": "Garden Horizons Mutations - FOGGY, FLOODED, CHILLED",
+      "url": "/best-crops/",
+      "title": "Best Crops in Garden Horizons – Sell Value, Seed Payback & Profit Rankings",
       "headings": [
-        {"level": 1, "text": "Garden Horizons Mutations"},
-        {"level": 2, "text": "Mutation Types"},
-        {"level": 3, "text": "FOGGY Mutations"},
-        {"level": 3, "text": "FLOODED Mutations"},
-        {"level": 3, "text": "CHILLED Mutations"},
-        {"level": 3, "text": "STORM Mutations"},
-        {"level": 2, "text": "How Mutations Work"},
-        {"level": 2, "text": "Mutation Value Boost"},
-        {"level": 2, "text": "Tips for Mutations"}
+        {
+          "level": 1,
+          "text": "Best Crops in Garden Horizons"
+        },
+        {
+          "level": 2,
+          "text": "Key Facts"
+        },
+        {
+          "level": 3,
+          "text": "Data Coverage"
+        },
+        {
+          "level": 2,
+          "text": "Best Crop by Sell Value"
+        },
+        {
+          "level": 2,
+          "text": "Best Crop by Seed Payback"
+        },
+        {
+          "level": 2,
+          "text": "Best Crop by Profit per Harvest"
+        },
+        {
+          "level": 2,
+          "text": "Best Repeat-Harvest Crop"
+        },
+        {
+          "level": 2,
+          "text": "Best Crop for Beginners"
+        },
+        {
+          "level": 2,
+          "text": "Best Crop by Budget"
+        },
+        {
+          "level": 2,
+          "text": "Best Free / Seed Pack Crop"
+        },
+        {
+          "level": 2,
+          "text": "Best Crop Under Mutation Conditions"
+        },
+        {
+          "level": 2,
+          "text": "How These Rankings Are Calculated"
+        },
+        {
+          "level": 2,
+          "text": "Methodology & Limitations"
+        },
+        {
+          "level": 2,
+          "text": "Sources & Verification"
+        },
+        {
+          "level": 2,
+          "text": "Known Exceptions & Caveats"
+        },
+        {
+          "level": 2,
+          "text": "Best Crops FAQ"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
+        },
+        {
+          "level": 2,
+          "text": "Data Changelog"
+        }
       ]
     },
     {
-      "url": "/secrets/",
-      "title": "Garden Horizons Secrets - Hidden Easter Eggs",
+      "url": "/calculator/",
+      "title": "Garden Horizons Crop Value Calculator – Plants, Weight & Mutations",
       "headings": [
-        {"level": 1, "text": "Garden Horizons Secrets"},
-        {"level": 2, "text": "Discovered Secrets"},
-        {"level": 3, "text": "Secret Locations"},
-        {"level": 3, "text": "Hidden Items"},
-        {"level": 3, "text": "Easter Eggs"},
-        {"level": 2, "text": "Community Theories"},
-        {"level": 2, "text": "Tips for Finding Secrets"},
-        {"level": 2, "text": "Speculation"}
+        {
+          "level": 1,
+          "text": "Garden Horizons Crop Value Calculator"
+        },
+        {
+          "level": 2,
+          "text": "Key Facts"
+        },
+        {
+          "level": 2,
+          "text": "Data Coverage"
+        },
+        {
+          "level": 3,
+          "text": "Data Coverage"
+        },
+        {
+          "level": 3,
+          "text": "🌱 Select Plant"
+        },
+        {
+          "level": 3,
+          "text": "⚖️ Crop Weight"
+        },
+        {
+          "level": 3,
+          "text": "⚡ Mutations (0 selected · ×1.0)"
+        },
+        {
+          "level": 3,
+          "text": "📊 Result"
+        },
+        {
+          "level": 3,
+          "text": "🌿 Ripeness Stage"
+        },
+        {
+          "level": 3,
+          "text": "🎨 Color Variant"
+        },
+        {
+          "level": 2,
+          "text": "How the Calculator Works"
+        },
+        {
+          "level": 2,
+          "text": "Calculation Methodology"
+        },
+        {
+          "level": 3,
+          "text": "Each Factor, Its Formula, and Its Source"
+        },
+        {
+          "level": 3,
+          "text": "Calculation Steps"
+        },
+        {
+          "level": 3,
+          "text": "Rounding Rule"
+        },
+        {
+          "level": 3,
+          "text": "Data Source, Game Version, and Scope"
+        },
+        {
+          "level": 3,
+          "text": "Verified vs Unverified Mechanisms"
+        },
+        {
+          "level": 3,
+          "text": "Known Exceptions"
+        },
+        {
+          "level": 3,
+          "text": "Test Cases and Verification Records"
+        },
+        {
+          "level": 2,
+          "text": "Sources & Verification"
+        },
+        {
+          "level": 2,
+          "text": "Garden Horizons Calculator FAQ"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
+        },
+        {
+          "level": 2,
+          "text": "Data Changelog"
+        }
+      ]
+    },
+    {
+      "url": "/codes/",
+      "title": "Garden Horizons Codes - Free Rewards & Gems",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Codes"
+        },
+        {
+          "level": 2,
+          "text": "Active Codes"
+        },
+        {
+          "level": 2,
+          "text": "Expired Codes"
+        },
+        {
+          "level": 2,
+          "text": "How to Redeem Codes"
+        },
+        {
+          "level": 2,
+          "text": "Codes Information"
+        }
+      ]
+    },
+    {
+      "url": "/data/",
+      "title": "Garden Horizons Game Data Dataset – JSON, CSV & Data API",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Game Data Dataset"
+        },
+        {
+          "level": 2,
+          "text": "Key Facts"
+        },
+        {
+          "level": 2,
+          "text": "Dataset Downloads & API"
+        },
+        {
+          "level": 2,
+          "text": "Data Version, Sources & Update History"
+        },
+        {
+          "level": 2,
+          "text": "Dataset Tables (HTML)"
+        },
+        {
+          "level": 3,
+          "text": "Plants Dataset"
+        },
+        {
+          "level": 3,
+          "text": "Mutations Dataset"
+        },
+        {
+          "level": 3,
+          "text": "Weather Dataset"
+        },
+        {
+          "level": 3,
+          "text": "Seed Cost Dataset"
+        },
+        {
+          "level": 3,
+          "text": "Crop Value Dataset"
+        },
+        {
+          "level": 3,
+          "text": "Mutation Compatibility Dataset"
+        },
+        {
+          "level": 3,
+          "text": "Verification Dataset"
+        },
+        {
+          "level": 3,
+          "text": "Changelog Dataset"
+        },
+        {
+          "level": 2,
+          "text": "Shareable Data Cards"
+        },
+        {
+          "level": 3,
+          "text": "Carrot Base Value"
+        },
+        {
+          "level": 3,
+          "text": "Carrot Base Weight"
+        },
+        {
+          "level": 3,
+          "text": "Foggy Mutation Multiplier"
+        },
+        {
+          "level": 3,
+          "text": "Starstruck Mutation Multiplier"
+        },
+        {
+          "level": 3,
+          "text": "Ripened Growth Stage Multiplier"
+        },
+        {
+          "level": 3,
+          "text": "Gold Color Variant Multiplier"
+        },
+        {
+          "level": 3,
+          "text": "Mutation Stacking Rule"
+        },
+        {
+          "level": 2,
+          "text": "API Documentation & Usage Rules"
+        },
+        {
+          "level": 2,
+          "text": "License & Usage Policy"
+        },
+        {
+          "level": 2,
+          "text": "Methodology & Limitations"
+        },
+        {
+          "level": 2,
+          "text": "Sources & Verification"
+        },
+        {
+          "level": 2,
+          "text": "Game Data Dataset FAQ"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
+        },
+        {
+          "level": 2,
+          "text": "Data Changelog"
+        }
+      ]
+    },
+    {
+      "url": "/data/changelog/",
+      "title": "Garden Horizons Data Changelog – Game Data Changes & Verification",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Data Changelog"
+        },
+        {
+          "level": 2,
+          "text": "Key Facts"
+        },
+        {
+          "level": 2,
+          "text": "Changelog Entries"
+        },
+        {
+          "level": 3,
+          "text": "2026-12-30 — Unified game data source created from legacy calculator data"
+        },
+        {
+          "level": 2,
+          "text": "Changelog Policy"
+        },
+        {
+          "level": 2,
+          "text": "Sources & Verification"
+        },
+        {
+          "level": 2,
+          "text": "Data Changelog FAQ"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
+        }
+      ]
+    },
+    {
+      "url": "/data/citation-policy/",
+      "title": "Garden Horizons Data Citation Policy – How to Cite & Link GardenHorizons.org",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Data Citation Policy"
+        },
+        {
+          "level": 2,
+          "text": "Key Facts"
+        },
+        {
+          "level": 2,
+          "text": "How to Cite GardenHorizons.org Data"
+        },
+        {
+          "level": 2,
+          "text": "How to Link Specific Pages"
+        },
+        {
+          "level": 2,
+          "text": "How to Cite the Game Version"
+        },
+        {
+          "level": 2,
+          "text": "How to Distinguish Verified and Community Reported"
+        },
+        {
+          "level": 2,
+          "text": "How to Report a Data Error"
+        },
+        {
+          "level": 2,
+          "text": "How to Request Dataset Use"
+        },
+        {
+          "level": 2,
+          "text": "Sources & Verification"
+        },
+        {
+          "level": 2,
+          "text": "Citation Policy FAQ"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
+        },
+        {
+          "level": 2,
+          "text": "Data Changelog"
+        }
+      ]
+    },
+    {
+      "url": "/data/testing/",
+      "title": "Garden Horizons Testing Evidence – In-Game Formula Tests & Results",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Testing Evidence"
+        },
+        {
+          "level": 2,
+          "text": "Key Facts"
+        },
+        {
+          "level": 2,
+          "text": "Test Records"
+        },
+        {
+          "level": 3,
+          "text": "test-001 — Crop Weight Formula Test"
+        },
+        {
+          "level": 3,
+          "text": "test-002 — Ripeness Multiplier Test"
+        },
+        {
+          "level": 3,
+          "text": "test-003 — Color Variant Multiplier Test"
+        },
+        {
+          "level": 3,
+          "text": "test-004 — Single Mutation Multiplier Test"
+        },
+        {
+          "level": 3,
+          "text": "test-005 — Mutation Stacking Test"
+        },
+        {
+          "level": 3,
+          "text": "test-006 — Combination Mutation Test"
+        },
+        {
+          "level": 3,
+          "text": "test-007 — Plant Base Value Test"
+        },
+        {
+          "level": 3,
+          "text": "test-008 — Plant Base Weight Test"
+        },
+        {
+          "level": 3,
+          "text": "test-009 — Plant Seed Cost Test"
+        },
+        {
+          "level": 3,
+          "text": "test-010 — Plant Harvest Type Test"
+        },
+        {
+          "level": 2,
+          "text": "Required Evidence Standard"
+        },
+        {
+          "level": 2,
+          "text": "How Test Evidence Is Recorded"
+        },
+        {
+          "level": 2,
+          "text": "Methodology & Limitations"
+        },
+        {
+          "level": 2,
+          "text": "Sources & Verification"
+        },
+        {
+          "level": 2,
+          "text": "Testing Evidence FAQ"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
+        },
+        {
+          "level": 2,
+          "text": "Data Changelog"
+        }
+      ]
+    },
+    {
+      "url": "/data/verification/",
+      "title": "Garden Horizons Data Verification Status – Verified vs Community Reported",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Data Verification Status"
+        },
+        {
+          "level": 2,
+          "text": "Key Facts"
+        },
+        {
+          "level": 2,
+          "text": "Data Status Overview"
+        },
+        {
+          "level": 2,
+          "text": "Verification Status Definitions"
+        },
+        {
+          "level": 2,
+          "text": "Verification Records"
+        },
+        {
+          "level": 2,
+          "text": "Source Types"
+        },
+        {
+          "level": 2,
+          "text": "How Verification Status Is Maintained"
+        },
+        {
+          "level": 2,
+          "text": "Sources & Verification"
+        },
+        {
+          "level": 2,
+          "text": "Data Verification FAQ"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
+        },
+        {
+          "level": 2,
+          "text": "Data Changelog"
+        }
       ]
     },
     {
       "url": "/feedback/",
       "title": "Garden Horizons Feedback - Share Your Ideas",
       "headings": [
-        {"level": 1, "text": "Garden Horizons Feedback"},
-        {"level": 2, "text": "Submit Your Feedback"},
-        {"level": 2, "text": "Feature Suggestions"},
-        {"level": 2, "text": "Bug Reports"},
-        {"level": 2, "text": "Community Ideas"}
+        {
+          "level": 1,
+          "text": "Garden Horizons Feedback"
+        },
+        {
+          "level": 2,
+          "text": "Submit Your Feedback"
+        },
+        {
+          "level": 2,
+          "text": "Feature Suggestions"
+        },
+        {
+          "level": 2,
+          "text": "Bug Reports"
+        },
+        {
+          "level": 2,
+          "text": "Community Ideas"
+        }
+      ]
+    },
+    {
+      "url": "/guides/make-money-fast/",
+      "title": "How to Make Money Fast in Garden Horizons – Farming Strategies & Profit Math",
+      "headings": [
+        {
+          "level": 1,
+          "text": "How to Make Money Fast in Garden Horizons"
+        },
+        {
+          "level": 2,
+          "text": "Key Facts"
+        },
+        {
+          "level": 3,
+          "text": "Data Coverage"
+        },
+        {
+          "level": 2,
+          "text": "Best Farming Method by Budget"
+        },
+        {
+          "level": 2,
+          "text": "Best Early Game Farming Strategy"
+        },
+        {
+          "level": 2,
+          "text": "Best Mid Game Farming Strategy"
+        },
+        {
+          "level": 2,
+          "text": "Best Late Game Farming Strategy"
+        },
+        {
+          "level": 2,
+          "text": "Single Harvest vs Multi Harvest"
+        },
+        {
+          "level": 2,
+          "text": "Best Crops for Seed Payback"
+        },
+        {
+          "level": 2,
+          "text": "Best Crops for Profit per Hour"
+        },
+        {
+          "level": 2,
+          "text": "How Mutations Affect Profit"
+        },
+        {
+          "level": 2,
+          "text": "How to Calculate Crop Profit"
+        },
+        {
+          "level": 2,
+          "text": "Common Farming Mistakes"
+        },
+        {
+          "level": 2,
+          "text": "Methodology & Limitations"
+        },
+        {
+          "level": 2,
+          "text": "Sources & Verification"
+        },
+        {
+          "level": 2,
+          "text": "Money Making FAQ"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
+        },
+        {
+          "level": 2,
+          "text": "Data Changelog"
+        }
+      ]
+    },
+    {
+      "url": "/guides/mutation-stacking/",
+      "title": "Garden Horizons Mutation Stacking Rules – Additive vs Multiplicative (Unverified)",
+      "headings": [
+        {
+          "level": 1,
+          "text": "How Mutations Stack in Garden Horizons"
+        },
+        {
+          "level": 2,
+          "text": "Key Facts"
+        },
+        {
+          "level": 3,
+          "text": "Data Coverage"
+        },
+        {
+          "level": 2,
+          "text": "Additive vs Multiplicative: Worked Example"
+        },
+        {
+          "level": 2,
+          "text": "Mutation Stacking Rules"
+        },
+        {
+          "level": 2,
+          "text": "Individual Mutation Multipliers"
+        },
+        {
+          "level": 2,
+          "text": "Tested Combinations & Combination Conditions"
+        },
+        {
+          "level": 2,
+          "text": "Incompatible Mutations"
+        },
+        {
+          "level": 2,
+          "text": "Weather & Trigger Rules"
+        },
+        {
+          "level": 2,
+          "text": "How to Use the Calculator for Multiple Mutations"
+        },
+        {
+          "level": 2,
+          "text": "Methodology & Limitations"
+        },
+        {
+          "level": 2,
+          "text": "Sources & Verification"
+        },
+        {
+          "level": 2,
+          "text": "Mutation Stacking FAQ"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
+        },
+        {
+          "level": 2,
+          "text": "Data Changelog"
+        }
+      ]
+    },
+    {
+      "url": "/mutations/",
+      "title": "Garden Horizons Mutations – All Multipliers, Triggers, Combinations & Admin Mutations",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Mutations List & Multipliers"
+        },
+        {
+          "level": 2,
+          "text": "Key Facts"
+        },
+        {
+          "level": 3,
+          "text": "Data Coverage"
+        },
+        {
+          "level": 2,
+          "text": "All Mutation Multipliers"
+        },
+        {
+          "level": 2,
+          "text": "Combination Mutations"
+        },
+        {
+          "level": 2,
+          "text": "Incompatible Mutations"
+        },
+        {
+          "level": 2,
+          "text": "Mutation Details"
+        },
+        {
+          "level": 3,
+          "text": "🌫️ Foggy"
+        },
+        {
+          "level": 3,
+          "text": "💧 Soaked"
+        },
+        {
+          "level": 3,
+          "text": "🌊 Flooded"
+        },
+        {
+          "level": 3,
+          "text": "❄️ Chilled"
+        },
+        {
+          "level": 3,
+          "text": "⛄ Snowy"
+        },
+        {
+          "level": 3,
+          "text": "🏜️ Sandy"
+        },
+        {
+          "level": 3,
+          "text": "⚡ Shocked"
+        },
+        {
+          "level": 3,
+          "text": "⭐ Starstruck"
+        },
+        {
+          "level": 3,
+          "text": "🌿 Mossy"
+        },
+        {
+          "level": 3,
+          "text": "🟫 Muddy"
+        },
+        {
+          "level": 3,
+          "text": "🧊 Frostbit"
+        },
+        {
+          "level": 3,
+          "text": "🌊 Tidal"
+        },
+        {
+          "level": 3,
+          "text": "🌌 Galactic"
+        },
+        {
+          "level": 3,
+          "text": "💫 Nova"
+        },
+        {
+          "level": 3,
+          "text": "☄️ Meteoric"
+        },
+        {
+          "level": 3,
+          "text": "🥗 Salad"
+        },
+        {
+          "level": 3,
+          "text": "🚫 Banned"
+        },
+        {
+          "level": 2,
+          "text": "Admin & Event Mutations"
+        },
+        {
+          "level": 2,
+          "text": "How Mutations Apply to Crop Value"
+        },
+        {
+          "level": 2,
+          "text": "Methodology & Limitations"
+        },
+        {
+          "level": 2,
+          "text": "Sources & Verification"
+        },
+        {
+          "level": 2,
+          "text": "Mutation Database FAQ"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
+        },
+        {
+          "level": 2,
+          "text": "Data Changelog"
+        }
       ]
     },
     {
       "url": "/ph/",
       "title": "Garden Horizons Philippines - Filipino Fan Site",
       "headings": [
-        {"level": 1, "text": "Garden Horizons Philippines"},
-        {"level": 2, "text": "Mga Tampok ng Garden Horizons"},
-        {"level": 3, "text": "Ang 5-Minute Rush"},
-        {"level": 3, "text": "Dynamic na Panahon sa Garden Horizons"},
-        {"level": 3, "text": "Flora Diary at Tunay na Pag-aaral"},
-        {"level": 2, "text": "Ano ang Garden Horizons?"},
-        {"level": 2, "text": "Paano Maglaro ng Garden Horizons"},
-        {"level": 2, "text": "Bakit Garden Horizons?"},
-        {"level": 2, "text": "Mga Madalas na Tanong"}
+        {
+          "level": 1,
+          "text": "Garden Horizons Philippines"
+        },
+        {
+          "level": 2,
+          "text": "Mga Tampok ng Garden Horizons"
+        },
+        {
+          "level": 3,
+          "text": "Ang 5-Minute Rush"
+        },
+        {
+          "level": 3,
+          "text": "Dynamic na Panahon sa Garden Horizons"
+        },
+        {
+          "level": 3,
+          "text": "Flora Diary at Tunay na Pag-aaral"
+        },
+        {
+          "level": 2,
+          "text": "Ano ang Garden Horizons?"
+        },
+        {
+          "level": 2,
+          "text": "Paano Maglaro ng Garden Horizons"
+        },
+        {
+          "level": 2,
+          "text": "Bakit Garden Horizons?"
+        },
+        {
+          "level": 2,
+          "text": "Mga Madalas na Tanong"
+        }
+      ]
+    },
+    {
+      "url": "/plants/",
+      "title": "Garden Horizons Plants List – Base Value, Weight, Seed Cost & Rarity",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Plant Database"
+        },
+        {
+          "level": 2,
+          "text": "Key Facts"
+        },
+        {
+          "level": 3,
+          "text": "Data Coverage"
+        },
+        {
+          "level": 2,
+          "text": "Plant Database Table"
+        },
+        {
+          "level": 2,
+          "text": "Plant Details"
+        },
+        {
+          "level": 3,
+          "text": "🥕 Carrot"
+        },
+        {
+          "level": 3,
+          "text": "🌽 Corn"
+        },
+        {
+          "level": 3,
+          "text": "🌼 Dandelion"
+        },
+        {
+          "level": 3,
+          "text": "🌻 Sunpetal"
+        },
+        {
+          "level": 3,
+          "text": "🧅 Onion"
+        },
+        {
+          "level": 3,
+          "text": "🍓 Strawberry"
+        },
+        {
+          "level": 3,
+          "text": "🍄 Mushroom"
+        },
+        {
+          "level": 3,
+          "text": "🫑 Bell Pepper"
+        },
+        {
+          "level": 3,
+          "text": "🫐 Goldenberry"
+        },
+        {
+          "level": 3,
+          "text": "🥬 Beetroot"
+        },
+        {
+          "level": 3,
+          "text": "🍅 Tomato"
+        },
+        {
+          "level": 3,
+          "text": "🍎 Apple"
+        },
+        {
+          "level": 3,
+          "text": "🌹 Rose"
+        },
+        {
+          "level": 3,
+          "text": "🌲 Amberpine"
+        },
+        {
+          "level": 3,
+          "text": "🌳 Birch"
+        },
+        {
+          "level": 3,
+          "text": "🌾 Wheat"
+        },
+        {
+          "level": 3,
+          "text": "🍌 Banana"
+        },
+        {
+          "level": 3,
+          "text": "🍑 Plum"
+        },
+        {
+          "level": 3,
+          "text": "🥔 Potato"
+        },
+        {
+          "level": 3,
+          "text": "🍊 Orange"
+        },
+        {
+          "level": 3,
+          "text": "🔥 Emberwood"
+        },
+        {
+          "level": 3,
+          "text": "🥬 Cabbage"
+        },
+        {
+          "level": 3,
+          "text": "🍒 Cherry"
+        },
+        {
+          "level": 3,
+          "text": "🫒 Olive"
+        },
+        {
+          "level": 3,
+          "text": "🌅 Dawn Fruit"
+        },
+        {
+          "level": 3,
+          "text": "🌸 Dawn Blossom"
+        },
+        {
+          "level": 2,
+          "text": "How This Plant Database Works"
+        },
+        {
+          "level": 2,
+          "text": "Methodology & Data Limits"
+        },
+        {
+          "level": 2,
+          "text": "Sources & Verification"
+        },
+        {
+          "level": 2,
+          "text": "Known Exceptions & Missing Data"
+        },
+        {
+          "level": 2,
+          "text": "Plant Database FAQ"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
+        },
+        {
+          "level": 2,
+          "text": "Data Changelog"
+        }
+      ]
+    },
+    {
+      "url": "/secrets/",
+      "title": "Garden Horizons Secrets - Hidden Easter Eggs",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Secrets"
+        },
+        {
+          "level": 2,
+          "text": "Discovered Secrets"
+        },
+        {
+          "level": 3,
+          "text": "Secret Locations"
+        },
+        {
+          "level": 3,
+          "text": "Hidden Items"
+        },
+        {
+          "level": 3,
+          "text": "Easter Eggs"
+        },
+        {
+          "level": 2,
+          "text": "Community Theories"
+        },
+        {
+          "level": 2,
+          "text": "Tips for Finding Secrets"
+        },
+        {
+          "level": 2,
+          "text": "Speculation"
+        }
+      ]
+    },
+    {
+      "url": "/seeds/",
+      "title": "Garden Horizons Seeds List – Seed Costs, Sources & Payback",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Seed Database"
+        },
+        {
+          "level": 2,
+          "text": "Key Facts"
+        },
+        {
+          "level": 3,
+          "text": "Data Coverage"
+        },
+        {
+          "level": 2,
+          "text": "Seed Costs & Payback"
+        },
+        {
+          "level": 2,
+          "text": "Pack, Code & Event Plants (No Documented Seed Cost)"
+        },
+        {
+          "level": 2,
+          "text": "How Seed Cost Affects Farming Decisions"
+        },
+        {
+          "level": 2,
+          "text": "Methodology & Limitations"
+        },
+        {
+          "level": 2,
+          "text": "Sources & Verification"
+        },
+        {
+          "level": 2,
+          "text": "Seed Database FAQ"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
+        },
+        {
+          "level": 2,
+          "text": "Data Changelog"
+        }
+      ]
+    },
+    {
+      "url": "/stock/",
+      "title": "Garden Horizons Live Stock Tracker - Real-Time Updates",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Live Stock Tracker"
+        },
+        {
+          "level": 2,
+          "text": "Current Stock Status"
+        },
+        {
+          "level": 3,
+          "text": "Bill's Seed Shop"
+        },
+        {
+          "level": 3,
+          "text": "Molly's Gear Shop"
+        },
+        {
+          "level": 3,
+          "text": "Weather System"
+        },
+        {
+          "level": 2,
+          "text": "What is Live Stock?"
+        },
+        {
+          "level": 2,
+          "text": "How to Track Stock"
+        },
+        {
+          "level": 2,
+          "text": "Why Live Stock Matters"
+        },
+        {
+          "level": 2,
+          "text": "Frequently Asked Questions"
+        }
+      ]
+    },
+    {
+      "url": "/updates/",
+      "title": "Garden Horizons Updates - Latest Game News",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Updates"
+        },
+        {
+          "level": 2,
+          "text": "Latest Updates"
+        },
+        {
+          "level": 3,
+          "text": "The Mythical Update"
+        },
+        {
+          "level": 2,
+          "text": "Update History"
+        },
+        {
+          "level": 2,
+          "text": "Coming Soon"
+        }
       ]
     },
     {
       "url": "/vn/",
       "title": "Garden Horizons Việt Nam - Trang Fan Việt",
       "headings": [
-        {"level": 1, "text": "Garden Horizons Việt Nam"},
-        {"level": 2, "text": "Tính Năng của Garden Horizons"},
-        {"level": 3, "text": "Cuộc Đua 5 Phút"},
-        {"level": 3, "text": "Thời Tiết Động trong Garden Horizons"},
-        {"level": 3, "text": "Nhật Ký Thực Vật & Học Tập Thực Tế"},
-        {"level": 2, "text": "Garden Horizons là gì?"},
-        {"level": 2, "text": "Cách Chơi Garden Horizons"},
-        {"level": 2, "text": "Tại Sao Chọn Garden Horizons?"},
-        {"level": 2, "text": "Câu Hỏi Thường Gặp"}
+        {
+          "level": 1,
+          "text": "Garden Horizons Việt Nam"
+        },
+        {
+          "level": 2,
+          "text": "Tính Năng của Garden Horizons"
+        },
+        {
+          "level": 3,
+          "text": "Cuộc Đua 5 Phút"
+        },
+        {
+          "level": 3,
+          "text": "Thời Tiết Động trong Garden Horizons"
+        },
+        {
+          "level": 3,
+          "text": "Nhật Ký Thực Vật & Học Tập Thực Tế"
+        },
+        {
+          "level": 2,
+          "text": "Garden Horizons là gì?"
+        },
+        {
+          "level": 2,
+          "text": "Cách Chơi Garden Horizons"
+        },
+        {
+          "level": 2,
+          "text": "Tại Sao Chọn Garden Horizons?"
+        },
+        {
+          "level": 2,
+          "text": "Câu Hỏi Thường Gặp"
+        }
+      ]
+    },
+    {
+      "url": "/weather/",
+      "title": "Garden Horizons Weather & Mutations – What Weather Gives Which Mutation",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Weather & Mutations"
+        },
+        {
+          "level": 2,
+          "text": "Key Facts"
+        },
+        {
+          "level": 3,
+          "text": "Data Coverage"
+        },
+        {
+          "level": 2,
+          "text": "Weather to Mutation Table"
+        },
+        {
+          "level": 2,
+          "text": "Weather Details"
+        },
+        {
+          "level": 3,
+          "text": "☀️ Sunny"
+        },
+        {
+          "level": 3,
+          "text": "🌫️ Fog"
+        },
+        {
+          "level": 3,
+          "text": "🌧️ Rain"
+        },
+        {
+          "level": 3,
+          "text": "❄️ Snowstorm"
+        },
+        {
+          "level": 3,
+          "text": "🏜️ Sandstorm"
+        },
+        {
+          "level": 3,
+          "text": "⛈️ Storm"
+        },
+        {
+          "level": 3,
+          "text": "🌠 Starfall"
+        },
+        {
+          "level": 2,
+          "text": "How Weather Mutations Work"
+        },
+        {
+          "level": 2,
+          "text": "Methodology & Limitations"
+        },
+        {
+          "level": 2,
+          "text": "Sources & Verification"
+        },
+        {
+          "level": 2,
+          "text": "Weather FAQ"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
+        },
+        {
+          "level": 2,
+          "text": "Data Changelog"
+        }
       ]
     }
   ]

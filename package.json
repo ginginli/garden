@@ -1,0 +1,13 @@
+{
+  "name": "gardenhorizons",
+  "private": true,
+  "version": "1.0.0",
+  "description": "GardenHorizons.org static site, unified game data, and AI answer pages",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node --test tests/*.test.js",
+    "monitor": "node scripts/monitor-crawl.js",
+    "verify": "node scripts/verify-data.js",
+    "audit": "node scripts/check-data-freshness.js"
+  }
+}

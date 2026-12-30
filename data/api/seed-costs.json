@@ -1,0 +1,368 @@
+{
+  "dataset": "seed-costs",
+  "title": "Seed Cost Dataset",
+  "description": "Seed cost and acquisition source for every plant that has a documented Seed Shop price. Pack, code, and event plants have seed_cost null.",
+  "data_version": "2026-12-30",
+  "schema_version": "1.0",
+  "game_version": null,
+  "last_verified": null,
+  "updated_at": "2026-12-30",
+  "verification_status": "community_reported",
+  "verification_status_label": "Community Reported",
+  "source_ids": [
+    "fandom-wiki"
+  ],
+  "sources": [
+    {
+      "id": "fandom-wiki",
+      "name": "Garden Horizons Wiki (Fandom)",
+      "type": "community_report",
+      "type_label": "Community Report",
+      "url": "https://garden-horizons.fandom.com/wiki/"
+    }
+  ],
+  "citation_url": "https://gardenhorizons.org/api/data/seed-costs.json",
+  "html_url": "https://gardenhorizons.org/seeds/",
+  "license_url": "https://gardenhorizons.org/data/citation-policy/",
+  "record_count": 26,
+  "records": [
+    {
+      "plant_id": "carrot",
+      "plant_name": "Carrot",
+      "seed_cost": 20,
+      "acquisition": "Seed Shop",
+      "rarity": "Common",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "corn",
+      "plant_name": "Corn",
+      "seed_cost": 100,
+      "acquisition": "Seed Shop",
+      "rarity": "Common",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "dandelion",
+      "plant_name": "Dandelion",
+      "seed_cost": null,
+      "acquisition": "Gardener Pack",
+      "rarity": "Common",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "sunpetal",
+      "plant_name": "Sunpetal",
+      "seed_cost": null,
+      "acquisition": "Dawn Pack",
+      "rarity": "Common",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "onion",
+      "plant_name": "Onion",
+      "seed_cost": 200,
+      "acquisition": "Seed Shop",
+      "rarity": "Uncommon",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "strawberry",
+      "plant_name": "Strawberry",
+      "seed_cost": 800,
+      "acquisition": "Seed Shop",
+      "rarity": "Uncommon",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "mushroom",
+      "plant_name": "Mushroom",
+      "seed_cost": 1500,
+      "acquisition": "Seed Shop",
+      "rarity": "Uncommon",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "bellpepper",
+      "plant_name": "Bell Pepper",
+      "seed_cost": null,
+      "acquisition": "Gardener Pack",
+      "rarity": "Uncommon",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "goldenberry",
+      "plant_name": "Goldenberry",
+      "seed_cost": null,
+      "acquisition": "Dawn Pack",
+      "rarity": "Uncommon",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "beetroot",
+      "plant_name": "Beetroot",
+      "seed_cost": 2500,
+      "acquisition": "Seed Shop",
+      "rarity": "Rare",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "tomato",
+      "plant_name": "Tomato",
+      "seed_cost": 4000,
+      "acquisition": "Seed Shop",
+      "rarity": "Rare",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "apple",
+      "plant_name": "Apple",
+      "seed_cost": 7000,
+      "acquisition": "Seed Shop",
+      "rarity": "Rare",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "rose",
+      "plant_name": "Rose",
+      "seed_cost": 10000,
+      "acquisition": "Seed Shop",
+      "rarity": "Rare",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "amberpine",
+      "plant_name": "Amberpine",
+      "seed_cost": null,
+      "acquisition": "Dawn Pack",
+      "rarity": "Rare",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "birch",
+      "plant_name": "Birch",
+      "seed_cost": null,
+      "acquisition": "Gardener Pack",
+      "rarity": "Rare",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "wheat",
+      "plant_name": "Wheat",
+      "seed_cost": 12000,
+      "acquisition": "Seed Shop",
+      "rarity": "Epic",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "banana",
+      "plant_name": "Banana",
+      "seed_cost": 30000,
+      "acquisition": "Seed Shop",
+      "rarity": "Epic",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "plum",
+      "plant_name": "Plum",
+      "seed_cost": 60000,
+      "acquisition": "Seed Shop",
+      "rarity": "Epic",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "potato",
+      "plant_name": "Potato",
+      "seed_cost": 100000,
+      "acquisition": "Seed Shop",
+      "rarity": "Epic",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "orange",
+      "plant_name": "Orange",
+      "seed_cost": null,
+      "acquisition": "Gardener Pack",
+      "rarity": "Epic",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "emberwood",
+      "plant_name": "Emberwood",
+      "seed_cost": null,
+      "acquisition": "Dawn Pack",
+      "rarity": "Epic",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "cabbage",
+      "plant_name": "Cabbage",
+      "seed_cost": 150000,
+      "acquisition": "Seed Shop",
+      "rarity": "Legendary",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "cherry",
+      "plant_name": "Cherry",
+      "seed_cost": 1000000,
+      "acquisition": "Seed Shop",
+      "rarity": "Legendary",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "olive",
+      "plant_name": "Olive",
+      "seed_cost": null,
+      "acquisition": "Gardener Pack",
+      "rarity": "Legendary",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "dawnfruit",
+      "plant_name": "Dawn Fruit",
+      "seed_cost": null,
+      "acquisition": "Codes",
+      "rarity": "Special",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "dawnblossom",
+      "plant_name": "Dawn Blossom",
+      "seed_cost": null,
+      "acquisition": "Dawn Pack",
+      "rarity": "Special",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+id,name,emoji,mutations,growth_effect,game_version,verification_status,last_verified,source_ids,notes
+sunny,Sunny,☀️,[],,,community_reported,,"[""fandom-wiki""]","[""Weather-to-mutation mapping inherited from legacy calculator trigger labels; not independently verified in-game.""]"
+fog,Fog,🌫️,"[""foggy""]",,,community_reported,,"[""fandom-wiki""]","[""Weather-to-mutation mapping inherited from legacy calculator trigger labels; not independently verified in-game.""]"
+rain,Rain,🌧️,"[""soaked"",""flooded""]",,,community_reported,,"[""fandom-wiki""]","[""Weather-to-mutation mapping inherited from legacy calculator trigger labels; not independently verified in-game.""]"
+snowstorm,Snowstorm,❄️,"[""chilled"",""snowy""]",,,community_reported,,"[""fandom-wiki""]","[""Weather-to-mutation mapping inherited from legacy calculator trigger labels; not independently verified in-game.""]"
+sandstorm,Sandstorm,🏜️,"[""sandy""]",,,community_reported,,"[""fandom-wiki""]","[""Weather-to-mutation mapping inherited from legacy calculator trigger labels; not independently verified in-game.""]"
+storm,Storm,⛈️,"[""shocked""]",,,community_reported,,"[""fandom-wiki""]","[""Weather-to-mutation mapping inherited from legacy calculator trigger labels; not independently verified in-game.""]"
+starfall,Starfall,🌠,"[""starstruck""]",,,community_reported,,"[""fandom-wiki""]","[""Weather-to-mutation mapping inherited from legacy calculator trigger labels; not independently verified in-game.""]"

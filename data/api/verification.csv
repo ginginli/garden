@@ -1,0 +1,11 @@
+record_id,game_version,tested_at,plant_id,test_type,input,expected_value,observed_value,result,evidence_url,tester,notes
+test-001,,,carrot,weight_formula,{},,,pending,,,Planned: compare in-game sell value at base weight and at least one non-base weight.
+test-002,,,carrot,ripeness_multiplier,{},,,pending,,,"Planned: record sell value at Unripe, Ripened, and Lush stages."
+test-003,,,carrot,color_variant_multiplier,{},,,pending,,,"Planned: record sell value for None, Silver, and Gold variants."
+test-004,,,carrot,single_mutation,{},,,pending,,,Planned: record sell value with one mutation applied.
+test-005,,,carrot,mutation_stacking,{},,,pending,,,Planned: record sell value with two known mutations on the same crop to determine whether stacking is additive or multiplicative.
+test-006,,,carrot,combo_mutation,{},,,pending,,,Planned: verify combo mutation results and multipliers.
+test-007,,,carrot,plant_base_value,{},,,pending,,,Planned: record base sell value of Carrot at default weight.
+test-008,,,carrot,plant_base_weight,{},,,pending,,,Planned: record default weight and displayed weight precision.
+test-009,,,carrot,plant_seed_cost,{},,,pending,,,Planned: record Bill's Seed Shop price.
+test-010,,,carrot,plant_harvest_type,{},,,pending,,,Planned: confirm whether the plant can be harvested more than once.

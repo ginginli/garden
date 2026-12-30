@@ -1,0 +1,47 @@
+[
+  {
+    "id": "none",
+    "name": "None",
+    "emoji": "⚪",
+    "value_multiplier": 1,
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value; not independently verified in-game."
+    ]
+  },
+  {
+    "id": "silver",
+    "name": "Silver",
+    "emoji": "🥈",
+    "value_multiplier": 2,
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value; not independently verified in-game."
+    ]
+  },
+  {
+    "id": "gold",
+    "name": "Gold",
+    "emoji": "🥇",
+    "value_multiplier": 5,
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value; not independently verified in-game."
+    ]
+  }
+]

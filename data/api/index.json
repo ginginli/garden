@@ -1,0 +1,99 @@
+{
+  "name": "GardenHorizons.org Data API",
+  "description": "Static JSON and CSV exports of the GardenHorizons.org Garden Horizons game dataset. No authentication, no private data.",
+  "data_version": "2026-12-30",
+  "schema_version": "1.0",
+  "updated_at": "2026-12-30",
+  "documentation_url": "https://gardenhorizons.org/data/",
+  "citation_policy_url": "https://gardenhorizons.org/data/citation-policy/",
+  "datasets": [
+    {
+      "dataset": "plants",
+      "title": "Plants Dataset",
+      "description": "All documented Garden Horizons plants with base value, base weight, seed cost, acquisition, rarity, growth stages, and verification fields.",
+      "record_count": 26,
+      "verification_status": "community_reported",
+      "data_version": "2026-12-30",
+      "json": "/api/data/plants.json",
+      "csv": "/api/data/plants.csv",
+      "html_url": "/plants/"
+    },
+    {
+      "dataset": "mutations",
+      "title": "Mutations Dataset",
+      "description": "All documented Garden Horizons mutations with multiplier, type, trigger, required inputs, incompatible mutations, and verification fields.",
+      "record_count": 17,
+      "verification_status": "community_reported",
+      "data_version": "2026-12-30",
+      "json": "/api/data/mutations.json",
+      "csv": "/api/data/mutations.csv",
+      "html_url": "/mutations/"
+    },
+    {
+      "dataset": "weather",
+      "title": "Weather Dataset",
+      "description": "All documented Garden Horizons weather types and the mutations they trigger.",
+      "record_count": 7,
+      "verification_status": "community_reported",
+      "data_version": "2026-12-30",
+      "json": "/api/data/weather.json",
+      "csv": "/api/data/weather.csv",
+      "html_url": "/weather/"
+    },
+    {
+      "dataset": "seed-costs",
+      "title": "Seed Cost Dataset",
+      "description": "Seed cost and acquisition source for every plant that has a documented Seed Shop price. Pack, code, and event plants have seed_cost null.",
+      "record_count": 26,
+      "verification_status": "community_reported",
+      "data_version": "2026-12-30",
+      "json": "/api/data/seed-costs.json",
+      "csv": "/api/data/seed-costs.csv",
+      "html_url": "/seeds/"
+    },
+    {
+      "dataset": "crop-values",
+      "title": "Crop Value Dataset",
+      "description": "Derived crop values at Ripened (base weight, no variant, no mutation), profit per harvest, seed payback ratio, Lush + Gold value, and best single weather mutation value.",
+      "record_count": 26,
+      "verification_status": "community_reported",
+      "data_version": "2026-12-30",
+      "json": "/api/data/crop-values.json",
+      "csv": "/api/data/crop-values.csv",
+      "html_url": "/best-crops-for-profit/"
+    },
+    {
+      "dataset": "mutation-compatibility",
+      "title": "Mutation Compatibility Dataset",
+      "description": "Documented combination and incompatible mutation rules with test status.",
+      "record_count": 5,
+      "verification_status": "community_reported",
+      "data_version": "2026-12-30",
+      "json": "/api/data/mutation-compatibility.json",
+      "csv": "/api/data/mutation-compatibility.csv",
+      "html_url": "/guides/mutation-stacking/"
+    },
+    {
+      "dataset": "verification",
+      "title": "Verification Dataset",
+      "description": "Verification records for planned and completed in-game tests.",
+      "record_count": 10,
+      "verification_status": "unverified",
+      "data_version": "2026-12-30",
+      "json": "/api/data/verification.json",
+      "csv": "/api/data/verification.csv",
+      "html_url": "/data/verification/"
+    },
+    {
+      "dataset": "changelog",
+      "title": "Changelog Dataset",
+      "description": "Public data change log for the GardenHorizons.org game dataset.",
+      "record_count": 1,
+      "verification_status": "community_reported",
+      "data_version": "2026-12-30",
+      "json": "/api/data/changelog.json",
+      "csv": "/api/data/changelog.csv",
+      "html_url": "/data/changelog/"
+    }
+  ]
+}

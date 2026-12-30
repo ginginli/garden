@@ -1,0 +1,860 @@
+[
+  {
+    "id": "carrot",
+    "name": "Carrot",
+    "emoji": "🥕",
+    "image": "/calculator/images/plants/carrot.webp",
+    "rarity": "Common",
+    "base_value": 30,
+    "base_weight": 0.07,
+    "seed_cost": 20,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 60,
+    "acquisition": "Seed Shop",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "corn",
+    "name": "Corn",
+    "emoji": "🌽",
+    "image": "/calculator/images/plants/corn.webp",
+    "rarity": "Common",
+    "base_value": 15,
+    "base_weight": 0.18,
+    "seed_cost": 100,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 120,
+    "acquisition": "Seed Shop",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "dandelion",
+    "name": "Dandelion",
+    "emoji": "🌼",
+    "image": "/calculator/images/plants/dandelion.webp",
+    "rarity": "Common",
+    "base_value": 45,
+    "base_weight": 0.03,
+    "seed_cost": null,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 90,
+    "acquisition": "Gardener Pack",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "sunpetal",
+    "name": "Sunpetal",
+    "emoji": "🌻",
+    "image": "/calculator/images/plants/sunpetal.webp",
+    "rarity": "Common",
+    "base_value": 60,
+    "base_weight": 0.04,
+    "seed_cost": null,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 100,
+    "acquisition": "Dawn Pack",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "onion",
+    "name": "Onion",
+    "emoji": "🧅",
+    "image": "/calculator/images/plants/onion.webp",
+    "rarity": "Uncommon",
+    "base_value": 220,
+    "base_weight": 0.13,
+    "seed_cost": 200,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 180,
+    "acquisition": "Seed Shop",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "strawberry",
+    "name": "Strawberry",
+    "emoji": "🍓",
+    "image": "/calculator/images/plants/strawberry.webp",
+    "rarity": "Uncommon",
+    "base_value": 32,
+    "base_weight": 0.02,
+    "seed_cost": 800,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 150,
+    "acquisition": "Seed Shop",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "mushroom",
+    "name": "Mushroom",
+    "emoji": "🍄",
+    "image": "/calculator/images/plants/mushroom.webp",
+    "rarity": "Uncommon",
+    "base_value": 40,
+    "base_weight": 0.03,
+    "seed_cost": 1500,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 200,
+    "acquisition": "Seed Shop",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "bellpepper",
+    "name": "Bell Pepper",
+    "emoji": "🫑",
+    "image": "/calculator/images/plants/bellpepper.webp",
+    "rarity": "Uncommon",
+    "base_value": 50,
+    "base_weight": 0.14,
+    "seed_cost": null,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 160,
+    "acquisition": "Gardener Pack",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "goldenberry",
+    "name": "Goldenberry",
+    "emoji": "🫐",
+    "image": "/calculator/images/plants/goldenberry.webp",
+    "rarity": "Uncommon",
+    "base_value": 55,
+    "base_weight": 0.02,
+    "seed_cost": null,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 140,
+    "acquisition": "Dawn Pack",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "beetroot",
+    "name": "Beetroot",
+    "emoji": "🥬",
+    "image": "/calculator/images/plants/beetroot.webp",
+    "rarity": "Rare",
+    "base_value": 3750,
+    "base_weight": 0.09,
+    "seed_cost": 2500,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 300,
+    "acquisition": "Seed Shop",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "tomato",
+    "name": "Tomato",
+    "emoji": "🍅",
+    "image": "/calculator/images/plants/tomato.webp",
+    "rarity": "Rare",
+    "base_value": 60,
+    "base_weight": 0.15,
+    "seed_cost": 4000,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 250,
+    "acquisition": "Seed Shop",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "apple",
+    "name": "Apple",
+    "emoji": "🍎",
+    "image": "/calculator/images/plants/apple.webp",
+    "rarity": "Rare",
+    "base_value": 270,
+    "base_weight": 0.17,
+    "seed_cost": 7000,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 400,
+    "acquisition": "Seed Shop",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "rose",
+    "name": "Rose",
+    "emoji": "🌹",
+    "image": "/calculator/images/plants/rose.webp",
+    "rarity": "Rare",
+    "base_value": 320,
+    "base_weight": 0.04,
+    "seed_cost": 10000,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 350,
+    "acquisition": "Seed Shop",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "amberpine",
+    "name": "Amberpine",
+    "emoji": "🌲",
+    "image": "/calculator/images/plants/amberpine.webp",
+    "rarity": "Rare",
+    "base_value": 400,
+    "base_weight": 0.08,
+    "seed_cost": null,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 380,
+    "acquisition": "Dawn Pack",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "birch",
+    "name": "Birch",
+    "emoji": "🌳",
+    "image": "/calculator/images/plants/birch.webp",
+    "rarity": "Rare",
+    "base_value": 500,
+    "base_weight": 0.06,
+    "seed_cost": null,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 420,
+    "acquisition": "Gardener Pack",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "wheat",
+    "name": "Wheat",
+    "emoji": "🌾",
+    "image": "/calculator/images/plants/wheat.webp",
+    "rarity": "Epic",
+    "base_value": 7200,
+    "base_weight": 0.03,
+    "seed_cost": 12000,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 600,
+    "acquisition": "Seed Shop",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "banana",
+    "name": "Banana",
+    "emoji": "🍌",
+    "image": "/calculator/images/plants/banana.webp",
+    "rarity": "Epic",
+    "base_value": 750,
+    "base_weight": 0.15,
+    "seed_cost": 30000,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 500,
+    "acquisition": "Seed Shop",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "plum",
+    "name": "Plum",
+    "emoji": "🍑",
+    "image": "/calculator/images/plants/plum.webp",
+    "rarity": "Epic",
+    "base_value": 1000,
+    "base_weight": 0.07,
+    "seed_cost": 60000,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 700,
+    "acquisition": "Seed Shop",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "potato",
+    "name": "Potato",
+    "emoji": "🥔",
+    "image": "/calculator/images/plants/potato.webp",
+    "rarity": "Epic",
+    "base_value": 1500,
+    "base_weight": 0.17,
+    "seed_cost": 100000,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 800,
+    "acquisition": "Seed Shop",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "orange",
+    "name": "Orange",
+    "emoji": "🍊",
+    "image": "/calculator/images/plants/orange.webp",
+    "rarity": "Epic",
+    "base_value": 1000,
+    "base_weight": 0.21,
+    "seed_cost": null,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 650,
+    "acquisition": "Gardener Pack",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "emberwood",
+    "name": "Emberwood",
+    "emoji": "🔥",
+    "image": "/calculator/images/plants/emberwood.webp",
+    "rarity": "Epic",
+    "base_value": 2200,
+    "base_weight": 0.15,
+    "seed_cost": null,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 750,
+    "acquisition": "Dawn Pack",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "cabbage",
+    "name": "Cabbage",
+    "emoji": "🥬",
+    "image": "/calculator/images/plants/cabbage.webp",
+    "rarity": "Legendary",
+    "base_value": 60000,
+    "base_weight": 1.1,
+    "seed_cost": 150000,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 1200,
+    "acquisition": "Seed Shop",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "cherry",
+    "name": "Cherry",
+    "emoji": "🍒",
+    "image": "/calculator/images/plants/cherry.webp",
+    "rarity": "Legendary",
+    "base_value": 8000,
+    "base_weight": 0.01,
+    "seed_cost": 1000000,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 1500,
+    "acquisition": "Seed Shop",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "olive",
+    "name": "Olive",
+    "emoji": "🫒",
+    "image": "/calculator/images/plants/olive.webp",
+    "rarity": "Legendary",
+    "base_value": 10000,
+    "base_weight": 0.06,
+    "seed_cost": null,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 900,
+    "acquisition": "Gardener Pack",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "dawnfruit",
+    "name": "Dawn Fruit",
+    "emoji": "🌅",
+    "image": "/calculator/images/plants/dawnfruit.webp",
+    "rarity": "Special",
+    "base_value": 600,
+    "base_weight": 0.06,
+    "seed_cost": null,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 450,
+    "acquisition": "Codes",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  },
+  {
+    "id": "dawnblossom",
+    "name": "Dawn Blossom",
+    "emoji": "🌸",
+    "image": "/calculator/images/plants/dawnblossom.webp",
+    "rarity": "Special",
+    "base_value": 12000,
+    "base_weight": 0.12,
+    "seed_cost": null,
+    "harvest_type": null,
+    "growth_stages": [
+      "unripe",
+      "ripened",
+      "lush"
+    ],
+    "supported_variants": [
+      "none",
+      "silver",
+      "gold"
+    ],
+    "grow_time_seconds": 1000,
+    "acquisition": "Dawn Pack",
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
+      "Harvest type has not been documented or verified."
+    ]
+  }
+]

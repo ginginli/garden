@@ -1,0 +1,18 @@
+id,name,emoji,multiplier,source_weather,mutation_type,trigger,stacking_rule,compatible_mutations,incompatible_mutations,game_version,verification_status,last_verified,source_ids,notes,requires,requires_one_of
+foggy,Foggy,🌫️,1.25,fog,weather,Fog event,unknown,[],[],,community_reported,,"[""fandom-wiki""]","[""Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.""]",,
+soaked,Soaked,💧,1.2,rain,weather,Rain event,unknown,[],"[""flooded""]",,community_reported,,"[""fandom-wiki""]","[""Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.""]",,
+flooded,Flooded,🌊,1.75,rain,weather,Rain event,unknown,[],"[""soaked""]",,community_reported,,"[""fandom-wiki""]","[""Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.""]",,
+chilled,Chilled,❄️,1.5,snowstorm,weather,Snowstorm,unknown,[],"[""snowy""]",,community_reported,,"[""fandom-wiki""]","[""Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.""]",,
+snowy,Snowy,⛄,2,snowstorm,weather,Snowstorm,unknown,[],"[""chilled""]",,community_reported,,"[""fandom-wiki""]","[""Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.""]",,
+sandy,Sandy,🏜️,2.5,sandstorm,weather,Sandstorm,unknown,[],[],,community_reported,,"[""fandom-wiki""]","[""Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.""]",,
+shocked,Shocked,⚡,4.5,storm,weather,Storm event,unknown,[],[],,community_reported,,"[""fandom-wiki""]","[""Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.""]",,
+starstruck,Starstruck,⭐,6.5,starfall,weather,Starfall event,unknown,[],[],,community_reported,,"[""fandom-wiki""]","[""Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.""]",,
+mossy,Mossy,🌿,3.5,,combo,Foggy + Chilled,unknown,[],[],,community_reported,,"[""fandom-wiki""]","[""Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.""]","[""foggy"",""chilled""]",
+muddy,Muddy,🟫,5,,combo,Sandy + (Flooded or Soaked),unknown,[],[],,community_reported,,"[""fandom-wiki""]","[""Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.""]","[""sandy""]","[""flooded"",""soaked""]"
+frostbit,Frostbit,🧊,3.5,,combo,Soaked + Snowy,unknown,[],[],,community_reported,,"[""fandom-wiki""]","[""Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.""]","[""soaked"",""snowy""]",
+tidal,Tidal,🌊,2,,admin,Admin-applied,unknown,[],[],,community_reported,,"[""fandom-wiki""]","[""Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.""]",,
+galactic,Galactic,🌌,5,,admin,Admin-applied,unknown,[],[],,community_reported,,"[""fandom-wiki""]","[""Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.""]",,
+nova,Nova,💫,6.5,,admin,Admin-applied,unknown,[],[],,community_reported,,"[""fandom-wiki""]","[""Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.""]",,
+meteoric,Meteoric,☄️,10,,admin,Admin-applied,unknown,[],[],,community_reported,,"[""fandom-wiki""]","[""Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.""]",,
+salad,Salad,🥗,20,,admin,Admin-applied,unknown,[],[],,community_reported,,"[""fandom-wiki""]","[""Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.""]",,
+banned,Banned,🚫,20,,admin,Admin-applied,unknown,[],[],,community_reported,,"[""fandom-wiki""]","[""Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.""]",,

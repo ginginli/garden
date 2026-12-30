@@ -1,0 +1,137 @@
+{
+  "dataset": "mutation-compatibility",
+  "title": "Mutation Compatibility Dataset",
+  "description": "Documented combination and incompatible mutation rules with test status.",
+  "data_version": "2026-12-30",
+  "schema_version": "1.0",
+  "game_version": null,
+  "last_verified": null,
+  "updated_at": "2026-12-30",
+  "verification_status": "community_reported",
+  "verification_status_label": "Community Reported",
+  "source_ids": [
+    "fandom-wiki"
+  ],
+  "sources": [
+    {
+      "id": "fandom-wiki",
+      "name": "Garden Horizons Wiki (Fandom)",
+      "type": "community_report",
+      "type_label": "Community Report",
+      "url": "https://garden-horizons.fandom.com/wiki/"
+    }
+  ],
+  "citation_url": "https://gardenhorizons.org/api/data/mutation-compatibility.json",
+  "html_url": "https://gardenhorizons.org/guides/mutation-stacking/",
+  "license_url": "https://gardenhorizons.org/data/citation-policy/",
+  "record_count": 5,
+  "records": [
+    {
+      "id": "mossy",
+      "type": "combine",
+      "result_mutation_id": "mossy",
+      "inputs": [
+        "foggy",
+        "chilled"
+      ],
+      "requires_one_of": [],
+      "stacking_result": null,
+      "tested": false,
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Legacy calculator combination rule; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "muddy",
+      "type": "combine",
+      "result_mutation_id": "muddy",
+      "inputs": [
+        "sandy"
+      ],
+      "requires_one_of": [
+        "flooded",
+        "soaked"
+      ],
+      "stacking_result": null,
+      "tested": false,
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Legacy calculator combination rule; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "frostbit",
+      "type": "combine",
+      "result_mutation_id": "frostbit",
+      "inputs": [
+        "soaked",
+        "snowy"
+      ],
+      "requires_one_of": [],
+      "stacking_result": null,
+      "tested": false,
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Legacy calculator combination rule; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "flooded+soaked",
+      "type": "incompatible",
+      "result_mutation_id": null,
+      "inputs": [
+        "flooded",
+        "soaked"
+      ],
+      "requires_one_of": [],
+      "stacking_result": null,
+      "tested": false,
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Legacy calculator incompatibility rule; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "chilled+snowy",
+      "type": "incompatible",
+      "result_mutation_id": null,
+      "inputs": [
+        "chilled",
+        "snowy"
+      ],
+      "requires_one_of": [],
+      "stacking_result": null,
+      "tested": false,
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Legacy calculator incompatibility rule; not independently verified in-game."
+      ]
+    }
+  ]
+}

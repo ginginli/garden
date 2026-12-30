@@ -3,51 +3,114 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Garden Horizons Calculator - Official profit calculator for Garden Horizons. Calculate crop values, mutations, and ROI using official Wiki formulas. Free Garden Horizons Calculator tool.">
-    <meta name="keywords" content="Garden Horizons calculator, Garden Horizons profit calculator, Garden Horizons crop calculator, mutation calculator, ROI calculator">
+    <meta name="description" content="Calculate Garden Horizons crop selling values with plant, weight, ripeness, color variants, and mutations. Explore the formula, compare crop values, and check verified game data.">
     <link rel="canonical" href="https://gardenhorizons.org/calculator/">
-    <link rel="alternate" hreflang="en" href="https://gardenhorizons.org/calculator/">
-    <link rel="alternate" hreflang="tl" href="https://gardenhorizons.org/ph/calculator/">
-    <link rel="alternate" hreflang="vi" href="https://gardenhorizons.org/vn/calculator/">
-    <link rel="alternate" hreflang="x-default" href="https://gardenhorizons.org/calculator/">
     <link rel="icon" type="image/png" href="/icon.png">
     <link rel="apple-touch-icon" href="/icon.png">
-    <title>Garden Horizons Calculator | Free Profit & ROI Calculator Tool</title>
+    <title>Garden Horizons Crop Value Calculator – Plants, Weight &amp; Mutations</title>
     <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/answer-pages.css">
     <link rel="stylesheet" href="/calculator/calculator.css">
-
-    <!-- Schema.org Structured Data -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
       "@context": "https://schema.org",
-      "@graph": [
+      "@type": "WebPage",
+      "@id": "https://gardenhorizons.org/calculator/#webpage",
+      "url": "https://gardenhorizons.org/calculator/",
+      "name": "Garden Horizons Crop Value Calculator – Plants, Weight & Mutations",
+      "description": "Calculate Garden Horizons crop selling values with plant, weight, ripeness, color variants, and mutations. Explore the formula, compare crop values, and check verified game data.",
+      "isPartOf": {
+        "@id": "https://gardenhorizons.org/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Garden Horizons Crop Value Calculator",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Web",
+      "url": "https://gardenhorizons.org/calculator/",
+      "description": "Calculate Garden Horizons crop selling values with plant, weight, ripeness, color variants, and mutations. Explore the formula, compare crop values, and check verified game data.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
         {
-          "@type": "WebPage",
-          "@id": "https://gardenhorizons.org/calculator/#webpage",
-          "url": "https://gardenhorizons.org/calculator/",
-          "name": "Garden Horizons Calculator | Free Profit & ROI Calculator Tool",
-          "description": "Official profit calculator for Garden Horizons. Calculate crop values, mutations, and ROI using official Wiki formulas.",
-          "isPartOf": { "@id": "https://gardenhorizons.org/#website" },
-          "inLanguage": "en"
+          "@type": "Question",
+          "name": "How do I calculate crop value in Garden Horizons?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Multiply the plant base value by the ripeness factor, the color variant factor, the mutation factor, and the weight factor (weight ÷ base weight)², then round the result. The calculator above applies the same formula and shows each factor separately."
+          }
         },
         {
-          "@type": "SoftwareApplication",
-          "name": "Garden Horizons Crop Value Calculator",
-          "applicationCategory": "GameApplication",
-          "operatingSystem": "Web",
-          "url": "https://gardenhorizons.org/calculator/",
-          "description": "Calculate the exact value of your Garden Horizons crops using weight, mutations, ripeness, and color multipliers. Based on official Wiki formulas.",
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "USD"
+          "@type": "Question",
+          "name": "What is the Garden Horizons crop value formula?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The formula used here is round(Base Value × Ripeness × Color Variant × Mutation Factor × (Weight ÷ Base Weight)²). The structure is documented, but every value currently comes from community-reported data and has not been verified in-game — see Calculation Methodology."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does crop weight affect selling value?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Weight is applied as a squared ratio against the plant base weight. At base weight the factor is ×1; at twice the base weight it is ×4. Each plant has its own base weight listed in the Plant Database."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do mutations affect the calculated value?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A single mutation applies its own multiplier directly. When two or more mutations are selected, the calculator adds their multipliers together — an unverified additive assumption, because sources conflict on whether stacking is additive or multiplicative. Multi-mutation results are labelled Unverified in the result panel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How accurate is the Garden Horizons Crop Value Calculator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No formula component has been verified in-game yet: all 26 plant entries and 17 mutation entries are Community Reported from the Fandom Wiki, with 10 verification tests pending. Treat every result as an estimate until testing evidence is published on the Testing Evidence page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do Unripe, Ripened, and Lush mean in the calculator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They are the documented ripeness stages: Unripe ×1.0, Ripened ×2.0, and Lush ×3.0. The slider allows values between 1.0 and 3.0 for estimation; stage values are Community Reported (test-002 pending)."
           }
         }
       ]
     }
+  ]
+}
     </script>
-    
-    <!-- Google tag (gtag.js) -->
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gardenhorizons.org/calculator/">
+    <meta property="og:title" content="Garden Horizons Crop Value Calculator – Plants, Weight &amp; Mutations">
+    <meta property="og:description" content="Calculate Garden Horizons crop selling values with plant, weight, ripeness, color variants, and mutations. Explore the formula, compare crop values, and check verified game data.">
+    <meta property="og:image" content="https://gardenhorizons.org/hero.webp">
+    <meta property="og:site_name" content="GardenHorizons.org">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Garden Horizons Crop Value Calculator – Plants, Weight &amp; Mutations">
+    <meta name="twitter:description" content="Calculate Garden Horizons crop selling values with plant, weight, ripeness, color variants, and mutations. Explore the formula, compare crop values, and check verified game data.">
+    <meta name="twitter:image" content="https://gardenhorizons.org/hero.webp">
+
+    <!-- Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-QYW046RLDK"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -56,25 +119,8 @@
       gtag('config', 'G-QYW046RLDK');
     </script>
     <script src="https://analytics.ahrefs.com/analytics.js" data-key="qkyXit7blqJxnl5ayssTNA" async></script>
-    
-    <!-- Open Graph / Discord -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://gardenhorizons.org/calculator/">
-    <meta property="og:title" content="Garden Horizons Calculator | Free Profit & ROI Calculator Tool">
-    <meta property="og:description" content="Official profit calculator for Garden Horizons. Calculate crop values, mutations, and ROI using official Wiki formulas. Free Garden Horizons Calculator tool.">
-    <meta property="og:image" content="https://gardenhorizons.org/hero.webp">
-    <meta property="og:site_name" content="Garden Horizons">
-    <meta property="og:locale" content="en_US">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Garden Horizons Calculator | Free Profit & ROI Calculator Tool">
-    <meta name="twitter:description" content="Official profit calculator for Garden Horizons. Calculate crop values, mutations, and ROI using official Wiki formulas.">
-    <meta name="twitter:image" content="https://gardenhorizons.org/hero.webp">
-    <!-- Google AdSense -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7293351660638119"
-         crossorigin="anonymous"></script>
 </head>
 <body>
-    <!-- Header -->
     <header class="header">
         <div class="container header-inner">
             <a href="/" class="logo">
@@ -108,29 +154,69 @@
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero-section" style="min-height: 40vh; padding-top: 100px; padding-bottom: 20px;">
+<main>
+    <section class="hero-section answer-hero">
         <div class="container">
-            <div class="hero-content" style="grid-template-columns: 1fr; text-align: center; padding: 0 24px; gap: 8px;">
-                <div class="hero-text" style="text-align: center;">
-                    <h1 style="font-size: 2.5rem; margin-bottom: 40px; line-height: 1.2;">Garden Horizons Calculator</h1>
-                    <p style="font-size: 1.15rem; margin-bottom: 40px; line-height: 1.5; color: var(--clr-text-muted);">The most accurate Garden Horizons Calculator for calculating crop profits, mutations, and ROI. <br>Use our free Garden Horizons Calculator to maximize your farming profits!</p>
-                    <div class="hero-badges" style="display: flex; gap: 10px; justify-content: center; flex-wrap: nowrap; margin-bottom: 0;">
-                        <div class="badge" style="padding: 5px 12px; font-size: 0.85rem;">✅ Official Wiki Formula</div>
-                        <div class="badge" style="padding: 5px 12px; font-size: 0.85rem;">🌱 All 26 Plants</div>
-                        <div class="badge" style="padding: 5px 12px; font-size: 0.85rem;">⚡ 16 Mutations</div>
-                        <div class="badge" style="padding: 5px 12px; font-size: 0.85rem;">📊 Real-time Results</div>
-                    </div>
+            <div class="hero-content answer-hero-content">
+                <div class="hero-text">
+                    <span class="badge">Community Reported Data</span>
+                    <h1>Garden Horizons Crop Value Calculator</h1>
+                    <p>Estimate crop selling value from plant, weight, ripeness, color variant, and mutations — with the formula, data source, and verification status shown for every factor.</p>
                 </div>
             </div>
         </div>
     </section>
-
-    <!-- Calculator Section -->
-    <section id="calculator" class="calculator-section">
+<section class="direct-answer" id="direct-answer" aria-label="Direct answer">
+        <div class="container">
+            <p class="direct-answer-label">Direct Answer</p>
+            <p>The Garden Horizons Crop Value Calculator estimates crop selling value using the plant&#39;s base value, crop weight, ripeness, color variant, and applicable mutations.</p>
+            <p>Select a plant, enter its weight, choose its growth stage and variant, and apply supported mutations to view the estimated selling value.</p>
+            <p>This page also documents the calculation formula, data coverage, verification status, and known exceptions.</p>
+        </div>
+    </section>
+<section id="key-facts" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Key Facts</h2></div>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Calculator type</th><td>Crop selling value estimator (estimated values, not in-game guaranteed prices)</td></tr>
+                <tr><th scope="row">Plants covered</th><td>26 documented</td></tr>
+                <tr><th scope="row">Mutations covered</th><td>17 documented</td></tr>
+                <tr><th scope="row">Data source</th><td>Unified GardenHorizons.org data (<a href="/data/">/data/</a>)</td></tr>
+                <tr><th scope="row">Current game version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last verification</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Data status</th><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><th scope="row">Verification records</th><td><a href="/data/verification/">10 pending tests</a></td></tr>
+                </tbody>
+            </table>
+        </div>
+        </div>
+    </section>
+<section id="coverage" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Data Coverage</h2></div>
+            <div class="coverage-panel" id="data-coverage">
+        <h3>Data Coverage</h3>
+        <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Plants</th><td>0 verified / 26 total known (26 community reported)</td></tr>
+                <tr><th scope="row">Mutations</th><td>0 verified / 17 total known (17 community reported)</td></tr>
+                <tr><th scope="row">Mutation Combinations</th><td>0 tested / 5 documented</td></tr>
+                <tr><th scope="row">Current Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last Verification</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Data Status</th><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="coverage-note">Data coverage counts how many entries are documented and tested. It is not a measure of accuracy: Verified, Community Reported, and Unverified entries are listed separately. Source: GardenHorizons.org unified data source (/data).</p>
+        <p class="coverage-legend"><strong>Coverage Status:</strong> <span class="status-badge status-verified">Verified</span> <span class="status-badge status-community_reported">Community Reported</span> <span class="status-badge status-unverified">Unverified</span> <span class="status-badge status-conflicting">Conflicting</span></p>
+    </div>
+        </div>
+    </section><section id="calculator" class="calculator-section">
         <div class="container">
             <div class="calculator-grid">
-                <!-- Left Panel: Inputs -->
                 <div class="calculator-panel">
                     <div class="panel-section">
                         <h3>🌱 Select Plant</h3>
@@ -160,11 +246,10 @@
                     </div>
                 </div>
 
-                <!-- Right Panel: Results -->
                 <div class="calculator-panel results-panel">
                     <div class="result-header">
                         <h3>📊 Result</h3>
-                        <button id="clearBtn" class="btn-clear">Clear All</button>
+                        <button id="clearBtn" class="btn-clear" type="button">Clear All</button>
                     </div>
 
                     <div id="resultContent" class="result-content">
@@ -182,25 +267,28 @@
 
                         <div class="result-card main-result">
                             <div class="result-main-value">
-                                <span class="result-label">Final Sell Price</span>
+                                <span class="result-label">Estimated Sell Value</span>
                                 <span class="result-value" id="resultSellPrice">0</span>
                             </div>
                         </div>
 
+                        <div class="result-status" id="resultStatus"></div>
+                        <div class="result-warnings" id="resultWarnings" style="display: none;"></div>
+
                         <div class="panel-section">
                             <h3>🌿 Ripeness Stage</h3>
                             <div class="stage-buttons">
-                                <button class="stage-btn" data-stage="unripe">
+                                <button class="stage-btn" data-stage="unripe" type="button">
                                     <span class="stage-emoji">🌱</span>
                                     <span class="stage-name">Unripe</span>
                                     <span class="stage-mult">×1.0</span>
                                 </button>
-                                <button class="stage-btn active" data-stage="ripened">
+                                <button class="stage-btn active" data-stage="ripened" type="button">
                                     <span class="stage-emoji">🌿</span>
                                     <span class="stage-name">Ripened</span>
                                     <span class="stage-mult">×2.0</span>
                                 </button>
-                                <button class="stage-btn" data-stage="lush">
+                                <button class="stage-btn" data-stage="lush" type="button">
                                     <span class="stage-emoji">🌳</span>
                                     <span class="stage-name">Lush</span>
                                     <span class="stage-mult">×3.0</span>
@@ -223,17 +311,17 @@
                         <div class="panel-section">
                             <h3>🎨 Color Variant</h3>
                             <div class="stage-buttons">
-                                <button class="stage-btn active" data-variant="none">
+                                <button class="stage-btn active" data-variant="none" type="button">
                                     <span class="stage-emoji">⚪</span>
                                     <span class="stage-name">None</span>
                                     <span class="stage-mult">×1.0</span>
                                 </button>
-                                <button class="stage-btn" data-variant="silver">
+                                <button class="stage-btn" data-variant="silver" type="button">
                                     <span class="stage-emoji">🥈</span>
                                     <span class="stage-name">Silver</span>
                                     <span class="stage-mult">×2.0</span>
                                 </button>
-                                <button class="stage-btn" data-variant="gold">
+                                <button class="stage-btn" data-variant="gold" type="button">
                                     <span class="stage-emoji">🥇</span>
                                     <span class="stage-name">Gold</span>
                                     <span class="stage-mult">×5.0</span>
@@ -243,6 +331,7 @@
 
                         <div class="formula-breakdown">
                             <h4>📐 Formula Breakdown</h4>
+                            <p class="formula-breakdown-hint">Tap any factor to see its formula and data source.</p>
                             <div class="formula-steps" id="formulaSteps"></div>
                         </div>
                     </div>
@@ -250,203 +339,249 @@
             </div>
         </div>
     </section>
-
-    <!-- Features Section -->
-    <section class="features-section">
+<section id="how-it-works" class="answer-section">
         <div class="container">
-            <h2 class="section-title">Why Use Our Garden Horizons Calculator?</h2>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">✅</div>
-                    <h3>Official Formula</h3>
-                    <p>Our Garden Horizons Calculator uses the official Wiki formula for 100% accurate calculations</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🌱</div>
-                    <h3>All 26 Plants</h3>
-                    <p>Calculate profits for every plant in Garden Horizons from Carrot to Dawn Blossom</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">⚡</div>
-                    <h3>16 Mutations</h3>
-                    <p>The Garden Horizons Calculator supports all weather, combo, and admin mutations with automatic incompatibility detection</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">📊</div>
-                    <h3>ROI Analysis</h3>
-                    <p>Get instant profit, ROI, and profit-per-hour calculations with our Garden Horizons Calculator</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🎯</div>
-                    <h3>Smart Recommendations</h3>
-                    <p>Receive optimization tips to maximize your Garden Horizons farming profits</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🆓</div>
-                    <h3>100% Free</h3>
-                    <p>Our Garden Horizons Calculator is completely free to use, no registration required</p>
-                </div>
+            <div class="section-header"><h2>How the Calculator Works</h2></div>
+            <ol class="answer-steps">
+                <li><strong>Select a plant.</strong> The plant supplies its base value and base weight from the unified data source.</li>
+                <li><strong>Enter crop weight.</strong> The weight factor is (weight ÷ base weight)² relative to that plant's base weight.</li>
+                <li><strong>Choose a ripeness stage.</strong> Unripe ×1.0, Ripened ×2.0, or Lush ×3.0; the slider allows values between 1.0 and 3.0.</li>
+                <li><strong>Choose a color variant.</strong> None ×1.0, Silver ×2.0, or Gold ×5.0.</li>
+                <li><strong>Apply supported mutations.</strong> A single mutation applies its multiplier directly. Incompatible mutations (Flooded + Soaked, Snowy + Chilled) cannot be selected together.</li>
+                <li><strong>Read the breakdown.</strong> Each factor lists its formula, source, and verification status. Results using multiple mutations are marked as unverified estimates.</li>
+            </ol>
+            <p class="answer-inline-note">Need the underlying data? See the <a href="/plants/">Plant Database</a>, <a href="/mutations/">Mutation Database</a>, and <a href="/guides/mutation-stacking/">Mutation Stacking Guide</a>.</p>
+        </div>
+    </section>
+<section id="formula" class="answer-section methodology-section">
+        <div class="container">
+            <div class="section-header"><h2>Calculation Methodology</h2></div>
+            <div class="formula-box">
+                <p class="formula-box-label">Formula</p>
+                <p class="formula-box-code">Estimated Sell Value = round( Base Value × Ripeness Factor × Color Variant Factor × Mutation Factor × (Weight ÷ Base Weight)² )</p>
             </div>
+            <h3>Each Factor, Its Formula, and Its Source</h3>
+            <div class="table-scroll">
+            <table class="data-table">
+                <thead><tr><th scope="col">Factor</th><th scope="col">Formula / Values</th><th scope="col">Data Source</th><th scope="col">Status</th></tr></thead>
+                <tbody>
+                <tr><td>Plant</td><td>Selected plant from the Plant Database</td><td>/data/plants.json</td><td>&lt;span class=&quot;status-badge status-community_reported&quot;&gt;Community Reported&lt;/span&gt;</td></tr>
+                <tr><td>Base Value</td><td>plant.base_value (in Shillings)</td><td>/data/plants.json</td><td>&lt;span class=&quot;status-badge status-community_reported&quot;&gt;Community Reported&lt;/span&gt;</td></tr>
+                <tr><td>Weight</td><td>Selected crop weight in kg</td><td>/data/plants.json (base_weight)</td><td>&lt;span class=&quot;status-badge status-community_reported&quot;&gt;Community Reported&lt;/span&gt;</td></tr>
+                <tr><td>Weight Factor</td><td>(weight ÷ base_weight)²</td><td>Calculation methodology on this page</td><td>&lt;span class=&quot;status-badge status-community_reported&quot;&gt;Community Reported&lt;/span&gt;</td></tr>
+                <tr><td>Ripeness Factor</td><td>Unripe ×1.0 · Ripened ×2.0 · Lush ×3.0</td><td>/data/growth-stages.json</td><td>&lt;span class=&quot;status-badge status-community_reported&quot;&gt;Community Reported&lt;/span&gt;</td></tr>
+                <tr><td>Color Variant Factor</td><td>None ×1.0 · Silver ×2.0 · Gold ×5.0</td><td>/data/color-variants.json</td><td>&lt;span class=&quot;status-badge status-community_reported&quot;&gt;Community Reported&lt;/span&gt;</td></tr>
+                <tr><td>Mutation Calculation</td><td>0 mutations ×1 · 1 mutation ×multiplier · 2+ mutations: sum of multipliers (unverified assumption)</td><td>/data/mutations.json and /data/stacking-rules.json</td><td>&lt;span class=&quot;status-badge status-community_reported&quot;&gt;Community Reported&lt;/span&gt;</td></tr>
+                <tr><td>Final Sell Value</td><td>round(base_value × ripeness × variant × mutation × weight_factor)</td><td>Calculation methodology on this page</td><td>&lt;span class=&quot;status-badge status-community_reported&quot;&gt;Community Reported&lt;/span&gt;</td></tr>
+                </tbody>
+            </table>
+        </div>
+            <h3>Calculation Steps</h3>
+            <ol class="answer-steps">
+                <li>Look up the plant base value and base weight from the unified data source.</li>
+                <li>Compute Weight Factor = (selected weight ÷ base weight)².</li>
+                <li>Apply the Ripeness Factor for the chosen stage (or slider value).</li>
+                <li>Apply the Color Variant Factor for the chosen variant.</li>
+                <li>Compute the Mutation Factor: none = ×1; one mutation = its multiplier; two or more = sum of multipliers (unverified additive assumption).</li>
+                <li>Multiply all factors, then round the final value with Math.round.</li>
+            </ol>
+            <h3>Rounding Rule</h3>
+            <p>The final estimated sell value is rounded with <code>Math.round</code> (half values round toward positive infinity). Intermediate factors are not rounded before the final step. Weight uses 0.01 kg slider steps; stored base weights keep their documented precision.</p>
+            <h3>Data Source, Game Version, and Scope</h3>
+            <ul class="answer-list">
+                <li><strong>Data source:</strong> GardenHorizons.org unified data files (<a href="/data/">/data/</a>), currently sourced from the Fandom Wiki and labelled Community Reported.</li>
+                <li><strong>Game version:</strong> Not recorded.</li>
+                <li><strong>Last verification:</strong> Not recorded.</li>
+                <li><strong>Scope:</strong> 26 plants, 17 mutations, 3 growth stages, and 3 color variants. Harvest type is not yet documented for any plant.</li>
+            </ul>
+            <h3>Verified vs Unverified Mechanisms</h3>
+            <div class="table-scroll">
+            <table class="data-table">
+                <thead><tr><th scope="col">Mechanism</th><th scope="col">Status</th><th scope="col">Notes</th></tr></thead>
+                <tbody>
+                    <tr><td>Base value per plant</td><td><span class="status-badge status-community_reported">Community Reported</span></td><td>0 of 26 plants verified in-game; test-007 pending.</td></tr>
+                    <tr><td>Weight formula (weight ÷ base weight)²</td><td><span class="status-badge status-community_reported">Community Reported</span></td><td>Unverified; test-001 pending.</td></tr>
+                    <tr><td>Ripeness multipliers</td><td><span class="status-badge status-community_reported">Community Reported</span></td><td>Unverified; test-002 pending.</td></tr>
+                    <tr><td>Color variant multipliers</td><td><span class="status-badge status-community_reported">Community Reported</span></td><td>Unverified; test-003 pending.</td></tr>
+                    <tr><td>Single mutation multiplier</td><td><span class="status-badge status-community_reported">Community Reported</span></td><td>Unverified; test-004 pending.</td></tr>
+                    <tr><td>Multiple mutation stacking</td><td><span class="status-badge status-conflicting">Conflicting</span></td><td>Sources conflict on additive vs multiplicative stacking; calculator uses an additive assumption and labels multi-mutation results Unverified; test-005 pending.</td></tr>
+                    <tr><td>Combo mutation rules</td><td><span class="status-badge status-community_reported">Community Reported</span></td><td>Unverified; test-006 pending.</td></tr>
+                </tbody>
+            </table>
+            </div>
+            <h3>Known Exceptions</h3>
+            <ul class="answer-list">
+                <li>Flooded and Soaked are mutually exclusive (Community Reported).</li>
+                <li>Snowy and Chilled are mutually exclusive (Community Reported).</li>
+                <li>Combo mutations (Frostbit, Mossy, Muddy) are listed as separate selectable mutations; their interaction with other selected mutations has not been tested.</li>
+                <li>Results with two or more mutations are estimates, not verified game values.</li>
+            </ul>
+            <h3>Test Cases and Verification Records</h3>
+            <p>Planned in-game tests are listed on the <a href="/data/verification/">Verification Status page</a> and will be published with evidence on the <a href="/data/testing/">Testing Evidence page</a> when recorded. No test result has been fabricated or marked Verified without evidence.</p>
+        </div>
+    </section>
+<section id="verification" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Sources &amp; Verification</h2></div>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last Verified</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Method</th><td>No in-game test has been recorded yet. Every value is inherited from the legacy calculator data (Fandom Wiki) and labelled Community Reported.</td></tr>
+                <tr><th scope="row">Source Type</th><td><a href="https://garden-horizons.fandom.com/wiki/" target="_blank" rel="noopener">Garden Horizons Wiki (Fandom)</a> <span class="source-type">(Community Report)</span></td></tr>
+                <tr><th scope="row">Evidence</th><td>10 planned verification tests are pending (see Verification Status).</td></tr>
+                <tr><th scope="row">Known Exceptions</th><td>Mutation stacking is conflicting; Flooded + Soaked and Snowy + Chilled are incompatible; harvest type is not documented.</td></tr>
+                <tr><th scope="row">Data Status</th><td><span class="status-badge status-Community Reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
         </div>
     </section>
 
-    <!-- What Is Section -->
-    <section class="what-is-section">
+<section id="faq" class="answer-section faq-section">
         <div class="container">
-            <h2 class="section-title">What is the Garden Horizons Calculator?</h2>
-            <div class="content-box">
-                <p>The <strong>Garden Horizons Calculator</strong> is a free online tool designed to help Garden Horizons players calculate crop profits, ROI, and optimal farming strategies. Our Garden Horizons Calculator uses the official Wiki formula to provide accurate sell prices based on plant type, ripeness stage, mutations, and weight.</p>
-                <p>Whether you're a beginner farmer or an experienced Garden Horizons player, this Garden Horizons Calculator helps you make informed decisions about which crops to plant, when to harvest, and how mutations affect your profits. The Garden Horizons Calculator supports all 26 plants and 16 mutations available in the game.</p>
-                <p>Our Garden Horizons Calculator is the most comprehensive profit calculator for Garden Horizons, featuring real-time calculations, detailed formula breakdowns, and smart recommendations to optimize your farming efficiency.</p>
+            <div class="section-header"><h2>Garden Horizons Calculator FAQ</h2></div>
+            <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    How do I calculate crop value in Garden Horizons?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Multiply the plant base value by the ripeness factor, the color variant factor, the mutation factor, and the weight factor (weight ÷ base weight)², then round the result. The calculator above applies the same formula and shows each factor separately.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    What is the Garden Horizons crop value formula?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>The formula used here is <code>round(Base Value × Ripeness × Color Variant × Mutation Factor × (Weight ÷ Base Weight)²)</code>. The structure is documented, but every value currently comes from community-reported data and has not been verified in-game — see <a href="#formula">Calculation Methodology</a>.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    How does crop weight affect selling value?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Weight is applied as a squared ratio against the plant base weight. At base weight the factor is ×1; at twice the base weight it is ×4. Each plant has its own base weight listed in the <a href="/plants/">Plant Database</a>.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    How do mutations affect the calculated value?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>A single mutation applies its own multiplier directly. When two or more mutations are selected, the calculator adds their multipliers together — an unverified additive assumption, because sources conflict on whether stacking is additive or multiplicative. Multi-mutation results are labelled Unverified in the result panel.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    How accurate is the Garden Horizons Crop Value Calculator?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>No formula component has been verified in-game yet: all 26 plant entries and 17 mutation entries are Community Reported from the Fandom Wiki, with 10 verification tests pending. Treat every result as an estimate until testing evidence is published on the <a href="/data/testing/">Testing Evidence page</a>.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    What do Unripe, Ripened, and Lush mean in the calculator?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>They are the documented ripeness stages: Unripe ×1.0, Ripened ×2.0, and Lush ×3.0. The slider allows values between 1.0 and 3.0 for estimation; stage values are Community Reported (test-002 pending).</p>
+                </div>
+            </div>
             </div>
         </div>
     </section>
-
-    <!-- How To Section -->
-    <section class="how-to-section">
+<section id="related" class="answer-section">
         <div class="container">
-            <h2 class="section-title">How to Use the Garden Horizons Calculator</h2>
-            <div class="steps-grid">
-                <div class="step-card">
-                    <div class="step-number">1</div>
-                    <h3>Select Your Plant</h3>
-                    <p>Choose from 26 available plants in the Garden Horizons Calculator dropdown menu</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-number">2</div>
-                    <h3>Choose Ripeness Stage</h3>
-                    <p>Select Unripe (×1.0), Ripened (×2.0), or Lush (×3.0) in the Garden Horizons Calculator</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-number">3</div>
-                    <h3>Add Mutations</h3>
-                    <p>Click on mutations to add them - the Garden Horizons Calculator adds them together. Some mutations are mutually exclusive and will be disabled automatically.</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-number">4</div>
-                    <h3>Adjust Weight (Optional)</h3>
-                    <p>Enter custom weight or use default - the Garden Horizons Calculator applies weight factor automatically</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-number">5</div>
-                    <h3>View Results</h3>
-                    <p>See instant profit, ROI, and recommendations from the Garden Horizons Calculator</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-number">6</div>
-                    <h3>Optimize Strategy</h3>
-                    <p>Use Garden Horizons Calculator insights to maximize your farming profits</p>
-                </div>
+            <div class="section-header"><h2>Related Pages</h2></div>
+            <div class="related-grid">
+            <a class="related-card" href="/plants/">
+                <strong>Plant Database</strong>
+                <span>All 26 documented plants with base value, weight, and seed cost.</span>
+            </a>
+            <a class="related-card" href="/mutations/">
+                <strong>Mutation Database</strong>
+                <span>All 17 documented mutations with multipliers and triggers.</span>
+            </a>
+            <a class="related-card" href="/guides/mutation-stacking/">
+                <strong>Mutation Stacking Guide</strong>
+                <span>How multiple mutations are combined and what is unverified.</span>
+            </a>
+            <a class="related-card" href="/best-crops-for-profit/">
+                <strong>Crop Profit Ranking</strong>
+                <span>Crops ranked by calculated profit using this formula.</span>
+            </a>
+            <a class="related-card" href="/data/">
+                <strong>Game Data Dataset</strong>
+                <span>Download the JSON and CSV data used by this calculator.</span>
+            </a>
             </div>
         </div>
     </section>
-
-    <!-- Why Section -->
-    <section class="why-section">
+<section id="data-changelog" class="answer-section">
         <div class="container">
-            <h2 class="section-title">Why Choose Our Garden Horizons Calculator?</h2>
-            <div class="why-grid">
-                <div class="why-card">
-                    <h3>🎯 Accurate Calculations</h3>
-                    <p>The Garden Horizons Calculator uses the exact formula from the official Garden Horizons Wiki, ensuring 100% accurate profit calculations every time.</p>
-                </div>
-                <div class="why-card">
-                    <h3>⚡ Instant Results</h3>
-                    <p>Get real-time calculations as you adjust settings. Our Garden Horizons Calculator provides instant feedback for quick decision-making.</p>
-                </div>
-                <div class="why-card">
-                    <h3>📱 Mobile Friendly</h3>
-                    <p>Use the Garden Horizons Calculator on any device - desktop, tablet, or mobile. Calculate profits anywhere, anytime.</p>
-                </div>
-                <div class="why-card">
-                    <h3>🔄 Always Updated</h3>
-                    <p>Our Garden Horizons Calculator stays current with game updates, ensuring you always have the latest plant and mutation data.</p>
-                </div>
-            </div>
+            <div class="section-header"><h2>Data Changelog</h2></div>
+            <ul class="changelog-list">
+            <li><strong>2026-12-30</strong> — Unified game data source created from legacy calculator data. All 26 plants, 17 mutations, 3 growth stages, 3 color variants, and 7 weather entries previously hardcoded in calculator/calculator-data.js were moved into /data/*.json. Numeric values are unchanged and marked Community Reported because their only source is the Fandom Wiki. Pages: <a href="/calculator/">/calculator/</a>, <a href="/mutations/">/mutations/</a>, <a href="/data/changelog/">/data/changelog/</a>.</li>
+            </ul>
+            <p><a href="/data/changelog/">View the full Garden Horizons Data Changelog →</a></p>
         </div>
     </section>
+    </main>
 
-    <!-- FAQ Section -->
-    <section class="faq-section">
-        <div class="container">
-            <h2 class="section-title">Garden Horizons Calculator FAQ</h2>
-            <div class="faq-grid">
-                <div class="faq-item">
-                    <h3>How accurate is the Garden Horizons Calculator?</h3>
-                    <p>The Garden Horizons Calculator uses the official Wiki formula with multiplicative mutation stacking, providing 100% accurate calculations that match in-game results.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>Does the Garden Horizons Calculator support all plants?</h3>
-                    <p>Yes! The Garden Horizons Calculator includes all 26 plants from Common to Legendary rarity, including special plants from packs and codes.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>How do mutations work in the Garden Horizons Calculator?</h3>
-                    <p>The Garden Horizons Calculator adds mutations together (not multiplies them). For example, Foggy (1.25×) + Soaked (1.2×) = 2.45× total multiplier. Note: Flooded and Soaked cannot exist on the same crop, and Snowy and Chilled are also mutually exclusive.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>Can I use the Garden Horizons Calculator for free?</h3>
-                    <p>Absolutely! The Garden Horizons Calculator is 100% free with no registration, ads, or hidden fees. Use it as much as you want!</p>
-                </div>
-                <div class="faq-item">
-                    <h3>What is ROI in the Garden Horizons Calculator?</h3>
-                    <p>ROI (Return on Investment) shows your profit percentage. The Garden Horizons Calculator calculates it as: (Profit ÷ Seed Cost) × 100%.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>How does weight affect the Garden Horizons Calculator results?</h3>
-                    <p>Weight uses a squared formula: (actual weight ÷ base weight)². The Garden Horizons Calculator automatically applies this to your sell price.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>Garden Horizons Calculator</h4>
-                    <p>The most accurate and comprehensive Garden Horizons Calculator for profit optimization. Calculate crop values, mutations, and ROI with our free Garden Horizons Calculator tool.</p>
+            <div class="footer-entity">
+                <p>GardenHorizons.org is an independent Garden Horizons game data, calculator, and strategy resource for Roblox players.</p>
+            </div>
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>Core Pages</h4>
+                    <div class="footer-links">
+                    <a href="/calculator/">Crop Value Calculator</a>
+                    <a href="/plants/">Plant Database</a>
+                    <a href="/mutations/">Mutation Database</a>
+                    <a href="/best-crops/">Best Crops</a>
+                    <a href="/codes/">Active Codes</a>
+                    </div>
                 </div>
-                <div class="footer-section">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="/">Home</a></li>
-                        <li><a href="/stock/">Live Stock Tracker</a></li>
-                        <li><a href="/calculator/">Garden Horizons Calculator</a></li>
-                        <li><a href="/codes/">Active Codes</a></li>
-                    </ul>
+                <div class="footer-col">
+                    <h4>Guides &amp; Rankings</h4>
+                    <div class="footer-links">
+                    <a href="/best-crops-for-profit/">Profit Ranking</a>
+                    <a href="/guides/make-money-fast/">Money Making Guide</a>
+                    <a href="/guides/mutation-stacking/">Mutation Stacking Guide</a>
+                    <a href="/weather/">Weather Database</a>
+                    <a href="/seeds/">Seed Database</a>
+                    </div>
                 </div>
-                <div class="footer-section">
-                    <h4>Resources</h4>
-                    <ul>
-                        <li><a href="https://garden-horizons.fandom.com/wiki/Mutations" target="_blank" rel="noopener">Official Wiki</a></li>
-                        <li><a href="https://www.roblox.com/games/130594398886540/Garden-Horizons" target="_blank" rel="noopener">Play Garden Horizons</a></li>
-                    </ul>
+                <div class="footer-col">
+                    <h4>Data &amp; Verification</h4>
+                    <div class="footer-links">
+                    <a href="/data/">Game Data Dataset</a>
+                    <a href="/data/changelog/">Data Changelog</a>
+                    <a href="/data/testing/">Testing Evidence</a>
+                    <a href="/data/verification/">Verification Status</a>
+                    <a href="/data/citation-policy/">Citation Policy</a>
+                    <a href="/about/">About &amp; Policies</a>
+                    </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 Garden Horizons Calculator. Free profit calculator tool for Garden Horizons players.</p>
-                <p class="disclaimer">This Garden Horizons Calculator uses official Wiki formulas. Not affiliated with the game developers.</p>
+                <p>&copy; 2026 GardenHorizons.org. All rights reserved.</p>
+                <p class="disclaimer">This is an unofficial fan site for Garden Horizons. We are not affiliated with, endorsed by, or sponsored by Roblox Corporation. "Roblox" is a registered trademark of Roblox Corporation.</p>
             </div>
         </div>
     </footer>
-
-    <!-- SEO Text Section for Long Tail Keywords -->
-    <section class="section pt-0 pb-xl seo-text-section">
-        <div class="container">
-            <h2 class="seo-text-title">Garden Horizons Calculator - Crop Value & Profit Guide</h2>
-            <div class="seo-text-content">
-                <p>Use our free <strong>Garden Horizons Calculator</strong> to calculate exact crop values, mutation multipliers, and ROI for your farm. Our calculator uses <strong>official Wiki formulas</strong> to ensure accurate results for all 26 plants including Tomato, Carrot, Corn, Banana, and more.</p>
-                <p>Calculate your <strong>Garden Horizons profit</strong> with different mutation combinations like <strong>FOGGY</strong> (1.2x), <strong>FLOODED</strong> (1.8x), <strong>CHILLED</strong> (1.5x), and <strong>SHOCKED</strong> (2x) multipliers. Learn how crop weight affects selling price and optimize your harvest timing for maximum profit.</p>
-                <p>Popular searches: Garden Horizons calculator, Garden Horizons profit calculator, crop value calculator, mutation calculator, ROI calculator, how to calculate crop value, Garden Horizons wiki, Roblox farming calculator, Grow a Garden profit guide.</p>
-            </div>
-        </div>
-    </section>
-
-    <script src="/calculator/calculator-data.js"></script>
-    <script src="/calculator/calculator.js"></script>
-    <script src="/highlight.js"></script>
-    <script src="/search.js"></script>
     <div class="lang-selector" id="langSelector" aria-label="Language selector">
         <button class="lang-selector-btn" id="langSelectorBtn">
             <span class="lang-current-flag">🌐</span>
@@ -459,5 +594,12 @@
             <a href="/vn/" class="lang-option" data-lang="vi">🇻🇳 Tiếng Việt</a>
         </div>
     </div>
+    <script src="/main.js"></script>
+    <script src="/search.js"></script>
+    <script src="/highlight.js"></script>
+    <script src="/calculator/calculator-data.js"></script>
+    <script src="/calculator/calculator-core.js"></script>
+    <script>window.GH_FACTOR_INFO = {"plant":{"label":"Plant","formula":"Selected plant from the Plant Database","source":"/data/plants.json","explanation":"The selected plant determines the base value and base weight used by the formula. Plant values come from a single data source shared with the Plant Database and Mutation Database."},"base_value":{"label":"Base Value","formula":"plant.base_value (in Shillings)","source":"/data/plants.json","explanation":"The base selling value of the selected plant before ripeness, color variant, mutation, or weight adjustments. Every base value is currently Community Reported from the Fandom Wiki."},"weight":{"label":"Weight","formula":"Selected crop weight in kg","source":"/data/plants.json (base_weight)","explanation":"The weight of the harvested crop. The slider defaults to the plant base weight and can be adjusted in 0.01 kg steps; the weight factor compares it with the plant base weight."},"weight_factor":{"label":"Weight Factor","formula":"(weight ÷ base_weight)²","source":"Calculation methodology on this page","explanation":"The squared ratio between the selected weight and the plant base weight. At base weight the factor is 1; at twice the base weight it is 4. This formula is Community Reported and has not been verified in-game (test-001 pending)."},"ripeness":{"label":"Ripeness Factor","formula":"Unripe ×1.0 · Ripened ×2.0 · Lush ×3.0","source":"/data/growth-stages.json","explanation":"The selected growth stage (or slider value between 1.0 and 3.0). Stage multipliers are Community Reported from the Fandom Wiki and have not been verified in-game (test-002 pending)."},"variant":{"label":"Color Variant Factor","formula":"None ×1.0 · Silver ×2.0 · Gold ×5.0","source":"/data/color-variants.json","explanation":"The color variant multiplier for the selected crop. Variant multipliers are Community Reported from the Fandom Wiki and have not been verified in-game (test-003 pending)."},"mutation":{"label":"Mutation Calculation","formula":"0 mutations ×1 · 1 mutation ×multiplier · 2+ mutations: sum of multipliers (unverified assumption)","source":"/data/mutations.json and /data/stacking-rules.json","explanation":"A single mutation applies its own multiplier directly. For two or more mutations the calculator adds the multipliers together, which is an unverified assumption: community sources conflict on additive versus multiplicative stacking (test-005 pending). Results with multiple mutations are labelled Unverified."},"final_value":{"label":"Final Sell Value","formula":"round(base_value × ripeness × variant × mutation × weight_factor)","source":"Calculation methodology on this page","explanation":"All factors are multiplied in the order listed and the final value is rounded with Math.round. Values are estimates; no formula component has been verified in-game yet."}};</script>
+    <script src="/calculator/calculator.js"></script>
 </body>
 </html>

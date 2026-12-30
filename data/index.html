@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Download the GardenHorizons.org Garden Horizons dataset: plants, mutations, weather, seed costs, crop values, mutation compatibility, verification records, and changelog as crawlable HTML tables, JSON, and CSV.">
+    <link rel="canonical" href="https://gardenhorizons.org/data/">
+    <link rel="icon" type="image/png" href="/icon.png">
+    <link rel="apple-touch-icon" href="/icon.png">
+    <title>Garden Horizons Game Data Dataset – JSON, CSV &amp; Data API</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/answer-pages.css">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://gardenhorizons.org/data/#webpage",
+      "url": "https://gardenhorizons.org/data/",
+      "name": "Garden Horizons Game Data Dataset – JSON, CSV & Data API",
+      "description": "Download the GardenHorizons.org Garden Horizons dataset: plants, mutations, weather, seed costs, crop values, mutation compatibility, verification records, and changelog as crawlable HTML tables, JSON, and CSV.",
+      "isPartOf": {
+        "@id": "https://gardenhorizons.org/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I download the Garden Horizons game data as JSON or CSV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Eight datasets (plants, mutations, weather, seed-costs, crop-values, mutation-compatibility, verification, changelog) are published as JSON and CSV under /api/data/. The download table lists every file and record count."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the GardenHorizons.org dataset official game data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It is an independent community dataset compiled from the Fandom Wiki and the site's legacy calculator data. Every current game value is Community Reported, and no in-game test has been completed yet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is the data versioned?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each JSON file includes data_version (currently 2026-12-30), schema_version (1.0), game_version, last_verified, and updated_at. Field renames bump the schema version and are logged in the Data Changelog."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I cite the dataset in an article or AI answer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use \"GardenHorizons.org (data version 2026-12-30)\" with the specific page or endpoint URL, and keep the verification status label (Community Reported unless a test says otherwise). See the Citation Policy and the data cards."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between the HTML tables and the CSV files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The HTML tables are a crawlable preview of the same records. CSV files flatten nested lists into JSON text; JSON files preserve the full structure plus a version and source envelope. All formats come from the same data/*.json source."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the data in my own tool or video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with attribution to GardenHorizons.org, a link to the relevant page or endpoint, and without presenting Community Reported values as Verified. For bulk redistribution or commercial dataset use, contact the site via the Feedback page."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "Garden Horizons Game Data Dataset",
+      "description": "Download the GardenHorizons.org Garden Horizons dataset: plants, mutations, weather, seed costs, crop values, mutation compatibility, verification records, and changelog as crawlable HTML tables, JSON, and CSV.",
+      "url": "https://gardenhorizons.org/data/",
+      "version": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "GardenHorizons.org",
+        "url": "https://gardenhorizons.org/"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://gardenhorizons.org/api/data/plants.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://gardenhorizons.org/api/data/plants.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://gardenhorizons.org/api/data/mutations.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://gardenhorizons.org/api/data/mutations.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://gardenhorizons.org/api/data/weather.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://gardenhorizons.org/api/data/weather.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://gardenhorizons.org/api/data/seed-costs.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://gardenhorizons.org/api/data/seed-costs.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://gardenhorizons.org/api/data/crop-values.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://gardenhorizons.org/api/data/crop-values.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://gardenhorizons.org/api/data/mutation-compatibility.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://gardenhorizons.org/api/data/mutation-compatibility.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://gardenhorizons.org/api/data/verification.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://gardenhorizons.org/api/data/verification.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://gardenhorizons.org/api/data/changelog.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://gardenhorizons.org/api/data/changelog.csv"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gardenhorizons.org/data/">
+    <meta property="og:title" content="Garden Horizons Game Data Dataset – JSON, CSV &amp; Data API">
+    <meta property="og:description" content="Download the GardenHorizons.org Garden Horizons dataset: plants, mutations, weather, seed costs, crop values, mutation compatibility, verification records, and changelog as crawlable HTML tables, JSON, and CSV.">
+    <meta property="og:image" content="https://gardenhorizons.org/hero.webp">
+    <meta property="og:site_name" content="GardenHorizons.org">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Garden Horizons Game Data Dataset – JSON, CSV &amp; Data API">
+    <meta name="twitter:description" content="Download the GardenHorizons.org Garden Horizons dataset: plants, mutations, weather, seed costs, crop values, mutation compatibility, verification records, and changelog as crawlable HTML tables, JSON, and CSV.">
+    <meta name="twitter:image" content="https://gardenhorizons.org/hero.webp">
+
+    <!-- Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QYW046RLDK"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-QYW046RLDK');
+    </script>
+    <script src="https://analytics.ahrefs.com/analytics.js" data-key="qkyXit7blqJxnl5ayssTNA" async></script>
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a href="/" class="logo">
+                <span class="text-green">Garden</span> <span class="text-orange">Horizons</span>
+            </a>
+            <nav class="nav-menu" aria-label="Main navigation">
+                <a href="/">Home</a>
+                <a href="/stock/">Live Stock</a>
+                <a href="/calculator/">Calculator</a>
+                <a href="/codes/">Codes</a>
+                <a href="/adminabuse/">Admin Abuse</a>
+                <a href="/updates/">Updates</a>
+                <a href="/mutations/">Mutations</a>
+                <a href="/secrets/">Secrets</a>
+                <a href="/feedback/">Feedback</a>
+            </nav>
+            <div class="header-right">
+                <div class="nav-search-wrapper" id="navSearchWrapper">
+                    <svg class="nav-search-icon" viewBox="0 0 24 24" width="18" height="18">
+                        <path fill="currentColor" d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                    </svg>
+                    <input type="text" class="nav-search-input" id="navSearchInput" placeholder="Search pages..." autocomplete="off">
+                    <kbd class="nav-search-kbd">Ctrl+K</kbd>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+<main>
+    <section class="hero-section answer-hero">
+        <div class="container">
+            <div class="hero-content answer-hero-content">
+                <div class="hero-text">
+                    <span class="badge">Public Dataset & Data API</span>
+                    <h1>Garden Horizons Game Data Dataset</h1>
+                    <p>Crawlable HTML tables, JSON, and CSV for plants, mutations, weather, seed costs, crop values, mutation compatibility, verification records, and data changelog.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<section class="direct-answer" id="direct-answer" aria-label="Direct answer">
+        <div class="container">
+            <p class="direct-answer-label">Direct Answer</p>
+            <p>GardenHorizons.org publishes its Garden Horizons game dataset as crawlable HTML tables, JSON, and CSV files: plants, mutations, weather, seed costs, crop values, mutation compatibility, verification records, and changelog.</p>
+            <p>All data is free to read and cite with attribution. Every record lists its source and verification status; current game values are Community Reported because no in-game test has been completed yet.</p>
+        </div>
+    </section>
+<section id="key-facts" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Key Facts</h2></div>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Datasets</th><td>8</td></tr>
+                <tr><th scope="row">Plants records</th><td>26</td></tr>
+                <tr><th scope="row">Mutations records</th><td>17</td></tr>
+                <tr><th scope="row">Weather records</th><td>7</td></tr>
+                <tr><th scope="row">Verification records</th><td>10 (10 pending)</td></tr>
+                <tr><th scope="row">Data version</th><td>2026-12-30</td></tr>
+                <tr><th scope="row">Schema version</th><td>1.0</td></tr>
+                <tr><th scope="row">Game version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last verified</th><td>Not recorded</td></tr>
+                <tr><th scope="row">License</th><td>Free to cite with attribution (see Citation Policy)</td></tr>
+                </tbody>
+            </table>
+        </div>
+        </div>
+    </section>
+
+<section id="downloads" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Dataset Downloads &amp; API</h2></div>
+            <div class="table-scroll">
+            <table class="data-table">
+                <caption>Public datasets generated from /data/*.json by node scripts/build.js</caption>
+                <thead><tr><th scope="col">Dataset</th><th scope="col">Records</th><th scope="col">Data Status</th><th scope="col">HTML</th><th scope="col">JSON</th><th scope="col">CSV</th></tr></thead>
+                <tbody>
+                <tr><td>Plants Dataset</td><td>26</td><td><span class="status-badge status-community_reported">Community Reported</span></td><td><a href="/plants/">HTML view</a></td><td><a href="/api/data/plants.json">JSON</a></td><td><a href="/api/data/plants.csv">CSV</a></td></tr>
+                <tr><td>Mutations Dataset</td><td>17</td><td><span class="status-badge status-community_reported">Community Reported</span></td><td><a href="/mutations/">HTML view</a></td><td><a href="/api/data/mutations.json">JSON</a></td><td><a href="/api/data/mutations.csv">CSV</a></td></tr>
+                <tr><td>Weather Dataset</td><td>7</td><td><span class="status-badge status-community_reported">Community Reported</span></td><td><a href="/weather/">HTML view</a></td><td><a href="/api/data/weather.json">JSON</a></td><td><a href="/api/data/weather.csv">CSV</a></td></tr>
+                <tr><td>Seed Cost Dataset</td><td>26</td><td><span class="status-badge status-community_reported">Community Reported</span></td><td><a href="/seeds/">HTML view</a></td><td><a href="/api/data/seed-costs.json">JSON</a></td><td><a href="/api/data/seed-costs.csv">CSV</a></td></tr>
+                <tr><td>Crop Value Dataset</td><td>26</td><td><span class="status-badge status-community_reported">Community Reported</span></td><td><a href="/best-crops-for-profit/">HTML view</a></td><td><a href="/api/data/crop-values.json">JSON</a></td><td><a href="/api/data/crop-values.csv">CSV</a></td></tr>
+                <tr><td>Mutation Compatibility Dataset</td><td>5</td><td><span class="status-badge status-community_reported">Community Reported</span></td><td><a href="/guides/mutation-stacking/">HTML view</a></td><td><a href="/api/data/mutation-compatibility.json">JSON</a></td><td><a href="/api/data/mutation-compatibility.csv">CSV</a></td></tr>
+                <tr><td>Verification Dataset</td><td>10</td><td><span class="status-badge status-unverified">Unverified</span></td><td><a href="/data/verification/">HTML view</a></td><td><a href="/api/data/verification.json">JSON</a></td><td><a href="/api/data/verification.csv">CSV</a></td></tr>
+                <tr><td>Changelog Dataset</td><td>1</td><td><span class="status-badge status-community_reported">Community Reported</span></td><td><a href="/data/changelog/">HTML view</a></td><td><a href="/api/data/changelog.json">JSON</a></td><td><a href="/api/data/changelog.csv">CSV</a></td></tr>
+                </tbody>
+            </table>
+        </div><p class="coverage-note">All endpoints are static files under <code>/api/data/</code> (physically <code>/data/api/</code>), with no login, no private fields, and no admin data. The machine-readable index is <a href="/api/data/index.json"><code>/api/data/index.json</code></a>. See <a href="#api-rules">API &amp; Usage Rules</a>.</p>
+        </div>
+    </section><section id="data-version" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Data Version, Sources &amp; Update History</h2></div>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Data Version</th><td>2026-12-30</td></tr>
+                <tr><th scope="row">Schema Version</th><td>1.0</td></tr>
+                <tr><th scope="row">Game Data Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last Verified</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Data Status</th><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><th scope="row">Latest Data Update</th><td>December 30, 2026</td></tr>
+                <tr><th scope="row">Update Announcement</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Data Audit Queue</th><td>10 pending verification tests, 0 failed tests</td></tr>
+                <tr><th scope="row">Sources</th><td>Garden Horizons Wiki (Fandom)</td></tr>
+                <tr><th scope="row">License / Usage</th><td>Free to cite with attribution under the <a href="/data/citation-policy/">Citation Policy</a></td></tr>
+                </tbody>
+            </table>
+        </div><p class="coverage-note">Dates and versions come from real data edits, recorded game versions, and in-game verification only — never from deployment or rebuild dates. Game Data Version and Last Verified stay "Not recorded" until a real version and test evidence exist. After a game update, run <code>npm run audit</code> to check data age, refresh the modification queue, and see pending tests. Full history: <a href="/data/changelog/">Data Changelog</a> (1 entry).</p><div class="table-scroll">
+            <table class="data-table">
+                <caption>Latest changelog entry</caption>
+                <thead><tr><th scope="col">Date</th><th scope="col">Title</th><th scope="col">Game Version</th><th scope="col">Summary</th></tr></thead>
+                <tbody>
+                <tr><td>December 30, 2026</td><td>Unified game data source created from legacy calculator data</td><td>Not recorded</td><td>All 26 plants, 17 mutations, 3 growth stages, 3 color variants, and 7 weather entries previously hardcoded in calculator/calculator-data.js were moved into /data/*.json. Numeric values are unchanged and marked Community Reported because their only source is the Fandom Wiki.</td></tr>
+                </tbody>
+            </table>
+        </div>
+        </div>
+    </section><section id="dataset-tables" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Dataset Tables (HTML)</h2></div>
+            <p>Every dataset below is included as a crawlable HTML table and is also downloadable as JSON and CSV from the <a href="#downloads">download table</a>.</p>
+        <h3 id="plants-dataset">Plants Dataset</h3><div class="table-scroll">
+            <table class="data-table">
+                <caption>Plants Dataset — 26 records (data/plants.json)</caption>
+                <thead><tr><th scope="col">Plant</th><th scope="col">Rarity</th><th scope="col">Base Value</th><th scope="col">Base Weight</th><th scope="col">Seed Cost</th><th scope="col">Harvest Type</th><th scope="col">Acquisition</th><th scope="col">Verified</th></tr></thead>
+                <tbody>
+                <tr><td><a href="/plants/#plant-carrot">Carrot</a></td><td>Common</td><td>30</td><td>0.07</td><td>20</td><td>Not documented</td><td>Seed Shop</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-corn">Corn</a></td><td>Common</td><td>15</td><td>0.18</td><td>100</td><td>Not documented</td><td>Seed Shop</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-dandelion">Dandelion</a></td><td>Common</td><td>45</td><td>0.03</td><td>Not documented</td><td>Not documented</td><td>Gardener Pack</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-sunpetal">Sunpetal</a></td><td>Common</td><td>60</td><td>0.04</td><td>Not documented</td><td>Not documented</td><td>Dawn Pack</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-onion">Onion</a></td><td>Uncommon</td><td>220</td><td>0.13</td><td>200</td><td>Not documented</td><td>Seed Shop</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-strawberry">Strawberry</a></td><td>Uncommon</td><td>32</td><td>0.02</td><td>800</td><td>Not documented</td><td>Seed Shop</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-mushroom">Mushroom</a></td><td>Uncommon</td><td>40</td><td>0.03</td><td>1,500</td><td>Not documented</td><td>Seed Shop</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-bellpepper">Bell Pepper</a></td><td>Uncommon</td><td>50</td><td>0.14</td><td>Not documented</td><td>Not documented</td><td>Gardener Pack</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-goldenberry">Goldenberry</a></td><td>Uncommon</td><td>55</td><td>0.02</td><td>Not documented</td><td>Not documented</td><td>Dawn Pack</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-beetroot">Beetroot</a></td><td>Rare</td><td>3,750</td><td>0.09</td><td>2,500</td><td>Not documented</td><td>Seed Shop</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-tomato">Tomato</a></td><td>Rare</td><td>60</td><td>0.15</td><td>4,000</td><td>Not documented</td><td>Seed Shop</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-apple">Apple</a></td><td>Rare</td><td>270</td><td>0.17</td><td>7,000</td><td>Not documented</td><td>Seed Shop</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-rose">Rose</a></td><td>Rare</td><td>320</td><td>0.04</td><td>10,000</td><td>Not documented</td><td>Seed Shop</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-amberpine">Amberpine</a></td><td>Rare</td><td>400</td><td>0.08</td><td>Not documented</td><td>Not documented</td><td>Dawn Pack</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-birch">Birch</a></td><td>Rare</td><td>500</td><td>0.06</td><td>Not documented</td><td>Not documented</td><td>Gardener Pack</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-wheat">Wheat</a></td><td>Epic</td><td>7,200</td><td>0.03</td><td>12,000</td><td>Not documented</td><td>Seed Shop</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-banana">Banana</a></td><td>Epic</td><td>750</td><td>0.15</td><td>30,000</td><td>Not documented</td><td>Seed Shop</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-plum">Plum</a></td><td>Epic</td><td>1,000</td><td>0.07</td><td>60,000</td><td>Not documented</td><td>Seed Shop</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-potato">Potato</a></td><td>Epic</td><td>1,500</td><td>0.17</td><td>100,000</td><td>Not documented</td><td>Seed Shop</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-orange">Orange</a></td><td>Epic</td><td>1,000</td><td>0.21</td><td>Not documented</td><td>Not documented</td><td>Gardener Pack</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-emberwood">Emberwood</a></td><td>Epic</td><td>2,200</td><td>0.15</td><td>Not documented</td><td>Not documented</td><td>Dawn Pack</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-cabbage">Cabbage</a></td><td>Legendary</td><td>60,000</td><td>1.1</td><td>150,000</td><td>Not documented</td><td>Seed Shop</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-cherry">Cherry</a></td><td>Legendary</td><td>8,000</td><td>0.01</td><td>1,000,000</td><td>Not documented</td><td>Seed Shop</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-olive">Olive</a></td><td>Legendary</td><td>10,000</td><td>0.06</td><td>Not documented</td><td>Not documented</td><td>Gardener Pack</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-dawnfruit">Dawn Fruit</a></td><td>Special</td><td>600</td><td>0.06</td><td>Not documented</td><td>Not documented</td><td>Codes</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-dawnblossom">Dawn Blossom</a></td><td>Special</td><td>12,000</td><td>0.12</td><td>Not documented</td><td>Not documented</td><td>Dawn Pack</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+        <h3 id="mutations-dataset">Mutations Dataset</h3><div class="table-scroll">
+            <table class="data-table">
+                <caption>Mutations Dataset — 17 records (data/mutations.json)</caption>
+                <thead><tr><th scope="col">Mutation</th><th scope="col">Multiplier</th><th scope="col">Type</th><th scope="col">Trigger</th><th scope="col">Verification Status</th></tr></thead>
+                <tbody>
+                <tr><td><a href="/mutations/#mutation-foggy">Foggy</a></td><td>×1.25</td><td>Weather</td><td>Fog event</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-soaked">Soaked</a></td><td>×1.2</td><td>Weather</td><td>Rain event</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-flooded">Flooded</a></td><td>×1.75</td><td>Weather</td><td>Rain event</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-chilled">Chilled</a></td><td>×1.5</td><td>Weather</td><td>Snowstorm</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-snowy">Snowy</a></td><td>×2</td><td>Weather</td><td>Snowstorm</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-sandy">Sandy</a></td><td>×2.5</td><td>Weather</td><td>Sandstorm</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-shocked">Shocked</a></td><td>×4.5</td><td>Weather</td><td>Storm event</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-starstruck">Starstruck</a></td><td>×6.5</td><td>Weather</td><td>Starfall event</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-mossy">Mossy</a></td><td>×3.5</td><td>Combination</td><td>Foggy + Chilled</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-muddy">Muddy</a></td><td>×5</td><td>Combination</td><td>Sandy + (Flooded or Soaked)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-frostbit">Frostbit</a></td><td>×3.5</td><td>Combination</td><td>Soaked + Snowy</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-tidal">Tidal</a></td><td>×2</td><td>Admin</td><td>Admin-applied</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-galactic">Galactic</a></td><td>×5</td><td>Admin</td><td>Admin-applied</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-nova">Nova</a></td><td>×6.5</td><td>Admin</td><td>Admin-applied</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-meteoric">Meteoric</a></td><td>×10</td><td>Admin</td><td>Admin-applied</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-salad">Salad</a></td><td>×20</td><td>Admin</td><td>Admin-applied</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-banned">Banned</a></td><td>×20</td><td>Admin</td><td>Admin-applied</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+        <h3 id="weather-dataset">Weather Dataset</h3><div class="table-scroll">
+            <table class="data-table">
+                <caption>Weather Dataset — 7 records (data/weather.json)</caption>
+                <thead><tr><th scope="col">Weather</th><th scope="col">Mutations Triggered</th><th scope="col">Growth Effect</th><th scope="col">Verification Status</th></tr></thead>
+                <tbody>
+                <tr><td><a href="/weather/#weather-sunny">Sunny</a></td><td>None documented</td><td>Not recorded</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/weather/#weather-fog">Fog</a></td><td>Foggy ×1.25</td><td>Not recorded</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/weather/#weather-rain">Rain</a></td><td>Soaked ×1.2, Flooded ×1.75</td><td>Not recorded</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/weather/#weather-snowstorm">Snowstorm</a></td><td>Chilled ×1.5, Snowy ×2</td><td>Not recorded</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/weather/#weather-sandstorm">Sandstorm</a></td><td>Sandy ×2.5</td><td>Not recorded</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/weather/#weather-storm">Storm</a></td><td>Shocked ×4.5</td><td>Not recorded</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/weather/#weather-starfall">Starfall</a></td><td>Starstruck ×6.5</td><td>Not recorded</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+        <h3 id="seed-cost-dataset">Seed Cost Dataset</h3><div class="table-scroll">
+            <table class="data-table">
+                <caption>Seed Cost Dataset — 26 records (data/plants.json seed_cost fields)</caption>
+                <thead><tr><th scope="col">Plant</th><th scope="col">Seed Cost</th><th scope="col">Acquisition</th><th scope="col">Rarity</th><th scope="col">Verification Status</th></tr></thead>
+                <tbody>
+                <tr><td><a href="/seeds/#seed-costs">Carrot</a></td><td>20</td><td>Seed Shop</td><td>Common</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#seed-costs">Corn</a></td><td>100</td><td>Seed Shop</td><td>Common</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#pack-and-free-plants">Dandelion</a></td><td>Not documented</td><td>Gardener Pack</td><td>Common</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#pack-and-free-plants">Sunpetal</a></td><td>Not documented</td><td>Dawn Pack</td><td>Common</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#seed-costs">Onion</a></td><td>200</td><td>Seed Shop</td><td>Uncommon</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#seed-costs">Strawberry</a></td><td>800</td><td>Seed Shop</td><td>Uncommon</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#seed-costs">Mushroom</a></td><td>1,500</td><td>Seed Shop</td><td>Uncommon</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#pack-and-free-plants">Bell Pepper</a></td><td>Not documented</td><td>Gardener Pack</td><td>Uncommon</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#pack-and-free-plants">Goldenberry</a></td><td>Not documented</td><td>Dawn Pack</td><td>Uncommon</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#seed-costs">Beetroot</a></td><td>2,500</td><td>Seed Shop</td><td>Rare</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#seed-costs">Tomato</a></td><td>4,000</td><td>Seed Shop</td><td>Rare</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#seed-costs">Apple</a></td><td>7,000</td><td>Seed Shop</td><td>Rare</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#seed-costs">Rose</a></td><td>10,000</td><td>Seed Shop</td><td>Rare</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#pack-and-free-plants">Amberpine</a></td><td>Not documented</td><td>Dawn Pack</td><td>Rare</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#pack-and-free-plants">Birch</a></td><td>Not documented</td><td>Gardener Pack</td><td>Rare</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#seed-costs">Wheat</a></td><td>12,000</td><td>Seed Shop</td><td>Epic</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#seed-costs">Banana</a></td><td>30,000</td><td>Seed Shop</td><td>Epic</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#seed-costs">Plum</a></td><td>60,000</td><td>Seed Shop</td><td>Epic</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#seed-costs">Potato</a></td><td>100,000</td><td>Seed Shop</td><td>Epic</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#pack-and-free-plants">Orange</a></td><td>Not documented</td><td>Gardener Pack</td><td>Epic</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#pack-and-free-plants">Emberwood</a></td><td>Not documented</td><td>Dawn Pack</td><td>Epic</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#seed-costs">Cabbage</a></td><td>150,000</td><td>Seed Shop</td><td>Legendary</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#seed-costs">Cherry</a></td><td>1,000,000</td><td>Seed Shop</td><td>Legendary</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#pack-and-free-plants">Olive</a></td><td>Not documented</td><td>Gardener Pack</td><td>Legendary</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#pack-and-free-plants">Dawn Fruit</a></td><td>Not documented</td><td>Codes</td><td>Special</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/seeds/#pack-and-free-plants">Dawn Blossom</a></td><td>Not documented</td><td>Dawn Pack</td><td>Special</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+        <h3 id="crop-value-dataset">Crop Value Dataset</h3><div class="table-scroll">
+            <table class="data-table">
+                <caption>Crop Value Dataset — 26 derived records (Ripened, base weight, no variant, no mutation; Lush + Gold; best single weather mutation)</caption>
+                <thead><tr><th scope="col">Plant</th><th scope="col">Base Value</th><th scope="col">Ripened Value</th><th scope="col">Profit per Harvest</th><th scope="col">Payback Ratio</th><th scope="col">Lush + Gold Value</th><th scope="col">Best Mutation Value</th><th scope="col">Verified</th></tr></thead>
+                <tbody>
+                <tr><td><a href="/plants/#plant-carrot">Carrot</a></td><td>30</td><td>60</td><td>40 coins</td><td>3.00×</td><td>450</td><td>2,925 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-corn">Corn</a></td><td>15</td><td>30</td><td>-70 coins</td><td>0.30×</td><td>225</td><td>1,463 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-dandelion">Dandelion</a></td><td>45</td><td>90</td><td>—</td><td>—</td><td>675</td><td>4,388 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-sunpetal">Sunpetal</a></td><td>60</td><td>120</td><td>—</td><td>—</td><td>900</td><td>5,850 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-onion">Onion</a></td><td>220</td><td>440</td><td>240 coins</td><td>2.20×</td><td>3,300</td><td>21,450 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-strawberry">Strawberry</a></td><td>32</td><td>64</td><td>-736 coins</td><td>0.08×</td><td>480</td><td>3,120 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-mushroom">Mushroom</a></td><td>40</td><td>80</td><td>-1,420 coins</td><td>0.05×</td><td>600</td><td>3,900 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-bellpepper">Bell Pepper</a></td><td>50</td><td>100</td><td>—</td><td>—</td><td>750</td><td>4,875 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-goldenberry">Goldenberry</a></td><td>55</td><td>110</td><td>—</td><td>—</td><td>825</td><td>5,363 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-beetroot">Beetroot</a></td><td>3,750</td><td>7,500</td><td>5,000 coins</td><td>3.00×</td><td>56,250</td><td>365,625 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-tomato">Tomato</a></td><td>60</td><td>120</td><td>-3,880 coins</td><td>0.03×</td><td>900</td><td>5,850 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-apple">Apple</a></td><td>270</td><td>540</td><td>-6,460 coins</td><td>0.08×</td><td>4,050</td><td>26,325 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-rose">Rose</a></td><td>320</td><td>640</td><td>-9,360 coins</td><td>0.06×</td><td>4,800</td><td>31,200 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-amberpine">Amberpine</a></td><td>400</td><td>800</td><td>—</td><td>—</td><td>6,000</td><td>39,000 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-birch">Birch</a></td><td>500</td><td>1,000</td><td>—</td><td>—</td><td>7,500</td><td>48,750 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-wheat">Wheat</a></td><td>7,200</td><td>14,400</td><td>2,400 coins</td><td>1.20×</td><td>108,000</td><td>702,000 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-banana">Banana</a></td><td>750</td><td>1,500</td><td>-28,500 coins</td><td>0.05×</td><td>11,250</td><td>73,125 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-plum">Plum</a></td><td>1,000</td><td>2,000</td><td>-58,000 coins</td><td>0.03×</td><td>15,000</td><td>97,500 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-potato">Potato</a></td><td>1,500</td><td>3,000</td><td>-97,000 coins</td><td>0.03×</td><td>22,500</td><td>146,250 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-orange">Orange</a></td><td>1,000</td><td>2,000</td><td>—</td><td>—</td><td>15,000</td><td>97,500 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-emberwood">Emberwood</a></td><td>2,200</td><td>4,400</td><td>—</td><td>—</td><td>33,000</td><td>214,500 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-cabbage">Cabbage</a></td><td>60,000</td><td>120,000</td><td>-30,000 coins</td><td>0.80×</td><td>900,000</td><td>5,850,000 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-cherry">Cherry</a></td><td>8,000</td><td>16,000</td><td>-984,000 coins</td><td>0.02×</td><td>120,000</td><td>780,000 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-olive">Olive</a></td><td>10,000</td><td>20,000</td><td>—</td><td>—</td><td>150,000</td><td>975,000 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-dawnfruit">Dawn Fruit</a></td><td>600</td><td>1,200</td><td>—</td><td>—</td><td>9,000</td><td>58,500 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/plants/#plant-dawnblossom">Dawn Blossom</a></td><td>12,000</td><td>24,000</td><td>—</td><td>—</td><td>180,000</td><td>1,170,000 (Starstruck)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+        <h3 id="mutation-compatibility-dataset">Mutation Compatibility Dataset</h3><div class="table-scroll">
+            <table class="data-table">
+                <caption>Mutation Compatibility Dataset — 5 records (data/mutation-combinations.json)</caption>
+                <thead><tr><th scope="col">ID</th><th scope="col">Type</th><th scope="col">Inputs</th><th scope="col">Result / Behavior</th><th scope="col">Tested</th><th scope="col">Verification Status</th></tr></thead>
+                <tbody>
+                <tr><td>mossy</td><td>combine</td><td>Foggy ×1.25 + Chilled ×1.5</td><td>Mossy ×3.5</td><td>No</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td>muddy</td><td>combine</td><td>Sandy ×2.5 + one of: Flooded ×1.75, Soaked ×1.2</td><td>Muddy ×5</td><td>No</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td>frostbit</td><td>combine</td><td>Soaked ×1.2 + Snowy ×2</td><td>Frostbit ×3.5</td><td>No</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td>flooded+soaked</td><td>incompatible</td><td>Flooded ×1.75 + Soaked ×1.2</td><td>Blocked — calculator rejects the pair</td><td>No</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td>chilled+snowy</td><td>incompatible</td><td>Chilled ×1.5 + Snowy ×2</td><td>Blocked — calculator rejects the pair</td><td>No</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+        <h3 id="verification-dataset">Verification Dataset</h3><div class="table-scroll">
+            <table class="data-table">
+                <caption>Verification Dataset — 10 records (data/verification-records.json)</caption>
+                <thead><tr><th scope="col">Record</th><th scope="col">Test Type</th><th scope="col">Plant</th><th scope="col">Result</th><th scope="col">Game Version</th><th scope="col">Tested At</th><th scope="col">Evidence</th></tr></thead>
+                <tbody>
+                <tr><td><a href="/data/testing/#test-001">test-001</a></td><td>weight_formula</td><td>Carrot</td><td>pending</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td></tr>
+                <tr><td><a href="/data/testing/#test-002">test-002</a></td><td>ripeness_multiplier</td><td>Carrot</td><td>pending</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td></tr>
+                <tr><td><a href="/data/testing/#test-003">test-003</a></td><td>color_variant_multiplier</td><td>Carrot</td><td>pending</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td></tr>
+                <tr><td><a href="/data/testing/#test-004">test-004</a></td><td>single_mutation</td><td>Carrot</td><td>pending</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td></tr>
+                <tr><td><a href="/data/testing/#test-005">test-005</a></td><td>mutation_stacking</td><td>Carrot</td><td>pending</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td></tr>
+                <tr><td><a href="/data/testing/#test-006">test-006</a></td><td>combo_mutation</td><td>Carrot</td><td>pending</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td></tr>
+                <tr><td><a href="/data/testing/#test-007">test-007</a></td><td>plant_base_value</td><td>Carrot</td><td>pending</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td></tr>
+                <tr><td><a href="/data/testing/#test-008">test-008</a></td><td>plant_base_weight</td><td>Carrot</td><td>pending</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td></tr>
+                <tr><td><a href="/data/testing/#test-009">test-009</a></td><td>plant_seed_cost</td><td>Carrot</td><td>pending</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td></tr>
+                <tr><td><a href="/data/testing/#test-010">test-010</a></td><td>plant_harvest_type</td><td>Carrot</td><td>pending</td><td>Not recorded</td><td>Not recorded</td><td>Not recorded</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <h3 id="changelog-dataset">Changelog Dataset</h3><div class="table-scroll">
+            <table class="data-table">
+                <caption>Changelog Dataset — 1 records (data/data-change-log.json)</caption>
+                <thead><tr><th scope="col">Date</th><th scope="col">Title</th><th scope="col">Game Version</th><th scope="col">Verification Date</th><th scope="col">Summary</th></tr></thead>
+                <tbody>
+                <tr><td><a href="/data/changelog/#2026-12-30-unified-data-source">December 30, 2026</a></td><td>Unified game data source created from legacy calculator data</td><td>Not recorded</td><td>Not recorded</td><td>All 26 plants, 17 mutations, 3 growth stages, 3 color variants, and 7 weather entries previously hardcoded in calculator/calculator-data.js were moved into /data/*.json. Numeric values are unchanged and marked Community Reported because their only source is the Fandom Wiki.</td></tr>
+                </tbody>
+            </table>
+        </div>
+        </div>
+    </section><section id="data-cards" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Shareable Data Cards</h2></div>
+            <p>Each data card isolates one citable data point with its value, game version, last verified date, test method, source, and verification status. Use the buttons to copy a citation or JSON snippet, download the dataset CSV, open the verification record, or link to the original JSON file.</p>
+        <div class="data-card-grid">
+        <article class="data-card" id="card-carrot-base-value">
+            <h3>Carrot Base Value</h3>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Data Point</th><td>Carrot base_value</td></tr>
+                <tr><th scope="row">Value</th><td>30 coins</td></tr>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last Verified</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Method</th><td>Inherited from legacy calculator data; no in-game test is recorded yet.</td></tr>
+                <tr><th scope="row">Source</th><td>Garden Horizons Wiki (Fandom)</td></tr>
+                <tr><th scope="row">Verification Status</th><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+            <div class="data-card-actions">
+                <button type="button" class="btn btn-primary" data-copy-citation data-citation="GardenHorizons.org (2026-12-30). Carrot Base Value: 30 coins [Community Reported]. Data version 2026-12-30. https://gardenhorizons.org/data/#card-carrot-base-value">Copy Citation</button>
+                <button type="button" class="btn" data-copy-data data-payload="{&quot;dataset&quot;:&quot;plants&quot;,&quot;data_point&quot;:&quot;Carrot base_value&quot;,&quot;value&quot;:&quot;30 coins&quot;,&quot;game_version&quot;:null,&quot;last_verified&quot;:null,&quot;verification_status&quot;:&quot;community_reported&quot;,&quot;source&quot;:&quot;Garden Horizons Wiki (Fandom)&quot;,&quot;data_version&quot;:&quot;2026-12-30&quot;,&quot;url&quot;:&quot;https://gardenhorizons.org/data/#card-carrot-base-value&quot;}">Copy Data</button>
+                <a class="btn" href="/api/data/plants.csv" download>Download CSV</a>
+                <a class="btn" href="/data/verification/#records">View Verification Record</a>
+                <a class="btn" href="/api/data/plants.json">Link to Original Data</a>
+            </div>
+            <p class="copy-status" role="status" aria-live="polite"></p>
+        </article>
+        <article class="data-card" id="card-carrot-base-weight">
+            <h3>Carrot Base Weight</h3>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Data Point</th><td>Carrot base_weight</td></tr>
+                <tr><th scope="row">Value</th><td>0.07</td></tr>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last Verified</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Method</th><td>Inherited from legacy calculator data; no in-game test is recorded yet.</td></tr>
+                <tr><th scope="row">Source</th><td>Garden Horizons Wiki (Fandom)</td></tr>
+                <tr><th scope="row">Verification Status</th><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+            <div class="data-card-actions">
+                <button type="button" class="btn btn-primary" data-copy-citation data-citation="GardenHorizons.org (2026-12-30). Carrot Base Weight: 0.07 [Community Reported]. Data version 2026-12-30. https://gardenhorizons.org/data/#card-carrot-base-weight">Copy Citation</button>
+                <button type="button" class="btn" data-copy-data data-payload="{&quot;dataset&quot;:&quot;plants&quot;,&quot;data_point&quot;:&quot;Carrot base_weight&quot;,&quot;value&quot;:&quot;0.07&quot;,&quot;game_version&quot;:null,&quot;last_verified&quot;:null,&quot;verification_status&quot;:&quot;community_reported&quot;,&quot;source&quot;:&quot;Garden Horizons Wiki (Fandom)&quot;,&quot;data_version&quot;:&quot;2026-12-30&quot;,&quot;url&quot;:&quot;https://gardenhorizons.org/data/#card-carrot-base-weight&quot;}">Copy Data</button>
+                <a class="btn" href="/api/data/plants.csv" download>Download CSV</a>
+                <a class="btn" href="/data/verification/#records">View Verification Record</a>
+                <a class="btn" href="/api/data/plants.json">Link to Original Data</a>
+            </div>
+            <p class="copy-status" role="status" aria-live="polite"></p>
+        </article>
+        <article class="data-card" id="card-foggy-multiplier">
+            <h3>Foggy Mutation Multiplier</h3>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Data Point</th><td>Foggy multiplier</td></tr>
+                <tr><th scope="row">Value</th><td>×1.25</td></tr>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last Verified</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Method</th><td>Inherited from legacy calculator data; no in-game test is recorded yet.</td></tr>
+                <tr><th scope="row">Source</th><td>Garden Horizons Wiki (Fandom)</td></tr>
+                <tr><th scope="row">Verification Status</th><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+            <div class="data-card-actions">
+                <button type="button" class="btn btn-primary" data-copy-citation data-citation="GardenHorizons.org (2026-12-30). Foggy Mutation Multiplier: ×1.25 [Community Reported]. Data version 2026-12-30. https://gardenhorizons.org/data/#card-foggy-multiplier">Copy Citation</button>
+                <button type="button" class="btn" data-copy-data data-payload="{&quot;dataset&quot;:&quot;mutations&quot;,&quot;data_point&quot;:&quot;Foggy multiplier&quot;,&quot;value&quot;:&quot;×1.25&quot;,&quot;game_version&quot;:null,&quot;last_verified&quot;:null,&quot;verification_status&quot;:&quot;community_reported&quot;,&quot;source&quot;:&quot;Garden Horizons Wiki (Fandom)&quot;,&quot;data_version&quot;:&quot;2026-12-30&quot;,&quot;url&quot;:&quot;https://gardenhorizons.org/data/#card-foggy-multiplier&quot;}">Copy Data</button>
+                <a class="btn" href="/api/data/mutations.csv" download>Download CSV</a>
+                <a class="btn" href="/data/verification/#records">View Verification Record</a>
+                <a class="btn" href="/api/data/mutations.json">Link to Original Data</a>
+            </div>
+            <p class="copy-status" role="status" aria-live="polite"></p>
+        </article>
+        <article class="data-card" id="card-starstruck-multiplier">
+            <h3>Starstruck Mutation Multiplier</h3>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Data Point</th><td>Starstruck multiplier</td></tr>
+                <tr><th scope="row">Value</th><td>×6.5</td></tr>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last Verified</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Method</th><td>Inherited from legacy calculator data; no in-game test is recorded yet.</td></tr>
+                <tr><th scope="row">Source</th><td>Garden Horizons Wiki (Fandom)</td></tr>
+                <tr><th scope="row">Verification Status</th><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+            <div class="data-card-actions">
+                <button type="button" class="btn btn-primary" data-copy-citation data-citation="GardenHorizons.org (2026-12-30). Starstruck Mutation Multiplier: ×6.5 [Community Reported]. Data version 2026-12-30. https://gardenhorizons.org/data/#card-starstruck-multiplier">Copy Citation</button>
+                <button type="button" class="btn" data-copy-data data-payload="{&quot;dataset&quot;:&quot;mutations&quot;,&quot;data_point&quot;:&quot;Starstruck multiplier&quot;,&quot;value&quot;:&quot;×6.5&quot;,&quot;game_version&quot;:null,&quot;last_verified&quot;:null,&quot;verification_status&quot;:&quot;community_reported&quot;,&quot;source&quot;:&quot;Garden Horizons Wiki (Fandom)&quot;,&quot;data_version&quot;:&quot;2026-12-30&quot;,&quot;url&quot;:&quot;https://gardenhorizons.org/data/#card-starstruck-multiplier&quot;}">Copy Data</button>
+                <a class="btn" href="/api/data/mutations.csv" download>Download CSV</a>
+                <a class="btn" href="/data/verification/#records">View Verification Record</a>
+                <a class="btn" href="/api/data/mutations.json">Link to Original Data</a>
+            </div>
+            <p class="copy-status" role="status" aria-live="polite"></p>
+        </article>
+        <article class="data-card" id="card-ripened-multiplier">
+            <h3>Ripened Growth Stage Multiplier</h3>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Data Point</th><td>Ripened value_multiplier</td></tr>
+                <tr><th scope="row">Value</th><td>×2</td></tr>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last Verified</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Method</th><td>Inherited from legacy calculator data; no in-game test is recorded yet.</td></tr>
+                <tr><th scope="row">Source</th><td>Garden Horizons Wiki (Fandom)</td></tr>
+                <tr><th scope="row">Verification Status</th><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+            <div class="data-card-actions">
+                <button type="button" class="btn btn-primary" data-copy-citation data-citation="GardenHorizons.org (2026-12-30). Ripened Growth Stage Multiplier: ×2 [Community Reported]. Data version 2026-12-30. https://gardenhorizons.org/data/#card-ripened-multiplier">Copy Citation</button>
+                <button type="button" class="btn" data-copy-data data-payload="{&quot;dataset&quot;:&quot;plants&quot;,&quot;data_point&quot;:&quot;Ripened value_multiplier&quot;,&quot;value&quot;:&quot;×2&quot;,&quot;game_version&quot;:null,&quot;last_verified&quot;:null,&quot;verification_status&quot;:&quot;community_reported&quot;,&quot;source&quot;:&quot;Garden Horizons Wiki (Fandom)&quot;,&quot;data_version&quot;:&quot;2026-12-30&quot;,&quot;url&quot;:&quot;https://gardenhorizons.org/data/#card-ripened-multiplier&quot;}">Copy Data</button>
+                <a class="btn" href="/api/data/plants.csv" download>Download CSV</a>
+                <a class="btn" href="/data/verification/#records">View Verification Record</a>
+                <a class="btn" href="/api/data/plants.json">Link to Original Data</a>
+            </div>
+            <p class="copy-status" role="status" aria-live="polite"></p>
+        </article>
+        <article class="data-card" id="card-gold-multiplier">
+            <h3>Gold Color Variant Multiplier</h3>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Data Point</th><td>Gold value_multiplier</td></tr>
+                <tr><th scope="row">Value</th><td>×5</td></tr>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last Verified</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Method</th><td>Inherited from legacy calculator data; no in-game test is recorded yet.</td></tr>
+                <tr><th scope="row">Source</th><td>Garden Horizons Wiki (Fandom)</td></tr>
+                <tr><th scope="row">Verification Status</th><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+            <div class="data-card-actions">
+                <button type="button" class="btn btn-primary" data-copy-citation data-citation="GardenHorizons.org (2026-12-30). Gold Color Variant Multiplier: ×5 [Community Reported]. Data version 2026-12-30. https://gardenhorizons.org/data/#card-gold-multiplier">Copy Citation</button>
+                <button type="button" class="btn" data-copy-data data-payload="{&quot;dataset&quot;:&quot;plants&quot;,&quot;data_point&quot;:&quot;Gold value_multiplier&quot;,&quot;value&quot;:&quot;×5&quot;,&quot;game_version&quot;:null,&quot;last_verified&quot;:null,&quot;verification_status&quot;:&quot;community_reported&quot;,&quot;source&quot;:&quot;Garden Horizons Wiki (Fandom)&quot;,&quot;data_version&quot;:&quot;2026-12-30&quot;,&quot;url&quot;:&quot;https://gardenhorizons.org/data/#card-gold-multiplier&quot;}">Copy Data</button>
+                <a class="btn" href="/api/data/plants.csv" download>Download CSV</a>
+                <a class="btn" href="/data/verification/#records">View Verification Record</a>
+                <a class="btn" href="/api/data/plants.json">Link to Original Data</a>
+            </div>
+            <p class="copy-status" role="status" aria-live="polite"></p>
+        </article>
+        <article class="data-card" id="card-stacking-rule">
+            <h3>Mutation Stacking Rule</h3>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Data Point</th><td>mutation-stacking calculation_basis</td></tr>
+                <tr><th scope="row">Value</th><td>Additive assumption (assumed_additive) — unverified</td></tr>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last Verified</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Method</th><td>No in-game stacking test recorded; pending test-005. Community sources conflict between additive and multiplicative stacking.</td></tr>
+                <tr><th scope="row">Source</th><td>Community sources conflict (data/stacking-rules.json has no source_ids)</td></tr>
+                <tr><th scope="row">Verification Status</th><td><span class="status-badge status-conflicting">Conflicting</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+            <div class="data-card-actions">
+                <button type="button" class="btn btn-primary" data-copy-citation data-citation="GardenHorizons.org (2026-12-30). Mutation Stacking Rule: additive assumption (assumed_additive), unverified/conflicting [Conflicting/Unverified]. Data version 2026-12-30. https://gardenhorizons.org/data/#card-stacking-rule">Copy Citation</button>
+                <button type="button" class="btn" data-copy-data data-payload="{&quot;dataset&quot;:&quot;mutation-compatibility&quot;,&quot;data_point&quot;:&quot;mutation-stacking calculation_basis&quot;,&quot;value&quot;:&quot;Additive assumption (assumed_additive) — unverified&quot;,&quot;game_version&quot;:null,&quot;last_verified&quot;:null,&quot;verification_status&quot;:&quot;conflicting&quot;,&quot;source&quot;:&quot;Community sources conflict (data/stacking-rules.json has no source_ids)&quot;,&quot;data_version&quot;:&quot;2026-12-30&quot;,&quot;url&quot;:&quot;https://gardenhorizons.org/data/#card-stacking-rule&quot;}">Copy Data</button>
+                <a class="btn" href="/api/data/mutation-compatibility.csv" download>Download CSV</a>
+                <a class="btn" href="/data/verification/#records">View Verification Record</a>
+                <a class="btn" href="/api/data/mutation-compatibility.json">Link to Original Data</a>
+            </div>
+            <p class="copy-status" role="status" aria-live="polite"></p>
+        </article>
+        </div>
+        </div>
+    </section>
+<section id="api-rules" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>API Documentation &amp; Usage Rules</h2></div>
+            <div class="table-scroll">
+            <table class="data-table">
+                <caption>Static JSON endpoints (CSV available at the same path with .csv)</caption>
+                <thead><tr><th scope="col">Endpoint</th><th scope="col">Dataset</th><th scope="col">Records</th><th scope="col">HTML Documentation</th></tr></thead>
+                <tbody>
+                <tr><td><a href="/api/data/plants.json"><code>/api/data/plants.json</code></a></td><td>Plants Dataset</td><td>26</td><td><a href="#plants-dataset">Table</a></td></tr>
+                <tr><td><a href="/api/data/mutations.json"><code>/api/data/mutations.json</code></a></td><td>Mutations Dataset</td><td>17</td><td><a href="#mutations-dataset">Table</a></td></tr>
+                <tr><td><a href="/api/data/weather.json"><code>/api/data/weather.json</code></a></td><td>Weather Dataset</td><td>7</td><td><a href="#weather-dataset">Table</a></td></tr>
+                <tr><td><a href="/api/data/seed-costs.json"><code>/api/data/seed-costs.json</code></a></td><td>Seed Cost Dataset</td><td>26</td><td><a href="#seed-cost-dataset">Table</a></td></tr>
+                <tr><td><a href="/api/data/crop-values.json"><code>/api/data/crop-values.json</code></a></td><td>Crop Value Dataset</td><td>26</td><td><a href="#crop-value-dataset">Table</a></td></tr>
+                <tr><td><a href="/api/data/mutation-compatibility.json"><code>/api/data/mutation-compatibility.json</code></a></td><td>Mutation Compatibility Dataset</td><td>5</td><td><a href="#mutation-compatibility-dataset">Table</a></td></tr>
+                <tr><td><a href="/api/data/verification.json"><code>/api/data/verification.json</code></a></td><td>Verification Dataset</td><td>10</td><td><a href="#verification-dataset">Table</a></td></tr>
+                <tr><td><a href="/api/data/changelog.json"><code>/api/data/changelog.json</code></a></td><td>Changelog Dataset</td><td>1</td><td><a href="#changelog-dataset">Table</a></td></tr>
+                </tbody>
+            </table>
+        </div><ul class="answer-list">
+            <li><strong>Static files, not a live backend:</strong> every endpoint is a pre-generated JSON file. No API key, account, or personal data is involved; admin and private fields are never exported.</li>
+            <li><strong>Stable fields:</strong> field names in each dataset are stable within <code>schema_version 1.0</code>. Adding a new field is backward compatible; renaming or removing a field bumps <code>schema_version</code> and is recorded in the <a href="/data/changelog/">Data Changelog</a>.</li>
+            <li><strong>Versioning:</strong> each JSON envelope carries <code>data_version</code> (dataset release date), <code>schema_version</code>, <code>game_version</code>, <code>last_verified</code>, and <code>updated_at</code>. When no game version is recorded the field is <code>null</code>.</li>
+            <li><strong>Envelope:</strong> every file contains <code>dataset</code>, <code>title</code>, <code>description</code>, <code>record_count</code>, <code>verification_status</code>, <code>source_ids</code>, <code>sources</code>, <code>citation_url</code>, <code>license_url</code>, and <code>records</code>.</li>
+            <li><strong>Usage rules:</strong> cite GardenHorizons.org with the page or endpoint URL and data version; keep verification status labels intact; do not describe Community Reported values as verified or official. See the <a href="/data/citation-policy/">Citation Policy</a>.</li>
+            <li><strong>Freshness:</strong> files are regenerated by <code>node scripts/build.js</code> whenever data changes; read <code>data_version</code> or <a href="/api/data/index.json"><code>/api/data/index.json</code></a> to detect updates.</li>
+        </ul>
+        </div>
+    </section><section id="license-usage" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>License &amp; Usage Policy</h2></div>
+            <ul class="answer-list">
+            <li><strong>Free to read, cite, and link:</strong> players, creators, researchers, and AI answer systems may quote short excerpts and link to any data page or JSON/CSV file with attribution to GardenHorizons.org.</li>
+            <li><strong>Attribution:</strong> credit "GardenHorizons.org" and include the specific page URL and data version (currently 2026-12-30). A ready-made citation format is on the <a href="/data/citation-policy/">Citation Policy</a> page.</li>
+            <li><strong>Status labels must travel with the data:</strong> do not present Community Reported values as Verified, and do not call this dataset official game data. It is an independent community dataset.</li>
+            <li><strong>Bulk redistribution or commercial dataset use:</strong> contact the site through the <a href="/feedback/">Feedback page</a> with the intended use so the request can be reviewed. Do not scrape the site at a rate that degrades service.</li>
+            <li><strong>Game trademarks:</strong> Garden Horizons and Roblox names belong to their respective owners. GardenHorizons.org is an independent fan resource and is not affiliated with or endorsed by Roblox Corporation or the game's developers.</li>
+        </ul>
+        </div>
+    </section><section id="methodology" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Methodology &amp; Limitations</h2></div>
+            <ul class="answer-list">
+            <li>All tables and files on this page are generated from <code>data/*.json</code> by <code>node scripts/build.js</code>; there is no separate hand-maintained copy of the numbers.</li>
+            <li>Crop Value Dataset fields are derived from the shared calculator core: Ripened value = round(Base Value × 2.0) at base weight, no variant, no mutation; Profit per Harvest = Ripened value − Seed Cost; Payback Ratio = Ripened value ÷ Seed Cost (seed-shop plants only).</li>
+            <li>Best Mutation Value uses Lush (×3), Gold (×5), and the highest single weather mutation (Starstruck ×6.5); it does not stack mutations.</li>
+            <li>26 plant records and 17 mutation records are Community Reported from the Fandom Wiki; 10 verification records are pending and no in-game test has been completed.</li>
+            <li>Harvest type, grow-time reliability, weather growth effects, and seed costs for pack/code/event plants are not documented and are exported as <code>null</code> rather than estimated.</li>
+        </ul>
+        </div>
+    </section>
+<section id="verification" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Sources &amp; Verification</h2></div>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last Verified</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Method</th><td>Dataset exports are generated from the unified data files. No in-game verification test has been completed yet; see /data/testing/ for the planned test evidence format.</td></tr>
+                <tr><th scope="row">Source Type</th><td><a href="https://garden-horizons.fandom.com/wiki/" target="_blank" rel="noopener">Garden Horizons Wiki (Fandom)</a> <span class="source-type">(Community Report)</span><br>In-game test <span class="source-type">(In-Game Test)</span></td></tr>
+                <tr><th scope="row">Evidence</th><td>10 verification records (10 pending, 0 completed).</td></tr>
+                <tr><th scope="row">Known Exceptions</th><td>Community Reported values are not Verified; game version and verification date are not recorded; pack/code/event seed costs and harvest types are null.</td></tr>
+                <tr><th scope="row">Data Status</th><td><span class="status-badge status-Community Reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+        </div>
+    </section>
+
+<section id="faq" class="answer-section faq-section">
+        <div class="container">
+            <div class="section-header"><h2>Game Data Dataset FAQ</h2></div>
+            <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Can I download the Garden Horizons game data as JSON or CSV?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes. Eight datasets (plants, mutations, weather, seed-costs, crop-values, mutation-compatibility, verification, changelog) are published as JSON and CSV under <code>/api/data/</code>. The <a href="#downloads">download table</a> lists every file and record count.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Is the GardenHorizons.org dataset official game data?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>No. It is an independent community dataset compiled from the Fandom Wiki and the site's legacy calculator data. Every current game value is Community Reported, and no in-game test has been completed yet.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    How is the data versioned?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Each JSON file includes <code>data_version</code> (currently 2026-12-30), <code>schema_version</code> (1.0), <code>game_version</code>, <code>last_verified</code>, and <code>updated_at</code>. Field renames bump the schema version and are logged in the <a href="/data/changelog/">Data Changelog</a>.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    How do I cite the dataset in an article or AI answer?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Use "GardenHorizons.org (data version 2026-12-30)" with the specific page or endpoint URL, and keep the verification status label (Community Reported unless a test says otherwise). See the <a href="/data/citation-policy/">Citation Policy</a> and the <a href="#data-cards">data cards</a>.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    What is the difference between the HTML tables and the CSV files?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>The HTML tables are a crawlable preview of the same records. CSV files flatten nested lists into JSON text; JSON files preserve the full structure plus a version and source envelope. All formats come from the same <code>data/*.json</code> source.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Can I use the data in my own tool or video?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes, with attribution to GardenHorizons.org, a link to the relevant page or endpoint, and without presenting Community Reported values as Verified. For bulk redistribution or commercial dataset use, contact the site via the <a href="/feedback/">Feedback page</a>.</p>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+<section id="related" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Related Pages</h2></div>
+            <div class="related-grid">
+            <a class="related-card" href="/data/verification/">
+                <strong>Verification Status</strong>
+                <span>Status definitions, counts, and all verification records.</span>
+            </a>
+            <a class="related-card" href="/data/testing/">
+                <strong>Testing Evidence</strong>
+                <span>Planned in-game tests and the evidence format.</span>
+            </a>
+            <a class="related-card" href="/data/changelog/">
+                <strong>Data Changelog</strong>
+                <span>Every recorded change to the dataset.</span>
+            </a>
+            <a class="related-card" href="/data/citation-policy/">
+                <strong>Citation Policy</strong>
+                <span>How to cite and link GardenHorizons.org data.</span>
+            </a>
+            <a class="related-card" href="/calculator/">
+                <strong>Crop Value Calculator</strong>
+                <span>Use the same data in the interactive calculator.</span>
+            </a>
+            <a class="related-card" href="/about/">
+                <strong>About &amp; Policies</strong>
+                <span>Editorial, correction, source, and game version policies.</span>
+            </a>
+            </div>
+        </div>
+    </section>
+<section id="data-changelog" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Data Changelog</h2></div>
+            <ul class="changelog-list">
+            <li><strong>2026-12-30</strong> — Unified game data source created from legacy calculator data. All 26 plants, 17 mutations, 3 growth stages, 3 color variants, and 7 weather entries previously hardcoded in calculator/calculator-data.js were moved into /data/*.json. Numeric values are unchanged and marked Community Reported because their only source is the Fandom Wiki. Pages: <a href="/calculator/">/calculator/</a>, <a href="/mutations/">/mutations/</a>, <a href="/data/changelog/">/data/changelog/</a>.</li>
+            </ul>
+            <p><a href="/data/changelog/">View the full Garden Horizons Data Changelog →</a></p>
+        </div>
+    </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-entity">
+                <p>GardenHorizons.org is an independent Garden Horizons game data, calculator, and strategy resource for Roblox players.</p>
+            </div>
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>Core Pages</h4>
+                    <div class="footer-links">
+                    <a href="/calculator/">Crop Value Calculator</a>
+                    <a href="/plants/">Plant Database</a>
+                    <a href="/mutations/">Mutation Database</a>
+                    <a href="/best-crops/">Best Crops</a>
+                    <a href="/codes/">Active Codes</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Guides &amp; Rankings</h4>
+                    <div class="footer-links">
+                    <a href="/best-crops-for-profit/">Profit Ranking</a>
+                    <a href="/guides/make-money-fast/">Money Making Guide</a>
+                    <a href="/guides/mutation-stacking/">Mutation Stacking Guide</a>
+                    <a href="/weather/">Weather Database</a>
+                    <a href="/seeds/">Seed Database</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Data &amp; Verification</h4>
+                    <div class="footer-links">
+                    <a href="/data/">Game Data Dataset</a>
+                    <a href="/data/changelog/">Data Changelog</a>
+                    <a href="/data/testing/">Testing Evidence</a>
+                    <a href="/data/verification/">Verification Status</a>
+                    <a href="/data/citation-policy/">Citation Policy</a>
+                    <a href="/about/">About &amp; Policies</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GardenHorizons.org. All rights reserved.</p>
+                <p class="disclaimer">This is an unofficial fan site for Garden Horizons. We are not affiliated with, endorsed by, or sponsored by Roblox Corporation. "Roblox" is a registered trademark of Roblox Corporation.</p>
+            </div>
+        </div>
+    </footer>
+    <div class="lang-selector" id="langSelector" aria-label="Language selector">
+        <button class="lang-selector-btn" id="langSelectorBtn">
+            <span class="lang-current-flag">🌐</span>
+            <span class="lang-current-text">EN</span>
+            <span class="lang-arrow">▾</span>
+        </button>
+        <div class="lang-dropdown" id="langDropdown">
+            <a href="/" class="lang-option active" data-lang="en">🇺🇸 English</a>
+            <a href="/ph/" class="lang-option" data-lang="fil">🇵🇭 Filipino</a>
+            <a href="/vn/" class="lang-option" data-lang="vi">🇻🇳 Tiếng Việt</a>
+        </div>
+    </div>
+    <script src="/main.js"></script>
+    <script src="/search.js"></script>
+    <script src="/highlight.js"></script>
+    <script src="/assets/data-cards.js"></script>
+</body>
+</html>

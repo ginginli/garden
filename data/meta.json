@@ -1,0 +1,13 @@
+{
+  "site_name": "GardenHorizons.org",
+  "entity_description": "GardenHorizons.org is an independent Garden Horizons game data, calculator, and strategy resource for Roblox players.",
+  "data_schema_version": "1.0",
+  "data_version": "2026-12-30",
+  "game_version": null,
+  "last_verification": null,
+  "data_status": "Community Reported",
+  "notes": [
+    "No in-game verification has been recorded yet.",
+    "All numeric game data is community-reported from the Fandom Wiki."
+  ]
+}

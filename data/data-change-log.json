@@ -1,0 +1,79 @@
+[
+  {
+    "id": "2026-12-30-unified-data-source",
+    "date": "2026-12-30",
+    "game_version": null,
+    "verification_date": null,
+    "title": "Unified game data source created from legacy calculator data",
+    "summary": "All 26 plants, 17 mutations, 3 growth stages, 3 color variants, and 7 weather entries previously hardcoded in calculator/calculator-data.js were moved into /data/*.json. Numeric values are unchanged and marked Community Reported because their only source is the Fandom Wiki.",
+    "added_plants": [
+      "carrot",
+      "corn",
+      "dandelion",
+      "sunpetal",
+      "onion",
+      "strawberry",
+      "mushroom",
+      "bellpepper",
+      "goldenberry",
+      "beetroot",
+      "tomato",
+      "apple",
+      "rose",
+      "amberpine",
+      "birch",
+      "wheat",
+      "banana",
+      "plum",
+      "potato",
+      "orange",
+      "emberwood",
+      "cabbage",
+      "cherry",
+      "olive",
+      "dawnfruit",
+      "dawnblossom"
+    ],
+    "removed_plants": [],
+    "updated_base_values": [],
+    "updated_mutation_multipliers": [],
+    "updated_weather_rules": [],
+    "updated_stacking_rules": [],
+    "updated_seed_costs": [],
+    "changes": [
+      {
+        "item": "Data source",
+        "previous": "Hardcoded in calculator/calculator-data.js",
+        "current": "Single source in /data/*.json consumed by the calculator and generated pages",
+        "source_ids": [
+          "fandom-wiki"
+        ],
+        "verification": "No in-game verification performed."
+      },
+      {
+        "item": "Verification status",
+        "previous": "Unlabelled legacy values",
+        "current": "community_reported",
+        "source_ids": [
+          "fandom-wiki"
+        ],
+        "verification": "Every value traces to the Fandom Wiki only; none is marked Verified."
+      },
+      {
+        "item": "Mutation stacking rule",
+        "previous": "Calculator added mutation multipliers, while other page copy described multiplicative stacking",
+        "current": "Marked conflicting; calculator keeps additive calculation labelled as an unverified assumption",
+        "source_ids": [],
+        "verification": "No in-game test recorded yet (test-005 pending)."
+      }
+    ],
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "links": [
+      "/calculator/",
+      "/mutations/",
+      "/data/changelog/"
+    ]
+  }
+]

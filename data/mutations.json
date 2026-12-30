@@ -1,0 +1,382 @@
+[
+  {
+    "id": "foggy",
+    "name": "Foggy",
+    "emoji": "🌫️",
+    "multiplier": 1.25,
+    "source_weather": "fog",
+    "mutation_type": "weather",
+    "trigger": "Fog event",
+    "stacking_rule": "unknown",
+    "compatible_mutations": [],
+    "incompatible_mutations": [],
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game."
+    ]
+  },
+  {
+    "id": "soaked",
+    "name": "Soaked",
+    "emoji": "💧",
+    "multiplier": 1.2,
+    "source_weather": "rain",
+    "mutation_type": "weather",
+    "trigger": "Rain event",
+    "stacking_rule": "unknown",
+    "compatible_mutations": [],
+    "incompatible_mutations": [
+      "flooded"
+    ],
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game."
+    ]
+  },
+  {
+    "id": "flooded",
+    "name": "Flooded",
+    "emoji": "🌊",
+    "multiplier": 1.75,
+    "source_weather": "rain",
+    "mutation_type": "weather",
+    "trigger": "Rain event",
+    "stacking_rule": "unknown",
+    "compatible_mutations": [],
+    "incompatible_mutations": [
+      "soaked"
+    ],
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game."
+    ]
+  },
+  {
+    "id": "chilled",
+    "name": "Chilled",
+    "emoji": "❄️",
+    "multiplier": 1.5,
+    "source_weather": "snowstorm",
+    "mutation_type": "weather",
+    "trigger": "Snowstorm",
+    "stacking_rule": "unknown",
+    "compatible_mutations": [],
+    "incompatible_mutations": [
+      "snowy"
+    ],
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game."
+    ]
+  },
+  {
+    "id": "snowy",
+    "name": "Snowy",
+    "emoji": "⛄",
+    "multiplier": 2,
+    "source_weather": "snowstorm",
+    "mutation_type": "weather",
+    "trigger": "Snowstorm",
+    "stacking_rule": "unknown",
+    "compatible_mutations": [],
+    "incompatible_mutations": [
+      "chilled"
+    ],
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game."
+    ]
+  },
+  {
+    "id": "sandy",
+    "name": "Sandy",
+    "emoji": "🏜️",
+    "multiplier": 2.5,
+    "source_weather": "sandstorm",
+    "mutation_type": "weather",
+    "trigger": "Sandstorm",
+    "stacking_rule": "unknown",
+    "compatible_mutations": [],
+    "incompatible_mutations": [],
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game."
+    ]
+  },
+  {
+    "id": "shocked",
+    "name": "Shocked",
+    "emoji": "⚡",
+    "multiplier": 4.5,
+    "source_weather": "storm",
+    "mutation_type": "weather",
+    "trigger": "Storm event",
+    "stacking_rule": "unknown",
+    "compatible_mutations": [],
+    "incompatible_mutations": [],
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game."
+    ]
+  },
+  {
+    "id": "starstruck",
+    "name": "Starstruck",
+    "emoji": "⭐",
+    "multiplier": 6.5,
+    "source_weather": "starfall",
+    "mutation_type": "weather",
+    "trigger": "Starfall event",
+    "stacking_rule": "unknown",
+    "compatible_mutations": [],
+    "incompatible_mutations": [],
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game."
+    ]
+  },
+  {
+    "id": "mossy",
+    "name": "Mossy",
+    "emoji": "🌿",
+    "multiplier": 3.5,
+    "source_weather": null,
+    "mutation_type": "combo",
+    "trigger": "Foggy + Chilled",
+    "stacking_rule": "unknown",
+    "compatible_mutations": [],
+    "incompatible_mutations": [],
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game."
+    ],
+    "requires": [
+      "foggy",
+      "chilled"
+    ]
+  },
+  {
+    "id": "muddy",
+    "name": "Muddy",
+    "emoji": "🟫",
+    "multiplier": 5,
+    "source_weather": null,
+    "mutation_type": "combo",
+    "trigger": "Sandy + (Flooded or Soaked)",
+    "stacking_rule": "unknown",
+    "compatible_mutations": [],
+    "incompatible_mutations": [],
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game."
+    ],
+    "requires": [
+      "sandy"
+    ],
+    "requires_one_of": [
+      "flooded",
+      "soaked"
+    ]
+  },
+  {
+    "id": "frostbit",
+    "name": "Frostbit",
+    "emoji": "🧊",
+    "multiplier": 3.5,
+    "source_weather": null,
+    "mutation_type": "combo",
+    "trigger": "Soaked + Snowy",
+    "stacking_rule": "unknown",
+    "compatible_mutations": [],
+    "incompatible_mutations": [],
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game."
+    ],
+    "requires": [
+      "soaked",
+      "snowy"
+    ]
+  },
+  {
+    "id": "tidal",
+    "name": "Tidal",
+    "emoji": "🌊",
+    "multiplier": 2,
+    "source_weather": null,
+    "mutation_type": "admin",
+    "trigger": "Admin-applied",
+    "stacking_rule": "unknown",
+    "compatible_mutations": [],
+    "incompatible_mutations": [],
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game."
+    ]
+  },
+  {
+    "id": "galactic",
+    "name": "Galactic",
+    "emoji": "🌌",
+    "multiplier": 5,
+    "source_weather": null,
+    "mutation_type": "admin",
+    "trigger": "Admin-applied",
+    "stacking_rule": "unknown",
+    "compatible_mutations": [],
+    "incompatible_mutations": [],
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game."
+    ]
+  },
+  {
+    "id": "nova",
+    "name": "Nova",
+    "emoji": "💫",
+    "multiplier": 6.5,
+    "source_weather": null,
+    "mutation_type": "admin",
+    "trigger": "Admin-applied",
+    "stacking_rule": "unknown",
+    "compatible_mutations": [],
+    "incompatible_mutations": [],
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game."
+    ]
+  },
+  {
+    "id": "meteoric",
+    "name": "Meteoric",
+    "emoji": "☄️",
+    "multiplier": 10,
+    "source_weather": null,
+    "mutation_type": "admin",
+    "trigger": "Admin-applied",
+    "stacking_rule": "unknown",
+    "compatible_mutations": [],
+    "incompatible_mutations": [],
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game."
+    ]
+  },
+  {
+    "id": "salad",
+    "name": "Salad",
+    "emoji": "🥗",
+    "multiplier": 20,
+    "source_weather": null,
+    "mutation_type": "admin",
+    "trigger": "Admin-applied",
+    "stacking_rule": "unknown",
+    "compatible_mutations": [],
+    "incompatible_mutations": [],
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game."
+    ]
+  },
+  {
+    "id": "banned",
+    "name": "Banned",
+    "emoji": "🚫",
+    "multiplier": 20,
+    "source_weather": null,
+    "mutation_type": "admin",
+    "trigger": "Admin-applied",
+    "stacking_rule": "unknown",
+    "compatible_mutations": [],
+    "incompatible_mutations": [],
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game."
+    ]
+  }
+]

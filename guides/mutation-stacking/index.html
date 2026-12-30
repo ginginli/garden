@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="How do mutations stack in Garden Horizons? Compare additive and multiplicative stacking with a worked example, combination rules, incompatible mutations, and the current unverified/conflicting status.">
+    <link rel="canonical" href="https://gardenhorizons.org/guides/mutation-stacking/">
+    <link rel="icon" type="image/png" href="/icon.png">
+    <link rel="apple-touch-icon" href="/icon.png">
+    <title>Garden Horizons Mutation Stacking Rules – Additive vs Multiplicative (Unverified)</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/answer-pages.css">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://gardenhorizons.org/guides/mutation-stacking/#webpage",
+      "url": "https://gardenhorizons.org/guides/mutation-stacking/",
+      "name": "Garden Horizons Mutation Stacking Rules – Additive vs Multiplicative (Unverified)",
+      "description": "How do mutations stack in Garden Horizons? Compare additive and multiplicative stacking with a worked example, combination rules, incompatible mutations, and the current unverified/conflicting status.",
+      "isPartOf": {
+        "@id": "https://gardenhorizons.org/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do mutations stack in Garden Horizons?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is not verified yet. Community sources conflict between additive stacking (summing multipliers) and multiplicative stacking (multiplying multipliers). The calculator uses additive as an unverified assumption and labels multi-mutation results Unverified/Conflicting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are mutations additive or multiplicative in Garden Horizons?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both are reported by different community sources, with no in-game evidence recorded. On a Ripened Carrot (60 coins), Foggy (1.25) plus Soaked (1.2) gives 147 coins additively and 90 coins multiplicatively. Test-005 is pending."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which mutations cannot be combined?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Soaked with Flooded, and Chilled with Snowy. Both pairs are documented as incompatible, and the calculator blocks them with an error."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do Mossy, Muddy, and Frostbit require?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mossy requires Foggy + Chilled; Muddy requires Sandy plus Flooded or Soaked; Frostbit requires Soaked + Snowy. They are separate combination mutations with their own multipliers (×3.5, ×5, ×3.5), not evidence of how generic mutations stack."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the calculator show stacking results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With one mutation, the result shows a Community Reported estimate. With two or more compatible mutations, the result shows the additive calculation and an Unverified/Conflicting badge with a warning. Incompatible pairs show an error and no value."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is needed to mark stacking as Verified?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An in-game screenshot or recording of a crop with two known mutations showing its sell value, recorded with game version, expected additive/multiplicative values, and tester details via the verification CLI. Until then, status remains Conflicting."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gardenhorizons.org/guides/mutation-stacking/">
+    <meta property="og:title" content="Garden Horizons Mutation Stacking Rules – Additive vs Multiplicative (Unverified)">
+    <meta property="og:description" content="How do mutations stack in Garden Horizons? Compare additive and multiplicative stacking with a worked example, combination rules, incompatible mutations, and the current unverified/conflicting status.">
+    <meta property="og:image" content="https://gardenhorizons.org/hero.webp">
+    <meta property="og:site_name" content="GardenHorizons.org">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Garden Horizons Mutation Stacking Rules – Additive vs Multiplicative (Unverified)">
+    <meta name="twitter:description" content="How do mutations stack in Garden Horizons? Compare additive and multiplicative stacking with a worked example, combination rules, incompatible mutations, and the current unverified/conflicting status.">
+    <meta name="twitter:image" content="https://gardenhorizons.org/hero.webp">
+
+    <!-- Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QYW046RLDK"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-QYW046RLDK');
+    </script>
+    <script src="https://analytics.ahrefs.com/analytics.js" data-key="qkyXit7blqJxnl5ayssTNA" async></script>
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a href="/" class="logo">
+                <span class="text-green">Garden</span> <span class="text-orange">Horizons</span>
+            </a>
+            <nav class="nav-menu" aria-label="Main navigation">
+                <a href="/">Home</a>
+                <a href="/stock/">Live Stock</a>
+                <a href="/calculator/">Calculator</a>
+                <a href="/codes/">Codes</a>
+                <a href="/adminabuse/">Admin Abuse</a>
+                <a href="/updates/">Updates</a>
+                <a href="/mutations/">Mutations</a>
+                <a href="/secrets/">Secrets</a>
+                <a href="/feedback/">Feedback</a>
+            </nav>
+            <div class="header-right">
+                <div class="nav-search-wrapper" id="navSearchWrapper">
+                    <svg class="nav-search-icon" viewBox="0 0 24 24" width="18" height="18">
+                        <path fill="currentColor" d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                    </svg>
+                    <input type="text" class="nav-search-input" id="navSearchInput" placeholder="Search pages..." autocomplete="off">
+                    <kbd class="nav-search-kbd">Ctrl+K</kbd>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+<main>
+    <section class="hero-section answer-hero">
+        <div class="container">
+            <div class="hero-content answer-hero-content">
+                <div class="hero-text">
+                    <span class="badge">Mutation Stacking Guide</span>
+                    <h1>How Mutations Stack in Garden Horizons</h1>
+                    <p>Single mutation multipliers, additive vs multiplicative stacking, combination rules, incompatible pairs, and the calculator assumption.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<section class="direct-answer" id="direct-answer" aria-label="Direct answer">
+        <div class="container">
+            <p class="direct-answer-label">Direct Answer</p>
+            <p>Mutation stacking in Garden Horizons is not verified in-game. Community sources conflict: some describe additive stacking (adding the multipliers of extra mutations) and others describe multiplicative stacking (multiplying the multipliers together).</p>
+            <p>The GardenHorizons.org calculator uses additive stacking only as an explicitly unverified assumption and labels every multi-mutation result Unverified/Conflicting. Single mutations apply their own multiplier directly.</p>
+        </div>
+    </section>
+<section id="key-facts" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Key Facts</h2></div>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Stacking rule status</th><td><span class="status-badge status-conflicting">Conflicting</span></td></tr>
+                <tr><th scope="row">Calculator assumption</th><td>Additive stacking for two or more mutations (assumed_additive)</td></tr>
+                <tr><th scope="row">Single mutation behavior</th><td>Uses the mutation's own multiplier directly (Community Reported)</td></tr>
+                <tr><th scope="row">Tested combinations</th><td>0 of 5 documented combinations</td></tr>
+                <tr><th scope="row">Incompatible pairs</th><td>2</td></tr>
+                <tr><th scope="row">Combination mutations documented</th><td>3</td></tr>
+                <tr><th scope="row">Current game version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last verification date</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Data status</th><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+        </div>
+    </section>
+<div class="coverage-panel" id="data-coverage">
+        <h3>Data Coverage</h3>
+        <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Plants</th><td>0 verified / 26 total known (26 community reported)</td></tr>
+                <tr><th scope="row">Mutations</th><td>0 verified / 17 total known (17 community reported)</td></tr>
+                <tr><th scope="row">Mutation Combinations</th><td>0 tested / 5 documented</td></tr>
+                <tr><th scope="row">Current Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last Verification</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Data Status</th><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="coverage-note">Data coverage counts how many entries are documented and tested. It is not a measure of accuracy: Verified, Community Reported, and Unverified entries are listed separately. Source: GardenHorizons.org unified data source (/data).</p>
+        <p class="coverage-legend"><strong>Coverage Status:</strong> <span class="status-badge status-verified">Verified</span> <span class="status-badge status-community_reported">Community Reported</span> <span class="status-badge status-unverified">Unverified</span> <span class="status-badge status-conflicting">Conflicting</span></p>
+    </div>
+<section id="worked-example" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Additive vs Multiplicative: Worked Example</h2></div>
+            <p>Example plant: <strong>Carrot</strong> at Ripened (base value 30 × 2.0 = 60 coins), base weight, no color variant. Mutations applied: <strong>Foggy ×1.25</strong> and <strong>Soaked ×1.2</strong>.</p>
+        <div class="example-grid">
+            <div class="example-card"><h4>Only Foggy</h4><p>Formula: 60 × 1.25</p><p>Result: <strong>75 coins</strong></p><p>Basis: single mutation multiplier</p></div>
+            <div class="example-card"><h4>Only Soaked</h4><p>Formula: 60 × 1.2</p><p>Result: <strong>72 coins</strong></p><p>Basis: single mutation multiplier</p></div>
+            <div class="example-card"><h4>Additive (calculator assumption)</h4><p>Formula: 60 × (1.25 + 1.2)</p><p>Result: <strong>147 coins</strong></p><p>Status: <span class="status-badge status-conflicting">Conflicting</span> unverified assumption</p></div>
+            <div class="example-card"><h4>Multiplicative (alternative)</h4><p>Formula: 60 × 1.25 × 1.2</p><p>Result: <strong>90 coins</strong></p><p>Status: <span class="status-badge status-conflicting">Conflicting</span> not used by the calculator</p></div>
+        </div>
+        <p class="coverage-note">Both multi-mutation results are shown to make the conflict visible. Neither is presented as the correct in-game value: test <code>test-005</code> on the <a href="/data/verification/#records">Verification Status page</a> will determine which rule the game uses once an in-game sale with two mutations is recorded.</p>
+        </div>
+    </section><section id="stacking-rules" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Mutation Stacking Rules</h2></div>
+            <p>When more than one mutation is selected, the calculator adds the individual multipliers together (for example Foggy 1.25 + Soaked 1.2 = 2.45). A single mutation applies its own multiplier directly. This preserves the legacy calculator behaviour.</p>
+        <p>Notes: Community sources disagree on whether multiple mutations add or multiply. No in-game test evidence is recorded yet; see data/verification-records.json. Calculator results using two or more mutations are labelled as unverified estimates.</p>
+        <div class="table-scroll">
+            <table class="data-table">
+                
+                <thead><tr><th scope="col">Rule</th><th scope="col">Current Value</th><th scope="col">Status</th><th scope="col">Source</th></tr></thead>
+                <tbody>
+                <tr><td>Single mutation</td><td>Apply the mutation&#39;s own multiplier once</td><td><span class="status-badge status-community_reported">Community Reported</span></td><td>data/mutations.json</td></tr>
+                <tr><td>Two or more mutations</td><td>Additive assumption: sum the multipliers, then multiply the crop value once</td><td><span class="status-badge status-conflicting">Conflicting</span></td><td>data/stacking-rules.json</td></tr>
+                <tr><td>Incompatible mutations</td><td>Rejected with an error; no value is calculated</td><td><span class="status-badge status-community_reported">Community Reported</span></td><td>data/mutation-combinations.json</td></tr>
+                <tr><td>Combination mutations</td><td>Listed as standalone mutations with their own multiplier when the required weather mutations are present</td><td><span class="status-badge status-community_reported">Community Reported</span></td><td>data/mutation-combinations.json</td></tr>
+                <tr><td>Admin mutations</td><td>Not naturally obtainable; listed separately from weather and combination mutations</td><td><span class="status-badge status-community_reported">Community Reported</span></td><td>data/mutations.json</td></tr>
+                <tr><td>Game version</td><td>Not recorded</td><td>—</td><td>data/meta.json</td></tr>
+                <tr><td>Verification date</td><td>Not recorded</td><td>—</td><td>data/meta.json</td></tr>
+                <tr><td>Test result</td><td>0 of 5 combinations tested</td><td>—</td><td>data/verification-records.json</td></tr>
+                </tbody>
+            </table>
+        </div>
+        </div>
+    </section><section id="individual-mutations" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Individual Mutation Multipliers</h2></div>
+            <div class="table-scroll">
+            <table class="data-table">
+                <caption>Weather mutation multipliers used as the inputs for stacking comparisons</caption>
+                <thead><tr><th scope="col">Mutation</th><th scope="col">Multiplier</th><th scope="col">Weather</th><th scope="col">Naturally Obtainable</th><th scope="col">Verification Status</th></tr></thead>
+                <tbody>
+                <tr><td><a href="/mutations/#mutation-foggy">Foggy</a></td><td>×1.25</td><td>fog</td><td>Yes (reported)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-soaked">Soaked</a></td><td>×1.2</td><td>rain</td><td>Yes (reported)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-flooded">Flooded</a></td><td>×1.75</td><td>rain</td><td>Yes (reported)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-chilled">Chilled</a></td><td>×1.5</td><td>snowstorm</td><td>Yes (reported)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-snowy">Snowy</a></td><td>×2</td><td>snowstorm</td><td>Yes (reported)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-sandy">Sandy</a></td><td>×2.5</td><td>sandstorm</td><td>Yes (reported)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-shocked">Shocked</a></td><td>×4.5</td><td>storm</td><td>Yes (reported)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/mutations/#mutation-starstruck">Starstruck</a></td><td>×6.5</td><td>starfall</td><td>Yes (reported)</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div><p class="coverage-note">Combination mutations (<a href="/mutations/#mutation-mossy">mossy</a>, <a href="/mutations/#mutation-muddy">muddy</a>, <a href="/mutations/#mutation-frostbit">frostbit</a>) and admin mutations are listed in the <a href="/mutations/">Mutation Database</a>.</p>
+        </div>
+    </section><section id="tested-combinations" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Tested Combinations &amp; Combination Conditions</h2></div>
+            <div class="table-scroll">
+            <table class="data-table">
+                <caption>Documented combinations and their test status</caption>
+                <thead><tr><th scope="col">Combination</th><th scope="col">Inputs Required</th><th scope="col">Result</th><th scope="col">Tested</th><th scope="col">Game Version</th><th scope="col">Test Result</th><th scope="col">Status</th></tr></thead>
+                <tbody>
+                <tr><td>mossy</td><td>Foggy ×1.25 + Chilled ×1.5</td><td>Mossy ×3.5</td><td>No</td><td>Not recorded</td><td>Not recorded</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td>muddy</td><td>Sandy ×2.5 + one of: Flooded ×1.75, Soaked ×1.2</td><td>Muddy ×5</td><td>No</td><td>Not recorded</td><td>Not recorded</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td>frostbit</td><td>Soaked ×1.2 + Snowy ×2</td><td>Frostbit ×3.5</td><td>No</td><td>Not recorded</td><td>Not recorded</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div><p class="coverage-note">No combination has been tested in-game yet. Combination conditions describe which mutations produce a combo mutation; they do not by themselves prove how two generic mutations stack. Pending tests: <code>test-005</code> (stacking) and <code>test-006</code> (combo mutation).</p>
+        </div>
+    </section>
+<section id="incompatible-mutations" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Incompatible Mutations</h2></div>
+            <div class="table-scroll">
+            <table class="data-table">
+                
+                <thead><tr><th scope="col">Incompatible Pair</th><th scope="col">Mutations</th><th scope="col">Tested</th><th scope="col">Status</th><th scope="col">Behavior in Calculator</th></tr></thead>
+                <tbody>
+                <tr><td>flooded+soaked</td><td>Flooded ×1.75 + Soaked ×1.2</td><td>No</td><td><span class="status-badge status-community_reported">Community Reported</span></td><td>Blocked — selecting both shows an incompatible mutations error and no value is calculated</td></tr>
+                <tr><td>chilled+snowy</td><td>Chilled ×1.5 + Snowy ×2</td><td>No</td><td><span class="status-badge status-community_reported">Community Reported</span></td><td>Blocked — selecting both shows an incompatible mutations error and no value is calculated</td></tr>
+                </tbody>
+            </table>
+        </div>
+        </div>
+    </section><section id="weather-rules" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Weather &amp; Trigger Rules</h2></div>
+            <div class="table-scroll">
+            <table class="data-table">
+                
+                <thead><tr><th scope="col">Weather</th><th scope="col">Mutations Applied</th><th scope="col">Growth Effect</th><th scope="col">Verification Status</th></tr></thead>
+                <tbody>
+                <tr><td><a href="/weather/#weather-sunny">☀️ Sunny</a></td><td>None documented</td><td>Not recorded</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/weather/#weather-fog">🌫️ Fog</a></td><td>Foggy ×1.25</td><td>Not recorded</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/weather/#weather-rain">🌧️ Rain</a></td><td>Soaked ×1.2, Flooded ×1.75</td><td>Not recorded</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/weather/#weather-snowstorm">❄️ Snowstorm</a></td><td>Chilled ×1.5, Snowy ×2</td><td>Not recorded</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/weather/#weather-sandstorm">🏜️ Sandstorm</a></td><td>Sandy ×2.5</td><td>Not recorded</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/weather/#weather-storm">⛈️ Storm</a></td><td>Shocked ×4.5</td><td>Not recorded</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td><a href="/weather/#weather-starfall">🌠 Starfall</a></td><td>Starstruck ×6.5</td><td>Not recorded</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div><p class="coverage-note">Weather-to-mutation mappings and growth effects are Community Reported; see the <a href="/weather/">Weather Database</a>.</p>
+        </div>
+    </section><section id="calculator-usage" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>How to Use the Calculator for Multiple Mutations</h2></div>
+            <ol class="answer-steps">
+            <li>Open the <a href="/calculator/">Crop Value Calculator</a> and select a plant, weight, growth stage, and color variant.</li>
+            <li>Select one mutation: the result uses that mutation's multiplier directly, with a Community Reported estimate badge.</li>
+            <li>Select a second compatible mutation: the result switches to the additive assumption, shows the calculation <code>A + B = total</code>, and displays an Unverified/Conflicting badge and warning.</li>
+            <li>Try to select an incompatible pair (soaked + flooded or chilled + snowy): the calculator rejects the pair and shows an error instead of a number.</li>
+            <li>The <a href="/calculator/#formula">Methodology</a> section documents every factor and its verification status.</li>
+        </ol>
+        </div>
+    </section><section id="methodology" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Methodology &amp; Limitations</h2></div>
+            <ul class="answer-list">
+            <li>Stacking behavior is not confirmed by the game developers or by in-game testing. Community sources disagree, so the rule is marked <strong>Conflicting</strong> in <code>data/stacking-rules.json</code>.</li>
+            <li>The calculator never hides the assumption: multi-mutation results carry an Unverified/Conflicting badge, a warning, and the exact additive formula used.</li>
+            <li>Combination mutations and incompatible pairs come from the legacy calculator data and are Community Reported.</li>
+            <li>Once a real in-game test is recorded with <code>node scripts/verify-data.js complete</code>, the stacking rule, calculator behavior, and this page will be updated together from the same data files.</li>
+        </ul>
+        </div>
+    </section>
+<section id="verification" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Sources &amp; Verification</h2></div>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last Verified</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Method</th><td>No in-game stacking test has been recorded yet. The additive assumption is derived from the legacy calculator behavior, not from an in-game measurement.</td></tr>
+                <tr><th scope="row">Source Type</th><td><a href="https://garden-horizons.fandom.com/wiki/" target="_blank" rel="noopener">Garden Horizons Wiki (Fandom)</a> <span class="source-type">(Community Report)</span><br>In-game test <span class="source-type">(In-Game Test)</span></td></tr>
+                <tr><th scope="row">Evidence</th><td>Pending tests test-005 (two-mutation stacking) and test-006 (combination mutation) are listed on the Verification Status page.</td></tr>
+                <tr><th scope="row">Known Exceptions</th><td>Stacking is conflicting/unverified; combination conditions are untested; incompatible pairs are community-reported; admin mutations are excluded from natural stacking.</td></tr>
+                <tr><th scope="row">Data Status</th><td><span class="status-badge status-Community Reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+        </div>
+    </section>
+
+<section id="faq" class="answer-section faq-section">
+        <div class="container">
+            <div class="section-header"><h2>Mutation Stacking FAQ</h2></div>
+            <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    How do mutations stack in Garden Horizons?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>It is not verified yet. Community sources conflict between additive stacking (summing multipliers) and multiplicative stacking (multiplying multipliers). The calculator uses additive as an unverified assumption and labels multi-mutation results Unverified/Conflicting.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Are mutations additive or multiplicative in Garden Horizons?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Both are reported by different community sources, with no in-game evidence recorded. On a Ripened Carrot (60 coins), Foggy (1.25) plus Soaked (1.2) gives 147 coins additively and 90 coins multiplicatively. Test-005 is pending.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Which mutations cannot be combined?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Soaked with Flooded, and Chilled with Snowy. Both pairs are documented as incompatible, and the calculator blocks them with an error.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    What do Mossy, Muddy, and Frostbit require?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Mossy requires Foggy + Chilled; Muddy requires Sandy plus Flooded or Soaked; Frostbit requires Soaked + Snowy. They are separate combination mutations with their own multipliers (×3.5, ×5, ×3.5), not evidence of how generic mutations stack.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    How does the calculator show stacking results?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>With one mutation, the result shows a Community Reported estimate. With two or more compatible mutations, the result shows the additive calculation and an Unverified/Conflicting badge with a warning. Incompatible pairs show an error and no value.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    What is needed to mark stacking as Verified?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>An in-game screenshot or recording of a crop with two known mutations showing its sell value, recorded with game version, expected additive/multiplicative values, and tester details via the verification CLI. Until then, status remains Conflicting.</p>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+<section id="related" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Related Pages</h2></div>
+            <div class="related-grid">
+            <a class="related-card" href="/mutations/">
+                <strong>Mutation Database</strong>
+                <span>All 17 mutations with multipliers, triggers, and sources.</span>
+            </a>
+            <a class="related-card" href="/calculator/">
+                <strong>Crop Value Calculator</strong>
+                <span>Test single and stacked mutations with clear verification labels.</span>
+            </a>
+            <a class="related-card" href="/weather/">
+                <strong>Weather Database</strong>
+                <span>Which weather gives which mutation.</span>
+            </a>
+            <a class="related-card" href="/best-crops/">
+                <strong>Best Crops</strong>
+                <span>Best crops under mutation conditions.</span>
+            </a>
+            <a class="related-card" href="/data/verification/">
+                <strong>Verification Status</strong>
+                <span>Pending stacking tests and evidence rules.</span>
+            </a>
+            <a class="related-card" href="/data/changelog/">
+                <strong>Data Changelog</strong>
+                <span>Track changes to stacking rules.</span>
+            </a>
+            </div>
+        </div>
+    </section>
+<section id="data-changelog" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Data Changelog</h2></div>
+            <ul class="changelog-list">
+            <li><strong>2026-12-30</strong> — Unified game data source created from legacy calculator data. All 26 plants, 17 mutations, 3 growth stages, 3 color variants, and 7 weather entries previously hardcoded in calculator/calculator-data.js were moved into /data/*.json. Numeric values are unchanged and marked Community Reported because their only source is the Fandom Wiki. Pages: <a href="/calculator/">/calculator/</a>, <a href="/mutations/">/mutations/</a>, <a href="/data/changelog/">/data/changelog/</a>.</li>
+            </ul>
+            <p><a href="/data/changelog/">View the full Garden Horizons Data Changelog →</a></p>
+        </div>
+    </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-entity">
+                <p>GardenHorizons.org is an independent Garden Horizons game data, calculator, and strategy resource for Roblox players.</p>
+            </div>
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>Core Pages</h4>
+                    <div class="footer-links">
+                    <a href="/calculator/">Crop Value Calculator</a>
+                    <a href="/plants/">Plant Database</a>
+                    <a href="/mutations/">Mutation Database</a>
+                    <a href="/best-crops/">Best Crops</a>
+                    <a href="/codes/">Active Codes</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Guides &amp; Rankings</h4>
+                    <div class="footer-links">
+                    <a href="/best-crops-for-profit/">Profit Ranking</a>
+                    <a href="/guides/make-money-fast/">Money Making Guide</a>
+                    <a href="/guides/mutation-stacking/">Mutation Stacking Guide</a>
+                    <a href="/weather/">Weather Database</a>
+                    <a href="/seeds/">Seed Database</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Data &amp; Verification</h4>
+                    <div class="footer-links">
+                    <a href="/data/">Game Data Dataset</a>
+                    <a href="/data/changelog/">Data Changelog</a>
+                    <a href="/data/testing/">Testing Evidence</a>
+                    <a href="/data/verification/">Verification Status</a>
+                    <a href="/data/citation-policy/">Citation Policy</a>
+                    <a href="/about/">About &amp; Policies</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GardenHorizons.org. All rights reserved.</p>
+                <p class="disclaimer">This is an unofficial fan site for Garden Horizons. We are not affiliated with, endorsed by, or sponsored by Roblox Corporation. "Roblox" is a registered trademark of Roblox Corporation.</p>
+            </div>
+        </div>
+    </footer>
+    <div class="lang-selector" id="langSelector" aria-label="Language selector">
+        <button class="lang-selector-btn" id="langSelectorBtn">
+            <span class="lang-current-flag">🌐</span>
+            <span class="lang-current-text">EN</span>
+            <span class="lang-arrow">▾</span>
+        </button>
+        <div class="lang-dropdown" id="langDropdown">
+            <a href="/" class="lang-option active" data-lang="en">🇺🇸 English</a>
+            <a href="/ph/" class="lang-option" data-lang="fil">🇵🇭 Filipino</a>
+            <a href="/vn/" class="lang-option" data-lang="vi">🇻🇳 Tiếng Việt</a>
+        </div>
+    </div>
+    <script src="/main.js"></script>
+    <script src="/search.js"></script>
+    <script src="/highlight.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "id": "mutation-stacking",
+  "calculation_basis": "assumed_additive",
+  "rule": "When more than one mutation is selected, the calculator adds the individual multipliers together (for example Foggy 1.25 + Soaked 1.2 = 2.45). A single mutation applies its own multiplier directly. This preserves the legacy calculator behaviour.",
+  "verification_status": "conflicting",
+  "game_version": null,
+  "last_verified": null,
+  "source_ids": [],
+  "notes": [
+    "Community sources disagree on whether multiple mutations add or multiply.",
+    "No in-game test evidence is recorded yet; see data/verification-records.json.",
+    "Calculator results using two or more mutations are labelled as unverified estimates."
+  ]
+}

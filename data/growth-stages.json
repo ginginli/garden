@@ -1,0 +1,47 @@
+[
+  {
+    "id": "unripe",
+    "name": "Unripe",
+    "emoji": "🌱",
+    "value_multiplier": 1,
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value; not independently verified in-game."
+    ]
+  },
+  {
+    "id": "ripened",
+    "name": "Ripened",
+    "emoji": "🌿",
+    "value_multiplier": 2,
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value; not independently verified in-game."
+    ]
+  },
+  {
+    "id": "lush",
+    "name": "Lush",
+    "emoji": "🌳",
+    "value_multiplier": 3,
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator value; not independently verified in-game."
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fandom-wiki",
+    "name": "Garden Horizons Wiki (Fandom)",
+    "type": "community_report",
+    "url": "https://garden-horizons.fandom.com/wiki/",
+    "retrieved_at": null,
+    "notes": "Legacy source of every numeric value previously hardcoded in calculator/calculator-data.js. Not an official source."
+  },
+  {
+    "id": "in-game-test",
+    "name": "In-game test",
+    "type": "in_game_test",
+    "url": null,
+    "retrieved_at": null,
+    "notes": "Direct observation inside Garden Horizons with screenshot or screen-recording evidence."
+  },
+  {
+    "id": "official-roblox-listing",
+    "name": "Garden Horizons official Roblox page",
+    "type": "official_game_source",
+    "url": "https://www.roblox.com/games/130594398886540/Garden-Horizons",
+    "retrieved_at": null,
+    "notes": "Official game page; used only for game-level facts, not for numeric balance values."
+  },
+  {
+    "id": "developer-announcement",
+    "name": "Developer announcement",
+    "type": "developer_announcement",
+    "url": null,
+    "retrieved_at": null,
+    "notes": "Patch notes or announcements from the game developers."
+  },
+  {
+    "id": "independent-cross-check",
+    "name": "Independent cross-check",
+    "type": "independent_cross_check",
+    "url": null,
+    "retrieved_at": null,
+    "notes": "A second independent source or test confirming an existing value."
+  }
+]

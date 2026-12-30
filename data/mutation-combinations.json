@@ -1,0 +1,109 @@
+[
+  {
+    "id": "mossy",
+    "type": "combine",
+    "result_mutation_id": "mossy",
+    "inputs": [
+      "foggy",
+      "chilled"
+    ],
+    "requires_one_of": [],
+    "stacking_result": null,
+    "tested": false,
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator combination rule; not independently verified in-game."
+    ]
+  },
+  {
+    "id": "muddy",
+    "type": "combine",
+    "result_mutation_id": "muddy",
+    "inputs": [
+      "sandy"
+    ],
+    "requires_one_of": [
+      "flooded",
+      "soaked"
+    ],
+    "stacking_result": null,
+    "tested": false,
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator combination rule; not independently verified in-game."
+    ]
+  },
+  {
+    "id": "frostbit",
+    "type": "combine",
+    "result_mutation_id": "frostbit",
+    "inputs": [
+      "soaked",
+      "snowy"
+    ],
+    "requires_one_of": [],
+    "stacking_result": null,
+    "tested": false,
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator combination rule; not independently verified in-game."
+    ]
+  },
+  {
+    "id": "flooded+soaked",
+    "type": "incompatible",
+    "result_mutation_id": null,
+    "inputs": [
+      "flooded",
+      "soaked"
+    ],
+    "requires_one_of": [],
+    "stacking_result": null,
+    "tested": false,
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator incompatibility rule; not independently verified in-game."
+    ]
+  },
+  {
+    "id": "chilled+snowy",
+    "type": "incompatible",
+    "result_mutation_id": null,
+    "inputs": [
+      "chilled",
+      "snowy"
+    ],
+    "requires_one_of": [],
+    "stacking_result": null,
+    "tested": false,
+    "game_version": null,
+    "verification_status": "community_reported",
+    "last_verified": null,
+    "source_ids": [
+      "fandom-wiki"
+    ],
+    "notes": [
+      "Legacy calculator incompatibility rule; not independently verified in-game."
+    ]
+  }
+]

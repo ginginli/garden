@@ -1,0 +1,62 @@
+{
+  "/about/": {
+    "hash": "2b863e1253f01ba73092f1ea323cb0ed68a16818b19e15eb9293b4a7ca69f0df",
+    "lastmod": "2026-12-30"
+  },
+  "/best-crops-for-profit/": {
+    "hash": "af6f39ca65c8005b2526782f740452d3738c9da4b968525147e927b401cbccfa",
+    "lastmod": "2026-12-30"
+  },
+  "/best-crops/": {
+    "hash": "8cbc9e98a939c7659b2edbe044296b7d5b0df6d4e4791d74aa0c9691727e20cd",
+    "lastmod": "2026-12-30"
+  },
+  "/calculator/": {
+    "hash": "ce9bdbe8f5f86977b97125721b4fd53f01726b765bc75147bc0731d6ad1e9793",
+    "lastmod": "2026-12-30"
+  },
+  "/data/changelog/": {
+    "hash": "e044cd11ebfd9d041c8ff46cb0c9094e2716365976180b1f06e277b4c4d493e8",
+    "lastmod": "2026-12-30"
+  },
+  "/data/citation-policy/": {
+    "hash": "42ac03db072a1617543eb4cfd51420d1b463f334e4cf9009449d3485c3a24a74",
+    "lastmod": "2026-12-30"
+  },
+  "/data/testing/": {
+    "hash": "ead07f7c65bf128ca63f268fb5619c5f389f34a8f7c84e5e53a8c19af9796a9f",
+    "lastmod": "2026-12-30"
+  },
+  "/data/verification/": {
+    "hash": "5ec38892f05769adb58836f9c021f59d274bc494f80d617b5371d602762ee3cd",
+    "lastmod": "2026-12-30"
+  },
+  "/data/": {
+    "hash": "6d09d78f29d9fbc11337163d129b7ffe7147f7f53ad08323927f98a752462954",
+    "lastmod": "2026-12-30"
+  },
+  "/guides/make-money-fast/": {
+    "hash": "3dd7a01cb5a2af4d4adeeae1566dccf0acf2fecc3c78f8d403c59aa8d08b0e8e",
+    "lastmod": "2026-12-30"
+  },
+  "/guides/mutation-stacking/": {
+    "hash": "9fdf417799bef476473683202c4ae133f293b123d4818cc0072b53cda92b077f",
+    "lastmod": "2026-12-30"
+  },
+  "/mutations/": {
+    "hash": "412b3c8f008c93c7d68e94aaf11c17df05e8a3a9c7e401b938fd4470515814f4",
+    "lastmod": "2026-12-30"
+  },
+  "/plants/": {
+    "hash": "eb72786a978facfaf972c86f718de31025a7c1150b839549cc9a74cd1f27c45c",
+    "lastmod": "2026-12-30"
+  },
+  "/seeds/": {
+    "hash": "3ae50561ab07c54e098b6706905feadb2407b586dd3989c554364414850e60e8",
+    "lastmod": "2026-12-30"
+  },
+  "/weather/": {
+    "hash": "36da5a5f1084e437044cd13d187f7073c2db5133ab1f355b86a9ddcb7044f485",
+    "lastmod": "2026-12-30"
+  }
+}
