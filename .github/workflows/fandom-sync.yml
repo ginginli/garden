@@ -1,0 +1,40 @@
+name: Fandom Wiki Sync
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fandom-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Crawl Fandom Wiki and apply data changes
+        run: node scripts/sync-fandom.js --apply --include-new
+      - name: Rebuild static pages from unified data
+        run: npm run build
+      - name: Run tests
+        run: npm test
+      - name: Upload sync report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fandom-sync-report
+          path: reports/
+          retention-days: 30
+      - name: Commit synced data and regenerated pages
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No wiki data changes; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Sync game data from Fandom Wiki ($(date -u +%Y-%m-%d))"
+          git push

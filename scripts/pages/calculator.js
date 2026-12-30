@@ -353,7 +353,7 @@ function render(ctx) {
     },
     {
       q: 'How accurate is the Garden Horizons Crop Value Calculator?',
-      a: '<p>No formula component has been verified in-game yet: all 26 plant entries and 17 mutation entries are Community Reported from the Fandom Wiki, with 10 verification tests pending. Treat every result as an estimate until testing evidence is published on the <a href="/data/testing/">Testing Evidence page</a>.</p>'
+      a: `<p>No formula component has been verified in-game yet: all ${data.plants.length} plant entries and ${data.mutations.length} mutation entries are Community Reported from the Fandom Wiki, with 10 verification tests pending. Treat every result as an estimate until testing evidence is published on the <a href="/data/testing/">Testing Evidence page</a>.</p>`
     },
     {
       q: 'What do Unripe, Ripened, and Lush mean in the calculator?',
@@ -363,8 +363,8 @@ function render(ctx) {
 
   const faq = faqSection(faqItems, 'Garden Horizons Calculator FAQ');
   const related = relatedPages(ctx, [
-    { href: '/plants/', title: 'Plant Database', description: 'All 26 documented plants with base value, weight, and seed cost.' },
-    { href: '/mutations/', title: 'Mutation Database', description: 'All 17 documented mutations with multipliers and triggers.' },
+    { href: '/plants/', title: 'Plant Database', description: `All ${data.plants.length} documented plants with base value, weight, and seed cost.` },
+    { href: '/mutations/', title: 'Mutation Database', description: `All ${data.mutations.length} documented mutations with multipliers and triggers.` },
     { href: '/guides/mutation-stacking/', title: 'Mutation Stacking Guide', description: 'How multiple mutations are combined and what is unverified.' },
     { href: '/best-crops-for-profit/', title: 'Crop Profit Ranking', description: 'Crops ranked by calculated profit using this formula.' },
     { href: '/data/', title: 'Game Data Dataset', description: 'Download the JSON and CSV data used by this calculator.' }

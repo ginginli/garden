@@ -15,7 +15,7 @@ const {
   section,
   relatedPages
 } = require('./components');
-const { statusLabel, sourceMap, sourceTypeLabel, formatDate } = require('./data');
+const { statusLabel, sourceMap, sourceTypeLabel, formatDate, sortChangelog } = require('./data');
 
 function loc(locale, en, ph, vn) {
   if (locale === 'ph') return ph;
@@ -405,7 +405,7 @@ ${legacyVerification(ctx, locale, {
 })}
 ${legacyRelated(ctx, locale, [
   { href: '/calculator/', en: { title: 'Crop Value Calculator', description: 'Estimate crop values with ripeness and mutation multipliers' }, ph: { title: 'Calculator ng Halaga', description: 'Tantyahin ang halaga ng crop gamit ang ripeness at mutation multipliers' }, vn: { title: 'Máy Tính Giá Trị Cây', description: 'Ước tính giá trị cây với hệ số độ chín và đột biến' } },
-  { href: '/mutations/', en: { title: 'Mutation Database', description: 'All 17 community-reported mutations and combinations' }, ph: { title: 'Database ng Mutations', description: 'Lahat ng 17 community-reported mutations at combinations' }, vn: { title: 'Cơ Sở Dữ Liệu Đột Biến', description: 'Toàn bộ 17 đột biến và tổ hợp do cộng đồng báo cáo' } },
+  { href: '/mutations/', en: { title: 'Mutation Database', description: `All ${ctx.data.mutations.length} community-reported mutations and combinations` }, ph: { title: 'Database ng Mutations', description: `Lahat ng ${ctx.data.mutations.length} community-reported mutations at combinations` }, vn: { title: 'Cơ Sở Dữ Liệu Đột Biến', description: `Toàn bộ ${ctx.data.mutations.length} đột biến và tổ hợp do cộng đồng báo cáo` } },
   { href: '/plants/', en: { title: 'Plant Database', description: 'Searchable crop values, costs, and growth stages' }, ph: { title: 'Database ng Halaman', description: 'Maaaring hanaping crop values, costs, at growth stages' }, vn: { title: 'Cơ Sở Dữ Liệu Cây', description: 'Tra cứu giá trị, chi phí và giai đoạn sinh trưởng' } },
   { href: '/data/verification/', en: { title: 'Verification Status', description: 'What is verified, community reported, or still pending' }, ph: { title: 'Status ng Beripikasyon', description: 'Ano ang verified, community reported, o pending pa' }, vn: { title: 'Trạng Thái Xác Minh', description: 'Nội dung nào đã xác minh, cộng đồng báo cáo hoặc còn chờ' } }
 ])}
@@ -645,7 +645,7 @@ function renderUpdates(ctx, locale, route) {
     'Timeline ng updates at roadmap ng Garden Horizons na may tapat na label: reported legacy updates, hindi kumpirmadong roadmap, pinakabagong data changelog, at verification notes.',
     'Dòng thời gian cập nhật và lộ trình Garden Horizons với nhãn trung thực: cập nhật cũ được báo cáo, mục lộ trình chưa xác nhận, nhật ký thay đổi dữ liệu mới nhất và ghi chú xác minh.'
   );
-  const latestChangelog = [...ctx.data.dataChangeLog].sort((a, b) => b.date.localeCompare(a.date))[0];
+  const latestChangelog = sortChangelog(ctx.data.dataChangeLog)[0];
   const directAnswer = [
     loc(
       locale,
@@ -720,8 +720,7 @@ function renderUpdates(ctx, locale, route) {
           <div style="margin-top: 12px; padding: 8px 12px; background: rgba(132, 192, 97, 0.15); border-radius: 8px; font-size: 0.875rem; color: var(--clr-green-main);">${escapeHtml(item.status)}</div>
         </div>`).join('');
 
-  const changelogItems = [...ctx.data.dataChangeLog]
-    .sort((a, b) => b.date.localeCompare(a.date))
+  const changelogItems = sortChangelog(ctx.data.dataChangeLog)
     .slice(0, 3)
     .map((entry) => `<li><strong>${escapeHtml(entry.date)}</strong> — ${escapeHtml(entry.title)}. ${escapeHtml(entry.summary)}</li>`)
     .join('\n            ');
@@ -1596,9 +1595,9 @@ function renderLocalizedMutations(ctx, locale, route) {
   const title = loc(locale, 'Garden Horizons Mutations | Multipliers at Triggers', 'Garden Horizons Mutations | Multipliers at Triggers', 'Garden Horizons Mutations | Hệ Số và Điều Kiện');
   const metaDescription = loc(
     locale,
-    'Data-driven Garden Horizons mutation list with all 17 community-reported multipliers, weather triggers, combination rules, and stacking conflict notes.',
-    'Data-driven na listahan ng mutations sa Garden Horizons na may lahat ng 17 community-reported multipliers, weather triggers, combination rules, at stacking conflict notes.',
-    'Danh sách đột biến Garden Horizons từ dữ liệu với đủ 17 hệ số do cộng đồng báo cáo, điều kiện thời tiết, quy tắc kết hợp và ghi chú xung đột xếp chồng.'
+    `Data-driven Garden Horizons mutation list with all ${ctx.data.mutations.length} community-reported multipliers, weather triggers, combination rules, and stacking conflict notes.`,
+    `Data-driven na listahan ng mutations sa Garden Horizons na may lahat ng ${ctx.data.mutations.length} community-reported multipliers, weather triggers, combination rules, at stacking conflict notes.`,
+    `Danh sách đột biến Garden Horizons từ dữ liệu với đủ ${ctx.data.mutations.length} hệ số do cộng đồng báo cáo, điều kiện thời tiết, quy tắc kết hợp và ghi chú xung đột xếp chồng.`
   );
   const weatherMap = {};
   for (const weather of ctx.data.weather) {

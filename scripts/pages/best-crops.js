@@ -295,7 +295,7 @@ function render(ctx) {
       { href: '/best-crops-for-profit/', title: 'Crop Profit Ranking', description: 'Full profit per harvest and seed payback tables for every seed.' },
       { href: '/calculator/', title: 'Crop Value Calculator', description: 'Calculate any plant with custom weight, ripeness, variant, and mutations.' },
       { href: '/guides/make-money-fast/', title: 'Money Making Guide', description: 'Early, mid, and late game farming strategies by budget.' },
-      { href: '/plants/', title: 'Plant Database', description: 'Base value, base weight, seed cost, and details for all 26 plants.' },
+      { href: '/plants/', title: 'Plant Database', description: `Base value, base weight, seed cost, and details for all ${data.plants.length} plants.` },
       { href: '/seeds/', title: 'Seed Database', description: 'Every documented seed cost, source, and payback ratio.' },
       { href: '/mutations/', title: 'Mutation Database', description: 'All mutation multipliers and triggers.' }
     ]),

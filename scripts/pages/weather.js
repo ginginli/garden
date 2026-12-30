@@ -197,10 +197,10 @@ function render(ctx) {
     verification,
     faq: faqSection(faqItems, 'Weather FAQ'),
     related: relatedPages(ctx, [
-      { href: '/mutations/', title: 'Mutation Database', description: 'All 17 mutations with multipliers, triggers, and combinations.' },
+      { href: '/mutations/', title: 'Mutation Database', description: `All ${data.mutations.length} mutations with multipliers, triggers, and combinations.` },
       { href: '/guides/mutation-stacking/', title: 'Mutation Stacking Guide', description: 'How multiple mutations combine and what is unverified.' },
       { href: '/calculator/', title: 'Crop Value Calculator', description: 'Apply weather mutations to any plant and see each factor.' },
-      { href: '/plants/', title: 'Plant Database', description: 'Base values and base weights of all 26 plants.' },
+      { href: '/plants/', title: 'Plant Database', description: `Base values and base weights of all ${data.plants.length} plants.` },
       { href: '/best-crops/', title: 'Best Crops', description: 'Best crops under mutation conditions.' },
       { href: '/data/verification/', title: 'Verification Status', description: 'Pending tests for weather and mutation data.' }
     ]),

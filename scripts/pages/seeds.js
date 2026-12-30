@@ -172,7 +172,7 @@ function render(ctx) {
       { href: '/best-crops-for-profit/', title: 'Crop Profit Ranking', description: 'Profit per harvest and seed payback for every seed.' },
       { href: '/best-crops/', title: 'Best Crops', description: 'Best crops by sell value, beginner budget, packs, and mutations.' },
       { href: '/guides/make-money-fast/', title: 'Money Making Guide', description: 'Budget tiers and farming strategies.' },
-      { href: '/plants/', title: 'Plant Database', description: 'All 26 plants with base value and base weight.' },
+      { href: '/plants/', title: 'Plant Database', description: `All ${data.plants.length} plants with base value and base weight.` },
       { href: '/calculator/', title: 'Crop Value Calculator', description: 'Calculate crop value with weight, ripeness, variant, and mutations.' },
       { href: '/codes/', title: 'Garden Horizons Codes', description: 'Active codes and rewards.' }
     ]),

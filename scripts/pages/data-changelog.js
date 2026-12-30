@@ -13,7 +13,7 @@ const {
   relatedPages,
   answerPage
 } = require('../lib/components');
-const { sourceMap, formatDate } = require('../lib/data');
+const { sourceMap, formatDate, sortChangelog } = require('../lib/data');
 
 const ROUTE = '/data/changelog/';
 const TITLE = 'Garden Horizons Data Changelog – Game Data Changes & Verification';
@@ -64,14 +64,14 @@ function renderEntry(entry, sources) {
 
 function render(ctx) {
   const data = ctx.data;
-  const entries = [...data.dataChangeLog].sort((a, b) => b.date.localeCompare(a.date));
+  const entries = sortChangelog(data.dataChangeLog);
   const sources = sourceMap(data);
   const latest = entries[0];
 
   const directAnswer = directAnswerHtml([
     'The Garden Horizons Data Changelog records every change to the game data published on GardenHorizons.org, including the game version, verification date, added or removed plants, and updated base values, mutation multipliers, weather rules, stacking rules, and seed costs.',
     latest
-      ? `The latest entry (${latest.date}) created the unified data source from legacy calculator data: 26 plants and 17 mutations were migrated unchanged and labelled Community Reported because their only source is the Fandom Wiki.`
+      ? `The latest entry is dated ${latest.date}: ${latest.title}. ${latest.summary}`
       : 'No data changes have been recorded yet.'
   ]);
 
@@ -114,7 +114,9 @@ function render(ctx) {
   const faqItems = [
     {
       q: 'What changed in the latest Garden Horizons data update on this site?',
-      a: '<p>The entry dated 2026-12-30 moved all 26 plants, 17 mutations, 3 growth stages, 3 color variants, and 7 weather entries into a single data source and labelled them Community Reported. No numeric value changed; the mutation stacking rule was flagged as conflicting.</p>'
+      a: latest
+        ? `<p>The latest entry is dated ${escapeHtml(latest.date)}: ${escapeHtml(latest.title)}. ${escapeHtml(latest.summary)}</p>`
+        : '<p>No data changes have been recorded yet.</p>'
     },
     {
       q: 'Does this changelog track Roblox patch notes?',

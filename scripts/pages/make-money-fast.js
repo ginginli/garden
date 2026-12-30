@@ -294,7 +294,7 @@ function render(ctx) {
       { href: '/calculator/', title: 'Crop Value Calculator', description: 'Calculate profit for custom weight, ripeness, variant, and mutation.' },
       { href: '/guides/mutation-stacking/', title: 'Mutation Stacking Guide', description: 'How multiple mutations combine and what is unverified.' },
       { href: '/seeds/', title: 'Seed Database', description: 'Seed costs, sources, and payback for every buyable seed.' },
-      { href: '/plants/', title: 'Plant Database', description: 'Base value, base weight, and details for all 26 plants.' }
+      { href: '/plants/', title: 'Plant Database', description: `Base value, base weight, and details for all ${data.plants.length} plants.` }
     ]),
     changelog: dataChangelogSection(ctx)
   });

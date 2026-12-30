@@ -69,11 +69,32 @@ node scripts/verify-data.js add --test-type weight_formula --plant carrot --note
 5. Failed tests stay in the queue; correct the data via `set-status` or a completed passing test and log the change in the changelog.
 6. Run `npm run build && npm test` and re-run the AI prompt benchmark (see `docs/ai-prompt-benchmark.md`) after significant changes.
 
+## Automated Fandom Wiki crawl
+
+The community Fandom Wiki is crawled automatically so tracked values do not drift from the wiki without review:
+
+```bash
+npm run sync-fandom              # dry run: report only, no data writes
+node scripts/sync-fandom.js --apply   # write changes to data/ and the changelog
+node scripts/sync-fandom.js --apply --include-new   # also append complete new wiki entries
+```
+
+- Source access uses the wiki's public MediaWiki API (`https://garden-horizons.fandom.com/api.php`), not HTML scraping — the article HTML is behind a Cloudflare challenge, while the API is the intended machine interface. Requests batch up to 50 page titles and pause between calls with a descriptive User-Agent.
+- What it syncs for already-tracked entries, only when the wiki value parses cleanly: plant `rarity`, `base_value`, `base_weight`, `seed_cost`, and mutation `multiplier`. Verified in-game entries are never overwritten.
+- Weekly scheduled runs use `--apply --include-new` (Qoder local automation, UTC Friday 00:00): new wiki plants with complete fields (`rarity`, `base_value`, `base_weight`; `seed_cost` optional) and all new non-variant mutations are appended directly to `data/plants.json` / `data/mutations.json` and appear as cards/anchors on the existing `/plants/` and `/mutations/` pages. Incomplete plant pages (e.g. rarity only or missing the `{{Seeds}}` template) stay in the report and are picked up automatically once the wiki fills in the fields. New plants try to download their wiki thumbnail into `calculator/images/plants/` and fall back to `/icon.png`.
+- Included entries are added as `community_reported` with `last_verified: null`, `harvest_type: null`, `grow_time_seconds: null`, and notes stating they were imported automatically from the Fandom Wiki. New mutation entries keep the wiki's tab category (`weather` / `combo` / `admin`) and obtainment text as the trigger.
+- Untouched by automation: in-game verification status, game version, harvest type, and grow time.
+- Every successful crawl writes `reports/fandom-sync-YYYY-MM-DD.{json,md}`. With `--apply` and real differences, it updates `data/plants.json` / `data/mutations.json`, bumps `data/meta.json` `data_version`, sets `data/sources.json` `fandom-wiki.retrieved_at`, and appends a `${date}-fandom-wiki-sync` entry to `data/data-change-log.json` (all changes remain Community Reported).
+- Weekly automation: a Qoder local agent runs every Friday 00:00 UTC (`0 0 * * 5`, UTC) in this repo: `node scripts/sync-fandom.js --apply --include-new` → `npm run build` → `npm test` → if tests pass and files changed, `git commit` and `git push` to `main`; on failure nothing is pushed and the report records the error. Auto-publish follows the same rule as manual runs: only publish when build and tests pass.
+- `.github/workflows/fandom-sync.yml` is kept as a manual-dispatch backup (`workflow_dispatch`) that runs the same crawl with `--apply --include-new` → build → test → commit and push only when files changed. The report is uploaded as a workflow artifact.
+- First recorded run (2026-12-30): 67 wiki plant pages and 23 mutation rows scanned; 11 plant fields and 2 mutation multipliers updated (e.g. tomato base value 60 → 120, orange 1000 → 1800, olive 10000 → 9000, salad/banned multiplier 20 → 10); 26 complete new plants (Mango, Bamboo, Pineapple, Inferno Pepper, etc.) and 4 new mutations (Strange ×2, Void ×4.5, Party ×11.5, Ancient ×7.5) included, bringing the dataset to 52 plants and 21 mutations; 15 incomplete plant pages remain reported only.
+
 ## Data modification queue sources
 
 - `data/verification-records.json`: `pending` records (planned tests) and `failed` records (need correction).
 - `data/data-change-log.json`: every applied data change, correction, or game version recording.
 - `data/game-versions.json`: recorded game versions and announcement URLs.
+- Qoder local weekly Fandom Wiki agent (UTC Friday 00:00) and `.github/workflows/fandom-sync.yml` manual backup: crawl with `--include-new`, rebuild pages, run tests, and commit/push only when everything passes and data changed.
 - GitHub Actions `crawl-monitor.yml` (inactive until pushed): daily fetchability check; it is not a game update detector.
 
 ## Page display (from `/data/`)

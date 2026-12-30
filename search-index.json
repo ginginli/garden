@@ -698,6 +698,10 @@
         },
         {
           "level": 3,
+          "text": "2026-12-30 — Fandom Wiki sync: new plants and mutations included; values refreshed"
+        },
+        {
+          "level": 3,
           "text": "2026-12-30 — Unified game data source created from legacy calculator data"
         },
         {
@@ -1197,6 +1201,22 @@
         {
           "level": 3,
           "text": "🚫 Banned"
+        },
+        {
+          "level": 3,
+          "text": "Strange"
+        },
+        {
+          "level": 3,
+          "text": "Void"
+        },
+        {
+          "level": 3,
+          "text": "Party"
+        },
+        {
+          "level": 3,
+          "text": "Ancient"
         },
         {
           "level": 2,
@@ -1953,6 +1973,110 @@
         {
           "level": 3,
           "text": "🌸 Dawn Blossom"
+        },
+        {
+          "level": 3,
+          "text": "Mango"
+        },
+        {
+          "level": 3,
+          "text": "Bamboo"
+        },
+        {
+          "level": 3,
+          "text": "Biohazard Melon"
+        },
+        {
+          "level": 3,
+          "text": "Octobranch"
+        },
+        {
+          "level": 3,
+          "text": "Lablush Berry"
+        },
+        {
+          "level": 3,
+          "text": "Firefern"
+        },
+        {
+          "level": 3,
+          "text": "Glowvein"
+        },
+        {
+          "level": 3,
+          "text": "Lostlight"
+        },
+        {
+          "level": 3,
+          "text": "Glowflower"
+        },
+        {
+          "level": 3,
+          "text": "Bluerose"
+        },
+        {
+          "level": 3,
+          "text": "Glowcorn"
+        },
+        {
+          "level": 3,
+          "text": "Inferno Pepper"
+        },
+        {
+          "level": 3,
+          "text": "Pineapple"
+        },
+        {
+          "level": 3,
+          "text": "Lumenbark"
+        },
+        {
+          "level": 3,
+          "text": "Lilystalk"
+        },
+        {
+          "level": 3,
+          "text": "Cauliflower"
+        },
+        {
+          "level": 3,
+          "text": "Night Lotus"
+        },
+        {
+          "level": 3,
+          "text": "Comet Berry"
+        },
+        {
+          "level": 3,
+          "text": "Radiant Petal"
+        },
+        {
+          "level": 3,
+          "text": "Starvine"
+        },
+        {
+          "level": 3,
+          "text": "Twisted Sunflower"
+        },
+        {
+          "level": 3,
+          "text": "Roundmelon"
+        },
+        {
+          "level": 3,
+          "text": "Titan Bloom"
+        },
+        {
+          "level": 3,
+          "text": "Starlight Herb"
+        },
+        {
+          "level": 3,
+          "text": "Saturn Vine"
+        },
+        {
+          "level": 3,
+          "text": "Stellar Blossom"
         },
         {
           "level": 2,

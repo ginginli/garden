@@ -21,7 +21,7 @@ window.GH_DATA = {
       "name": "Garden Horizons Wiki (Fandom)",
       "type": "community_report",
       "url": "https://garden-horizons.fandom.com/wiki/",
-      "retrieved_at": null,
+      "retrieved_at": "2026-12-30",
       "notes": "Legacy source of every numeric value previously hardcoded in calculator/calculator-data.js. Not an official source."
     },
     {
@@ -106,7 +106,7 @@ window.GH_DATA = {
       "image": "/calculator/images/plants/corn.webp",
       "rarity": "Common",
       "base_value": 15,
-      "base_weight": 0.18,
+      "base_weight": 0.09,
       "seed_cost": 100,
       "harvest_type": null,
       "growth_stages": [
@@ -336,7 +336,7 @@ window.GH_DATA = {
       "emoji": "🫐",
       "image": "/calculator/images/plants/goldenberry.webp",
       "rarity": "Uncommon",
-      "base_value": 55,
+      "base_value": 65,
       "base_weight": 0.02,
       "seed_cost": null,
       "harvest_type": null,
@@ -369,7 +369,7 @@ window.GH_DATA = {
       "emoji": "🥬",
       "image": "/calculator/images/plants/beetroot.webp",
       "rarity": "Rare",
-      "base_value": 3750,
+      "base_value": 2000,
       "base_weight": 0.09,
       "seed_cost": 2500,
       "harvest_type": null,
@@ -402,7 +402,7 @@ window.GH_DATA = {
       "emoji": "🍅",
       "image": "/calculator/images/plants/tomato.webp",
       "rarity": "Rare",
-      "base_value": 60,
+      "base_value": 120,
       "base_weight": 0.15,
       "seed_cost": 4000,
       "harvest_type": null,
@@ -436,7 +436,7 @@ window.GH_DATA = {
       "image": "/calculator/images/plants/apple.webp",
       "rarity": "Rare",
       "base_value": 270,
-      "base_weight": 0.17,
+      "base_weight": 0.19,
       "seed_cost": 7000,
       "harvest_type": null,
       "growth_stages": [
@@ -601,7 +601,7 @@ window.GH_DATA = {
       "image": "/calculator/images/plants/banana.webp",
       "rarity": "Epic",
       "base_value": 750,
-      "base_weight": 0.15,
+      "base_weight": 0.12,
       "seed_cost": 30000,
       "harvest_type": null,
       "growth_stages": [
@@ -699,7 +699,7 @@ window.GH_DATA = {
       "emoji": "🍊",
       "image": "/calculator/images/plants/orange.webp",
       "rarity": "Epic",
-      "base_value": 1000,
+      "base_value": 1800,
       "base_weight": 0.21,
       "seed_cost": null,
       "harvest_type": null,
@@ -831,7 +831,7 @@ window.GH_DATA = {
       "emoji": "🫒",
       "image": "/calculator/images/plants/olive.webp",
       "rarity": "Legendary",
-      "base_value": 10000,
+      "base_value": 9000,
       "base_weight": 0.06,
       "seed_cost": null,
       "harvest_type": null,
@@ -863,7 +863,7 @@ window.GH_DATA = {
       "name": "Dawn Fruit",
       "emoji": "🌅",
       "image": "/calculator/images/plants/dawnfruit.webp",
-      "rarity": "Special",
+      "rarity": "Legendary",
       "base_value": 600,
       "base_weight": 0.06,
       "seed_cost": null,
@@ -896,8 +896,8 @@ window.GH_DATA = {
       "name": "Dawn Blossom",
       "emoji": "🌸",
       "image": "/calculator/images/plants/dawnblossom.webp",
-      "rarity": "Special",
-      "base_value": 12000,
+      "rarity": "Legendary",
+      "base_value": 11000,
       "base_weight": 0.12,
       "seed_cost": null,
       "harvest_type": null,
@@ -922,6 +922,838 @@ window.GH_DATA = {
       "notes": [
         "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game.",
         "Harvest type has not been documented or verified."
+      ]
+    },
+    {
+      "id": "mango",
+      "name": "Mango",
+      "emoji": "",
+      "image": "/calculator/images/plants/mango.png",
+      "rarity": "Legendary",
+      "base_value": 10000,
+      "base_weight": 0.25,
+      "seed_cost": 10000000,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "bamboo",
+      "name": "Bamboo",
+      "emoji": "",
+      "image": "/calculator/images/plants/bamboo.png",
+      "rarity": "Legendary",
+      "base_value": 70000,
+      "base_weight": 0.12,
+      "seed_cost": 175000,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "biohazard-melon",
+      "name": "Biohazard Melon",
+      "emoji": "",
+      "image": "/calculator/images/plants/biohazard-melon.png",
+      "rarity": "Common",
+      "base_value": 28,
+      "base_weight": 0.2,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "octobranch",
+      "name": "Octobranch",
+      "emoji": "",
+      "image": "/calculator/images/plants/octobranch.png",
+      "rarity": "Legendary",
+      "base_value": 6000,
+      "base_weight": 0.2,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "lablush-berry",
+      "name": "Lablush Berry",
+      "emoji": "",
+      "image": "/calculator/images/plants/lablush-berry.png",
+      "rarity": "Uncommon",
+      "base_value": 55,
+      "base_weight": 0.02,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "firefern",
+      "name": "Firefern",
+      "emoji": "",
+      "image": "/calculator/images/plants/firefern.png",
+      "rarity": "Rare",
+      "base_value": 300,
+      "base_weight": 0.09,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "glowvein",
+      "name": "Glowvein",
+      "emoji": "",
+      "image": "/calculator/images/plants/glowvein.png",
+      "rarity": "Legendary",
+      "base_value": 11000,
+      "base_weight": 0.08,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "lostlight",
+      "name": "Lostlight",
+      "emoji": "",
+      "image": "/calculator/images/plants/lostlight.png",
+      "rarity": "Common",
+      "base_value": 40,
+      "base_weight": 0.05,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "glowflower",
+      "name": "Glowflower",
+      "emoji": "",
+      "image": "/calculator/images/plants/glowflower.png",
+      "rarity": "Epic",
+      "base_value": 1400,
+      "base_weight": 0.08,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "bluerose",
+      "name": "Bluerose",
+      "emoji": "",
+      "image": "/calculator/images/plants/bluerose.png",
+      "rarity": "Legendary",
+      "base_value": 11500,
+      "base_weight": 0.06,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "glowcorn",
+      "name": "Glowcorn",
+      "emoji": "",
+      "image": "/calculator/images/plants/glowcorn.png",
+      "rarity": "Uncommon",
+      "base_value": 35,
+      "base_weight": 0.06,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "inferno-pepper",
+      "name": "Inferno Pepper",
+      "emoji": "",
+      "image": "/calculator/images/plants/inferno-pepper.png",
+      "rarity": "Rare",
+      "base_value": 280,
+      "base_weight": 0.1,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "pineapple",
+      "name": "Pineapple",
+      "emoji": "",
+      "image": "/calculator/images/plants/pineapple.png",
+      "rarity": "Mythical",
+      "base_value": 50000,
+      "base_weight": 0.25,
+      "seed_cost": 15000000,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "lumenbark",
+      "name": "Lumenbark",
+      "emoji": "",
+      "image": "/calculator/images/plants/lumenbark.png",
+      "rarity": "Legendary",
+      "base_value": 12000,
+      "base_weight": 0.04,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "lilystalk",
+      "name": "Lilystalk",
+      "emoji": "",
+      "image": "/calculator/images/plants/lilystalk.png",
+      "rarity": "Mythical",
+      "base_value": 14000,
+      "base_weight": 0.04,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "cauliflower",
+      "name": "Cauliflower",
+      "emoji": "",
+      "image": "/calculator/images/plants/cauliflower.png",
+      "rarity": "Common",
+      "base_value": 90,
+      "base_weight": 0.1,
+      "seed_cost": 60,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "night-lotus",
+      "name": "Night Lotus",
+      "emoji": "",
+      "image": "/icon.png",
+      "rarity": "Uncommon",
+      "base_value": 110,
+      "base_weight": 0.08,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "comet-berry",
+      "name": "Comet Berry",
+      "emoji": "",
+      "image": "/icon.png",
+      "rarity": "Rare",
+      "base_value": 550,
+      "base_weight": 0.08,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "radiant-petal",
+      "name": "Radiant Petal",
+      "emoji": "",
+      "image": "/calculator/images/plants/radiant-petal.png",
+      "rarity": "Epic",
+      "base_value": 5000,
+      "base_weight": 0.4,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "starvine",
+      "name": "Starvine",
+      "emoji": "",
+      "image": "/calculator/images/plants/starvine.png",
+      "rarity": "Rare",
+      "base_value": 360,
+      "base_weight": 0.05,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "twisted-sunflower",
+      "name": "Twisted Sunflower",
+      "emoji": "",
+      "image": "/calculator/images/plants/twisted-sunflower.png",
+      "rarity": "Common",
+      "base_value": 50,
+      "base_weight": 0.04,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "roundmelon",
+      "name": "Roundmelon",
+      "emoji": "",
+      "image": "/calculator/images/plants/roundmelon.png",
+      "rarity": "Uncommon",
+      "base_value": 38,
+      "base_weight": 0.15,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "titan-bloom",
+      "name": "Titan Bloom",
+      "emoji": "",
+      "image": "/calculator/images/plants/titan-bloom.png",
+      "rarity": "Epic",
+      "base_value": 1600,
+      "base_weight": 0.12,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "starlight-herb",
+      "name": "Starlight Herb",
+      "emoji": "",
+      "image": "/icon.png",
+      "rarity": "Common",
+      "base_value": 45,
+      "base_weight": 0.15,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "saturn-vine",
+      "name": "Saturn Vine",
+      "emoji": "",
+      "image": "/icon.png",
+      "rarity": "Epic",
+      "base_value": 8000,
+      "base_weight": 0.1,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "stellar-blossom",
+      "name": "Stellar Blossom",
+      "emoji": "",
+      "image": "/icon.png",
+      "rarity": "Mythical",
+      "base_value": 90000,
+      "base_weight": 0.05,
+      "seed_cost": null,
+      "harvest_type": null,
+      "growth_stages": [
+        "unripe",
+        "ripened",
+        "lush"
+      ],
+      "supported_variants": [
+        "none",
+        "silver",
+        "gold"
+      ],
+      "grow_time_seconds": null,
+      "acquisition": "Not documented",
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
       ]
     }
   ],
@@ -1268,7 +2100,7 @@ window.GH_DATA = {
       "id": "salad",
       "name": "Salad",
       "emoji": "🥗",
-      "multiplier": 20,
+      "multiplier": 10,
       "source_weather": null,
       "mutation_type": "admin",
       "trigger": "Admin-applied",
@@ -1289,7 +2121,7 @@ window.GH_DATA = {
       "id": "banned",
       "name": "Banned",
       "emoji": "🚫",
-      "multiplier": 20,
+      "multiplier": 10,
       "source_weather": null,
       "mutation_type": "admin",
       "trigger": "Admin-applied",
@@ -1304,6 +2136,90 @@ window.GH_DATA = {
       ],
       "notes": [
         "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "strange",
+      "name": "Strange",
+      "emoji": "",
+      "multiplier": 2,
+      "source_weather": null,
+      "mutation_type": "weather",
+      "trigger": "When there is a Strange Weather event, it might randomly mutate one of your plants with it.",
+      "stacking_rule": "unknown",
+      "compatible_mutations": [],
+      "incompatible_mutations": [],
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "void",
+      "name": "Void",
+      "emoji": "",
+      "multiplier": 4.5,
+      "source_weather": null,
+      "mutation_type": "weather",
+      "trigger": "When there is a Singularity event, it might randomly mutate one of your plants with it.",
+      "stacking_rule": "unknown",
+      "compatible_mutations": [],
+      "incompatible_mutations": [],
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "party",
+      "name": "Party",
+      "emoji": "",
+      "multiplier": 11.5,
+      "source_weather": null,
+      "mutation_type": "admin",
+      "trigger": "When there is a DJ Kine Weather, it gives a plant a Party Mutation.",
+      "stacking_rule": "unknown",
+      "compatible_mutations": [],
+      "incompatible_mutations": [],
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "ancient",
+      "name": "Ancient",
+      "emoji": "",
+      "multiplier": 7.5,
+      "source_weather": null,
+      "mutation_type": "admin",
+      "trigger": "During heavy rain there is a chance a pop up will say \"An ancient terror stirs...\" witch brings Cuthulu and when you attack it you might get this mutation",
+      "stacking_rule": "unknown",
+      "compatible_mutations": [],
+      "incompatible_mutations": [],
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
       ]
     }
   ],
@@ -1874,6 +2790,520 @@ window.GH_DATA = {
       "links": [
         "/calculator/",
         "/mutations/",
+        "/data/changelog/"
+      ]
+    },
+    {
+      "id": "2026-12-30-fandom-wiki-sync",
+      "date": "2026-12-30",
+      "game_version": null,
+      "verification_date": null,
+      "title": "Fandom Wiki sync: new plants and mutations included; values refreshed",
+      "summary": "Automated crawl of the Garden Horizons Fandom Wiki (MediaWiki API) found 13 changed field(s) and included 26 new plant(s) and 4 new mutation(s). Values remain Community Reported and are not verified in-game. Untracked wiki entries found (not included automatically): 15 plant page(s), 0 mutation row(s).",
+      "added_plants": [
+        "mango",
+        "bamboo",
+        "biohazard-melon",
+        "octobranch",
+        "lablush-berry",
+        "firefern",
+        "glowvein",
+        "lostlight",
+        "glowflower",
+        "bluerose",
+        "glowcorn",
+        "inferno-pepper",
+        "pineapple",
+        "lumenbark",
+        "lilystalk",
+        "cauliflower",
+        "night-lotus",
+        "comet-berry",
+        "radiant-petal",
+        "starvine",
+        "twisted-sunflower",
+        "roundmelon",
+        "titan-bloom",
+        "starlight-herb",
+        "saturn-vine",
+        "stellar-blossom"
+      ],
+      "removed_plants": [],
+      "updated_base_values": [
+        {
+          "plant_id": "goldenberry",
+          "previous": 55,
+          "current": 65,
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Community Reported from the Fandom Wiki; not verified in-game."
+        },
+        {
+          "plant_id": "beetroot",
+          "previous": 3750,
+          "current": 2000,
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Community Reported from the Fandom Wiki; not verified in-game."
+        },
+        {
+          "plant_id": "tomato",
+          "previous": 60,
+          "current": 120,
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Community Reported from the Fandom Wiki; not verified in-game."
+        },
+        {
+          "plant_id": "orange",
+          "previous": 1000,
+          "current": 1800,
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Community Reported from the Fandom Wiki; not verified in-game."
+        },
+        {
+          "plant_id": "olive",
+          "previous": 10000,
+          "current": 9000,
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Community Reported from the Fandom Wiki; not verified in-game."
+        },
+        {
+          "plant_id": "dawnblossom",
+          "previous": 12000,
+          "current": 11000,
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Community Reported from the Fandom Wiki; not verified in-game."
+        }
+      ],
+      "updated_mutation_multipliers": [
+        {
+          "mutation_id": "salad",
+          "previous": 20,
+          "current": 10,
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Community Reported from the Fandom Wiki; not verified in-game."
+        },
+        {
+          "mutation_id": "banned",
+          "previous": 20,
+          "current": 10,
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Community Reported from the Fandom Wiki; not verified in-game."
+        }
+      ],
+      "updated_weather_rules": [],
+      "updated_stacking_rules": [],
+      "updated_seed_costs": [],
+      "changes": [
+        {
+          "item": "plant corn base_weight",
+          "previous": "0.18",
+          "current": "0.09",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant goldenberry base_value",
+          "previous": "55",
+          "current": "65",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant beetroot base_value",
+          "previous": "3750",
+          "current": "2000",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant tomato base_value",
+          "previous": "60",
+          "current": "120",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant apple base_weight",
+          "previous": "0.17",
+          "current": "0.19",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant banana base_weight",
+          "previous": "0.15",
+          "current": "0.12",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant orange base_value",
+          "previous": "1000",
+          "current": "1800",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant olive base_value",
+          "previous": "10000",
+          "current": "9000",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant dawnfruit rarity",
+          "previous": "Special",
+          "current": "Legendary",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant dawnblossom rarity",
+          "previous": "Special",
+          "current": "Legendary",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant dawnblossom base_value",
+          "previous": "12000",
+          "current": "11000",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "mutation salad multiplier",
+          "previous": "20",
+          "current": "10",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki Mutations page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "mutation banned multiplier",
+          "previous": "20",
+          "current": "10",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki Mutations page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant mango added",
+          "previous": "Not tracked",
+          "current": "Mango added from the Fandom Wiki (rarity Legendary, base value 10000, base weight 0.25, seed cost 10000000)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant bamboo added",
+          "previous": "Not tracked",
+          "current": "Bamboo added from the Fandom Wiki (rarity Legendary, base value 70000, base weight 0.12, seed cost 175000)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant biohazard-melon added",
+          "previous": "Not tracked",
+          "current": "Biohazard Melon added from the Fandom Wiki (rarity Common, base value 28, base weight 0.2)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant octobranch added",
+          "previous": "Not tracked",
+          "current": "Octobranch added from the Fandom Wiki (rarity Legendary, base value 6000, base weight 0.2)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant lablush-berry added",
+          "previous": "Not tracked",
+          "current": "Lablush Berry added from the Fandom Wiki (rarity Uncommon, base value 55, base weight 0.02)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant firefern added",
+          "previous": "Not tracked",
+          "current": "Firefern added from the Fandom Wiki (rarity Rare, base value 300, base weight 0.09)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant glowvein added",
+          "previous": "Not tracked",
+          "current": "Glowvein added from the Fandom Wiki (rarity Legendary, base value 11000, base weight 0.08)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant lostlight added",
+          "previous": "Not tracked",
+          "current": "Lostlight added from the Fandom Wiki (rarity Common, base value 40, base weight 0.05)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant glowflower added",
+          "previous": "Not tracked",
+          "current": "Glowflower added from the Fandom Wiki (rarity Epic, base value 1400, base weight 0.08)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant bluerose added",
+          "previous": "Not tracked",
+          "current": "Bluerose added from the Fandom Wiki (rarity Legendary, base value 11500, base weight 0.06)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant glowcorn added",
+          "previous": "Not tracked",
+          "current": "Glowcorn added from the Fandom Wiki (rarity Uncommon, base value 35, base weight 0.06)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant inferno-pepper added",
+          "previous": "Not tracked",
+          "current": "Inferno Pepper added from the Fandom Wiki (rarity Rare, base value 280, base weight 0.1)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant pineapple added",
+          "previous": "Not tracked",
+          "current": "Pineapple added from the Fandom Wiki (rarity Mythical, base value 50000, base weight 0.25, seed cost 15000000)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant lumenbark added",
+          "previous": "Not tracked",
+          "current": "Lumenbark added from the Fandom Wiki (rarity Legendary, base value 12000, base weight 0.04)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant lilystalk added",
+          "previous": "Not tracked",
+          "current": "Lilystalk added from the Fandom Wiki (rarity Mythical, base value 14000, base weight 0.04)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant cauliflower added",
+          "previous": "Not tracked",
+          "current": "Cauliflower added from the Fandom Wiki (rarity Common, base value 90, base weight 0.1, seed cost 60)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant night-lotus added",
+          "previous": "Not tracked",
+          "current": "Night Lotus added from the Fandom Wiki (rarity Uncommon, base value 110, base weight 0.08)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant comet-berry added",
+          "previous": "Not tracked",
+          "current": "Comet Berry added from the Fandom Wiki (rarity Rare, base value 550, base weight 0.08)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant radiant-petal added",
+          "previous": "Not tracked",
+          "current": "Radiant Petal added from the Fandom Wiki (rarity Epic, base value 5000, base weight 0.4)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant starvine added",
+          "previous": "Not tracked",
+          "current": "Starvine added from the Fandom Wiki (rarity Rare, base value 360, base weight 0.05)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant twisted-sunflower added",
+          "previous": "Not tracked",
+          "current": "Twisted Sunflower added from the Fandom Wiki (rarity Common, base value 50, base weight 0.04)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant roundmelon added",
+          "previous": "Not tracked",
+          "current": "Roundmelon added from the Fandom Wiki (rarity Uncommon, base value 38, base weight 0.15)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant titan-bloom added",
+          "previous": "Not tracked",
+          "current": "Titan Bloom added from the Fandom Wiki (rarity Epic, base value 1600, base weight 0.12)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant starlight-herb added",
+          "previous": "Not tracked",
+          "current": "Starlight Herb added from the Fandom Wiki (rarity Common, base value 45, base weight 0.15)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant saturn-vine added",
+          "previous": "Not tracked",
+          "current": "Saturn Vine added from the Fandom Wiki (rarity Epic, base value 8000, base weight 0.1)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "plant stellar-blossom added",
+          "previous": "Not tracked",
+          "current": "Stellar Blossom added from the Fandom Wiki (rarity Mythical, base value 90000, base weight 0.05)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki plant page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "mutation strange added",
+          "previous": "Not tracked",
+          "current": "Strange ×2 added from the Fandom Wiki Mutations page (weather)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki Mutations page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "mutation void added",
+          "previous": "Not tracked",
+          "current": "Void ×4.5 added from the Fandom Wiki Mutations page (weather)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki Mutations page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "mutation party added",
+          "previous": "Not tracked",
+          "current": "Party ×11.5 added from the Fandom Wiki Mutations page (admin)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki Mutations page; Community Reported, not verified in-game."
+        },
+        {
+          "item": "mutation ancient added",
+          "previous": "Not tracked",
+          "current": "Ancient ×7.5 added from the Fandom Wiki Mutations page (admin)",
+          "source_ids": [
+            "fandom-wiki"
+          ],
+          "verification": "Automated crawl of the Fandom Wiki Mutations page; Community Reported, not verified in-game."
+        }
+      ],
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "links": [
+        "/plants/",
+        "/mutations/",
+        "/data/",
         "/data/changelog/"
       ]
     }

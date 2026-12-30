@@ -1,7 +1,7 @@
 'use strict';
 
 const { BASE_URL } = require('./html');
-const { statusLabel, sourceTypeLabel, sourceMap } = require('./data');
+const { statusLabel, sourceTypeLabel, sourceMap, sortChangelog } = require('./data');
 const { DATASETS, apiPaths } = require('./api');
 
 const PAGES = [
@@ -309,7 +309,7 @@ function renderLlmsFullTxt(data) {
   }
   lines.push('');
   lines.push('## Data Changelog');
-  for (const entry of [...data.dataChangeLog].sort((a, b) => b.date.localeCompare(a.date))) {
+  for (const entry of sortChangelog(data.dataChangeLog)) {
     lines.push(`### ${entry.date} — ${entry.title}`);
     lines.push(`- Game version: ${fmt(entry.game_version)}`);
     lines.push(`- Verification date: ${fmt(entry.verification_date)}`);

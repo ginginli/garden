@@ -76,6 +76,13 @@ function countByStatus(items, status) {
   return items.filter((item) => item.verification_status === status).length;
 }
 
+function sortChangelog(entries) {
+  return entries
+    .map((entry, index) => ({ entry, index }))
+    .sort((a, b) => b.entry.date.localeCompare(a.entry.date) || b.index - a.index)
+    .map(({ entry }) => entry);
+}
+
 function dataCoverage(data) {
   const combinations = data.mutationCombinations;
   return {
@@ -112,5 +119,6 @@ module.exports = {
   sourceTypeLabel,
   sourceMap,
   formatDate,
-  dataCoverage
+  dataCoverage,
+  sortChangelog
 };

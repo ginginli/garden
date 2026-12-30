@@ -24,7 +24,7 @@
   "citation_url": "https://gardenhorizons.org/api/data/mutations.json",
   "html_url": "https://gardenhorizons.org/mutations/",
   "license_url": "https://gardenhorizons.org/data/citation-policy/",
-  "record_count": 17,
+  "record_count": 21,
   "records": [
     {
       "id": "foggy",
@@ -368,7 +368,7 @@
       "id": "salad",
       "name": "Salad",
       "emoji": "🥗",
-      "multiplier": 20,
+      "multiplier": 10,
       "source_weather": null,
       "mutation_type": "admin",
       "trigger": "Admin-applied",
@@ -389,7 +389,7 @@
       "id": "banned",
       "name": "Banned",
       "emoji": "🚫",
-      "multiplier": 20,
+      "multiplier": 10,
       "source_weather": null,
       "mutation_type": "admin",
       "trigger": "Admin-applied",
@@ -404,6 +404,90 @@
       ],
       "notes": [
         "Legacy calculator value sourced from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "strange",
+      "name": "Strange",
+      "emoji": "",
+      "multiplier": 2,
+      "source_weather": null,
+      "mutation_type": "weather",
+      "trigger": "When there is a Strange Weather event, it might randomly mutate one of your plants with it.",
+      "stacking_rule": "unknown",
+      "compatible_mutations": [],
+      "incompatible_mutations": [],
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "void",
+      "name": "Void",
+      "emoji": "",
+      "multiplier": 4.5,
+      "source_weather": null,
+      "mutation_type": "weather",
+      "trigger": "When there is a Singularity event, it might randomly mutate one of your plants with it.",
+      "stacking_rule": "unknown",
+      "compatible_mutations": [],
+      "incompatible_mutations": [],
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "party",
+      "name": "Party",
+      "emoji": "",
+      "multiplier": 11.5,
+      "source_weather": null,
+      "mutation_type": "admin",
+      "trigger": "When there is a DJ Kine Weather, it gives a plant a Party Mutation.",
+      "stacking_rule": "unknown",
+      "compatible_mutations": [],
+      "incompatible_mutations": [],
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
+      ]
+    },
+    {
+      "id": "ancient",
+      "name": "Ancient",
+      "emoji": "",
+      "multiplier": 7.5,
+      "source_weather": null,
+      "mutation_type": "admin",
+      "trigger": "During heavy rain there is a chance a pop up will say \"An ancient terror stirs...\" witch brings Cuthulu and when you attack it you might get this mutation",
+      "stacking_rule": "unknown",
+      "compatible_mutations": [],
+      "incompatible_mutations": [],
+      "game_version": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "source_ids": [
+        "fandom-wiki"
+      ],
+      "notes": [
+        "Imported automatically from the Fandom Wiki; not independently verified in-game."
       ]
     }
   ]

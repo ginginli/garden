@@ -246,7 +246,7 @@ function render(ctx) {
     verification,
     faq: faqSection(faqItems, 'Mutation Stacking FAQ'),
     related: relatedPages(ctx, [
-      { href: '/mutations/', title: 'Mutation Database', description: 'All 17 mutations with multipliers, triggers, and sources.' },
+      { href: '/mutations/', title: 'Mutation Database', description: `All ${data.mutations.length} mutations with multipliers, triggers, and sources.` },
       { href: '/calculator/', title: 'Crop Value Calculator', description: 'Test single and stacked mutations with clear verification labels.' },
       { href: '/weather/', title: 'Weather Database', description: 'Which weather gives which mutation.' },
       { href: '/best-crops/', title: 'Best Crops', description: 'Best crops under mutation conditions.' },

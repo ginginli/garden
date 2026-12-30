@@ -19,7 +19,6 @@ const { formatDate, dataCoverage, sourceMap } = require('../lib/data');
 
 const ROUTE = '/mutations/';
 const TITLE = 'Garden Horizons Mutations – All Multipliers, Triggers, Combinations & Admin Mutations';
-const META_DESCRIPTION = 'Complete Garden Horizons mutation list: weather mutation multipliers, combination mutations, incompatible pairs, admin mutations, triggers, and verification status for all 17 documented mutations.';
 
 const TYPE_LABELS = { weather: 'Weather', combo: 'Combination', admin: 'Admin' };
 
@@ -31,7 +30,7 @@ function mutationName(data, id) {
 function acquisitionText(data, mutation) {
   if (mutation.mutation_type === 'weather') {
     const weather = data.weather.find((w) => w.id === mutation.source_weather);
-    return `Weather: ${weather ? weather.name : mutation.source_weather}`;
+    return `Weather: ${weather ? weather.name : mutation.source_weather || 'Not documented'}`;
   }
   if (mutation.mutation_type === 'combo') {
     return `Combination: ${mutation.trigger}`;
@@ -91,6 +90,7 @@ function render(ctx) {
   const data = ctx.data;
   const coverage = dataCoverage(data);
   const mutations = data.mutations;
+  const META_DESCRIPTION = `Complete Garden Horizons mutation list: weather mutation multipliers, combination mutations, incompatible pairs, admin mutations, triggers, and verification status for all ${mutations.length} documented mutations.`;
   const weatherMutations = mutations.filter((m) => m.mutation_type === 'weather');
   const comboMutations = mutations.filter((m) => m.mutation_type === 'combo');
   const adminMutations = mutations.filter((m) => m.mutation_type === 'admin');
@@ -138,7 +138,7 @@ function render(ctx) {
     'mutation-list',
     'All Mutation Multipliers',
     dataTable({
-      caption: 'All 17 documented Garden Horizons mutations. Click a mutation name to open its details below.',
+      caption: `All ${mutations.length} documented Garden Horizons mutations. Click a mutation name to open its details below.`,
       columns: ['Mutation', 'Multiplier', 'Type', 'How It Is Obtained', 'Trigger', 'Naturally Obtainable', 'Incompatible With', 'Verification Status'],
       rows: multiplierRows
     }) + `<p class="coverage-note">Multipliers multiply crop sell value directly when applied to a crop. Combining two mutations is not confirmed; see the <a href="/guides/mutation-stacking/">Mutation Stacking Guide</a>.</p>`
@@ -260,7 +260,7 @@ function render(ctx) {
   const mainHtml = answerPage({
     h1: 'Garden Horizons Mutations List & Multipliers',
     heroBadge: 'Mutation Database',
-    heroIntro: 'All 17 documented mutations with multipliers, triggers, combinations, incompatible pairs, and verification status.',
+    heroIntro: `All ${mutations.length} documented mutations with multipliers, triggers, combinations, incompatible pairs, and verification status.`,
     directAnswer,
     keyFacts,
     tool: dataCoveragePanel(data),
@@ -272,7 +272,7 @@ function render(ctx) {
       { href: '/guides/mutation-stacking/', title: 'Mutation Stacking Guide', description: 'How multiple mutations combine, with worked examples.' },
       { href: '/calculator/', title: 'Crop Value Calculator', description: 'Apply mutations, ripeness, variants, and weight to any plant.' },
       { href: '/weather/', title: 'Weather Database', description: 'Which weather gives which mutation.' },
-      { href: '/plants/', title: 'Plant Database', description: 'Base values and weights of all 26 plants.' },
+      { href: '/plants/', title: 'Plant Database', description: `Base values and weights of all ${data.plants.length} plants.` },
       { href: '/best-crops/', title: 'Best Crops', description: 'Best crops under mutation conditions.' },
       { href: '/data/verification/', title: 'Verification Status', description: 'Which data points still need in-game tests.' }
     ]),

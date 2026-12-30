@@ -24,7 +24,7 @@
   "citation_url": "https://gardenhorizons.org/api/data/seed-costs.json",
   "html_url": "https://gardenhorizons.org/seeds/",
   "license_url": "https://gardenhorizons.org/data/citation-policy/",
-  "record_count": 26,
+  "record_count": 52,
   "records": [
     {
       "plant_id": "carrot",
@@ -343,7 +343,7 @@
       "plant_name": "Dawn Fruit",
       "seed_cost": null,
       "acquisition": "Codes",
-      "rarity": "Special",
+      "rarity": "Legendary",
       "verification_status": "community_reported",
       "last_verified": null,
       "game_version": null,
@@ -356,7 +356,345 @@
       "plant_name": "Dawn Blossom",
       "seed_cost": null,
       "acquisition": "Dawn Pack",
-      "rarity": "Special",
+      "rarity": "Legendary",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "mango",
+      "plant_name": "Mango",
+      "seed_cost": 10000000,
+      "acquisition": "Not documented",
+      "rarity": "Legendary",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "bamboo",
+      "plant_name": "Bamboo",
+      "seed_cost": 175000,
+      "acquisition": "Not documented",
+      "rarity": "Legendary",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "biohazard-melon",
+      "plant_name": "Biohazard Melon",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Common",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "octobranch",
+      "plant_name": "Octobranch",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Legendary",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "lablush-berry",
+      "plant_name": "Lablush Berry",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Uncommon",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "firefern",
+      "plant_name": "Firefern",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Rare",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "glowvein",
+      "plant_name": "Glowvein",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Legendary",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "lostlight",
+      "plant_name": "Lostlight",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Common",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "glowflower",
+      "plant_name": "Glowflower",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Epic",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "bluerose",
+      "plant_name": "Bluerose",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Legendary",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "glowcorn",
+      "plant_name": "Glowcorn",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Uncommon",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "inferno-pepper",
+      "plant_name": "Inferno Pepper",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Rare",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "pineapple",
+      "plant_name": "Pineapple",
+      "seed_cost": 15000000,
+      "acquisition": "Not documented",
+      "rarity": "Mythical",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "lumenbark",
+      "plant_name": "Lumenbark",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Legendary",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "lilystalk",
+      "plant_name": "Lilystalk",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Mythical",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "cauliflower",
+      "plant_name": "Cauliflower",
+      "seed_cost": 60,
+      "acquisition": "Not documented",
+      "rarity": "Common",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "night-lotus",
+      "plant_name": "Night Lotus",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Uncommon",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "comet-berry",
+      "plant_name": "Comet Berry",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Rare",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "radiant-petal",
+      "plant_name": "Radiant Petal",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Epic",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "starvine",
+      "plant_name": "Starvine",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Rare",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "twisted-sunflower",
+      "plant_name": "Twisted Sunflower",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Common",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "roundmelon",
+      "plant_name": "Roundmelon",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Uncommon",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "titan-bloom",
+      "plant_name": "Titan Bloom",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Epic",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "starlight-herb",
+      "plant_name": "Starlight Herb",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Common",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "saturn-vine",
+      "plant_name": "Saturn Vine",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Epic",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "fandom-wiki"
+      ]
+    },
+    {
+      "plant_id": "stellar-blossom",
+      "plant_name": "Stellar Blossom",
+      "seed_cost": null,
+      "acquisition": "Not documented",
+      "rarity": "Mythical",
       "verification_status": "community_reported",
       "last_verified": null,
       "game_version": null,

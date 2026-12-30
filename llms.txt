@@ -9,8 +9,8 @@ Generated from the unified dataset in `/data/*.json`. This is an independent fan
 - Data status: Community Reported
 - Game version: Not recorded
 - Last verified: Not recorded
-- Plants: 26 documented (Community Reported: 26)
-- Mutations: 17 documented (Community Reported: 17)
+- Plants: 52 documented (Community Reported: 52)
+- Mutations: 21 documented (Community Reported: 21)
 - Growth stages: Community Reported: 3
 - Color variants: Community Reported: 3
 - Weather: Community Reported: 7
@@ -73,7 +73,7 @@ No numeric value is marked Verified. Treat all numeric values as Community Repor
 - Reported shop restock cycle: 5 minutes (Community Reported legacy report; not an official live feed).
 - Admin Abuse: next date not announced; reported Saturday schedule is Community Reported and unconfirmed.
 
-## Mutations (17)
+## Mutations (21)
 - Foggy: 1.25× (Fog event; weather: fog; Community Reported)
 - Soaked: 1.2× (Rain event; weather: rain; Community Reported)
 - Flooded: 1.75× (Rain event; weather: rain; Community Reported)
@@ -89,8 +89,12 @@ No numeric value is marked Verified. Treat all numeric values as Community Repor
 - Galactic: 5× (Admin-applied; Community Reported)
 - Nova: 6.5× (Admin-applied; Community Reported)
 - Meteoric: 10× (Admin-applied; Community Reported)
-- Salad: 20× (Admin-applied; Community Reported)
-- Banned: 20× (Admin-applied; Community Reported)
+- Salad: 10× (Admin-applied; Community Reported)
+- Banned: 10× (Admin-applied; Community Reported)
+- Strange: 2× (When there is a Strange Weather event, it might randomly mutate one of your plants with it.; Community Reported)
+- Void: 4.5× (When there is a Singularity event, it might randomly mutate one of your plants with it.; Community Reported)
+- Party: 11.5× (When there is a DJ Kine Weather, it gives a plant a Party Mutation.; Community Reported)
+- Ancient: 7.5× (During heavy rain there is a chance a pop up will say "An ancient terror stirs..." witch brings Cuthulu and when you attack it you might get this mutation; Community Reported)
 
 ## Codes
 ### Active (carried over from the legacy archive; not re-verified in-game)

@@ -192,7 +192,7 @@ function render(ctx) {
       { href: '/guides/make-money-fast/', title: 'Money Making Guide', description: 'Turn the profit rankings into early, mid, and late game strategies.' },
       { href: '/calculator/', title: 'Crop Value Calculator', description: 'Model custom weight, ripeness, variants, and mutations.' },
       { href: '/seeds/', title: 'Seed Database', description: 'Every documented seed cost and acquisition source.' },
-      { href: '/plants/', title: 'Plant Database', description: 'All 26 plants with base value and base weight.' },
+      { href: '/plants/', title: 'Plant Database', description: `All ${data.plants.length} plants with base value and base weight.` },
       { href: '/data/changelog/', title: 'Data Changelog', description: 'Track changes to the underlying profit data.' }
     ]),
     changelog: dataChangelogSection(ctx)

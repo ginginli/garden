@@ -374,7 +374,7 @@
         image.src = plant.image;
         image.alt = plant.name;
         image.onerror = function () { this.src = '/calculator/images/plants/Placeholder.webp'; };
-        document.getElementById('resultPlantName').textContent = plant.emoji + ' ' + plant.name;
+        document.getElementById('resultPlantName').textContent = (plant.emoji ? plant.emoji + ' ' : '') + plant.name;
         document.getElementById('resultSellPrice').textContent = result.finalValue.toLocaleString() + ' Shillings';
 
         var statusEl = document.getElementById('resultStatus');

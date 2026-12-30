@@ -26,7 +26,7 @@ function baseInput(overrides = {}) {
 }
 
 test('every plant has base value, base weight, seed cost, and Community Reported status', () => {
-  assert.equal(data.plants.length, 26);
+  assert.equal(data.plants.length, 52);
   for (const plant of data.plants) {
     assert.equal(typeof plant.base_value, 'number', `${plant.id} base_value`);
     assert.equal(typeof plant.base_weight, 'number', `${plant.id} base_weight`);
@@ -159,7 +159,7 @@ test('calculator page contains the required Direct Answer, metadata, formula, co
   assert.match(html, /<link rel="canonical" href="https:\/\/gardenhorizons\.org\/calculator\/">/);
   assert.match(html, /id="direct-answer"[\s\S]*The Garden Horizons Crop Value Calculator estimates crop selling value using the plant(?:&#39;|')s base value, crop weight, ripeness, color variant, and applicable mutations\./);
   assert.match(html, /id="data-coverage"/);
-  assert.match(html, /Plants<\/th><td>0 verified \/ 26 total known/);
+  assert.match(html, /Plants<\/th><td>0 verified \/ 52 total known/);
   assert.match(html, /id="formula"/);
   assert.match(html, /\(Weight ÷ Base Weight\)²/);
   assert.ok(html.indexOf('id="direct-answer"') < html.indexOf('id="calculator"'), 'Direct Answer appears before the calculator');

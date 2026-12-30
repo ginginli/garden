@@ -14,7 +14,7 @@ const {
   dataChangelogSection,
   answerPage
 } = require('../lib/components');
-const { formatDate, sourceMap } = require('../lib/data');
+const { formatDate, sourceMap, sortChangelog } = require('../lib/data');
 const { apiPaths, datasetEnvelope, DATASETS } = require('../lib/api');
 const {
   cropMetrics,
@@ -231,7 +231,7 @@ function render(ctx) {
   const weatherList = data.weather;
   const compatibility = data.mutationCombinations;
   const records = data.verificationRecords;
-  const changelog = [...data.dataChangeLog].sort((a, b) => b.date.localeCompare(a.date));
+  const changelog = sortChangelog(data.dataChangeLog);
   const cards = buildDataCards(data);
   const latestEntry = changelog[0];
   const sourceIdsUsed = [...new Set(DATASETS.flatMap((dataset) => envelopes[dataset.name].source_ids))];

@@ -1,7 +1,7 @@
 'use strict';
 
 const { escapeHtml, faqJsonLd } = require('./html');
-const { statusLabel, sourceTypeLabel, sourceMap, formatDate, dataCoverage } = require('./data');
+const { statusLabel, sourceTypeLabel, sourceMap, formatDate, dataCoverage, sortChangelog } = require('./data');
 
 function stripHtml(html) {
   return String(html)
@@ -166,7 +166,7 @@ function relatedPages(ctx, links, heading = 'Related Pages') {
 }
 
 function dataChangelogSection(ctx) {
-  const entries = [...ctx.data.dataChangeLog].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
+  const entries = sortChangelog(ctx.data.dataChangeLog).slice(0, 3);
   const items = entries
     .map((entry) => {
       const links = (entry.links || [])

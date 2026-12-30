@@ -18,7 +18,6 @@ const { formatDate, dataCoverage } = require('../lib/data');
 
 const ROUTE = '/plants/';
 const TITLE = 'Garden Horizons Plants List – Base Value, Weight, Seed Cost & Rarity';
-const META_DESCRIPTION = 'Browse all 26 documented Garden Horizons plants with base value, base weight, seed cost, rarity, growth stages, color variants, and verification status. Filter the plant database and load any plant into the crop value calculator.';
 
 const VALUE_RANGES = [
   { id: 'all', label: 'Any base value' },
@@ -73,12 +72,13 @@ function render(ctx) {
   const data = ctx.data;
   const coverage = dataCoverage(data);
   const plants = data.plants;
+  const META_DESCRIPTION = `Browse all ${plants.length} documented Garden Horizons plants with base value, base weight, seed cost, rarity, growth stages, color variants, and verification status. Filter the plant database and load any plant into the crop value calculator.`;
   const rarityCounts = [...new Set(plants.map((p) => p.rarity || 'Not documented'))]
     .map((rarity) => `${rarity}: ${plants.filter((p) => (p.rarity || 'Not documented') === rarity).length}`);
   const seedShopCount = plants.filter((p) => typeof p.seed_cost === 'number').length;
 
   const directAnswer = directAnswerHtml([
-    'Garden Horizons has 26 plants documented in the GardenHorizons.org Plant Database, listed below with base value, base weight, seed cost, rarity, growth stages, supported color variants, and verification status.',
+    `Garden Horizons has ${plants.length} plants documented in the GardenHorizons.org Plant Database, listed below with base value, base weight, seed cost, rarity, growth stages, supported color variants, and verification status.`,
     `All ${coverage.plants.total} plant entries are currently Community Reported from the Fandom Wiki (${coverage.plants.verified} Verified). Harvest type is not yet documented for any plant, so the Harvest Type column shows "Not documented" instead of guessing.`
   ]);
 
@@ -122,7 +122,7 @@ function render(ctx) {
                     <option value="Not documented">Not documented</option>
                 </select>
             </label>
-            <p class="filter-status" id="plantFilterStatus" aria-live="polite">Showing 26 of 26 plants</p>
+            <p class="filter-status" id="plantFilterStatus" aria-live="polite">Showing ${plants.length} of ${plants.length} plants</p>
         </div>`;
 
   const plantRowsHtml = plants.map((plant) => `<tr data-plant-row="true" data-name="${escapeHtml(plant.name.toLowerCase())}" data-rarity="${escapeHtml(plant.rarity || 'Not documented')}" data-value="${escapeHtml(plant.base_value)}" data-value-range="${valueRangeId(plant.base_value)}" data-harvest="${escapeHtml(plant.harvest_type || 'Not documented')}">
@@ -189,7 +189,7 @@ function render(ctx) {
   const verification = sourcesVerification(ctx, {
     sourceIds: ['fandom-wiki'],
     testMethod: 'No in-game test has been completed for plant base values, base weights, seed costs, or harvest types yet. Pending tests test-001 and test-007 to test-010 are listed in the verification records.',
-    evidence: '0 of 26 plant entries Verified; see the verification records for the planned in-game tests.',
+    evidence: `0 of ${plants.length} plant entries Verified; see the verification records for the planned in-game tests.`,
     knownExceptions: 'Harvest type is not documented for any plant. Seed cost is not documented for plants obtained from packs, codes, or events.'
   });
 
@@ -197,7 +197,7 @@ function render(ctx) {
     'known-exceptions',
     'Known Exceptions &amp; Missing Data',
     `<ul class="answer-list">
-            <li>Harvest Type is <code>null</code> for all 26 plants, so no repeat-harvest ranking is published.</li>
+            <li>Harvest Type is <code>null</code> for all ${plants.length} plants, so no repeat-harvest ranking is published.</li>
             <li>Seed Cost is <code>null</code> for pack, code, and event plants (${plants.length - seedShopCount} plants).</li>
             <li>Game Version and Last Verified are "Not recorded" because no versioned in-game test has been logged yet.</li>
             <li>Rarity labels come from the Fandom Wiki and have not been verified in-game.</li>

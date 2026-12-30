@@ -1,42 +1,42 @@
 {
   "/about/": {
-    "hash": "0c4b4f5bd3edb747f0df9d1a94f5677a48f68bf9efdbe81db374e5ffebf3ef5a",
+    "hash": "ae700cfb03837840aab664782de7118fa0567a2de087e87001003c074eb8eb50",
     "lastmod": "2026-12-30"
   },
   "/best-crops-for-profit/": {
-    "hash": "f07463c72cee2b340a4515486eda4c9855bc1c60463eb5c820faefaab612766c",
+    "hash": "493e8fb7e7bb63e3f9d6d22bfa119ee75facf466f6aeaf30d03a85996537aa15",
     "lastmod": "2026-12-30"
   },
   "/best-crops/": {
-    "hash": "7a82070ce667d6238aa7ad09c71dc59afa078334f6b763692e0e4a887444b393",
+    "hash": "4f3954c35e649854cec4473d86685bcc4bd181e568c772bbfcd7e08ea837d6b0",
     "lastmod": "2026-12-30"
   },
   "/calculator/": {
-    "hash": "5dd821f33befa1c1714fe412a7192f4e81addef32369027fed6587f0e7113ddc",
+    "hash": "1021f9806aff7dd3a5ae9cc91b9745d18f6e8a8e462e504513994c580f511778",
     "lastmod": "2026-12-30"
   },
   "/data/changelog/": {
-    "hash": "4779db4960939639f7d7dcb7cd28f237feb5b6be1570d9ed0c1af036e2edcb54",
+    "hash": "f23177563d144538d44432cdfe80d735d79adc10b5b7d0f59d16f3be38afceac",
     "lastmod": "2026-12-30"
   },
   "/data/citation-policy/": {
-    "hash": "d1a314263c750da44d4cf12fa594761d2beacb517953baa118c343e34f3ab2fb",
+    "hash": "1c7afc5e050583ac877c9340b4237f7cbd8ac73ad3ef970752bbdee094540b8e",
     "lastmod": "2026-12-30"
   },
   "/data/testing/": {
-    "hash": "07c6966c578adf6269f59e8ea1f8f54a18ac5c04b241e92156bc182e8bdddc41",
+    "hash": "0ffb782c20ea25072397d14d64b92019f8500cb0c60d5199d41f9e8742616c6e",
     "lastmod": "2026-12-30"
   },
   "/data/verification/": {
-    "hash": "7b1ad151d32e1001bece2f0a40a0809cc3e3d052f19182f58243b2d8646ad48d",
+    "hash": "5859ce485e152a338c52e003ece8912bf3abc471d1952b7a8ae0dd54ab99ea35",
     "lastmod": "2026-12-30"
   },
   "/data/": {
-    "hash": "49e18028cc7669ccb504eaa8268739e2874fa143a1aa251d025810254c837d81",
+    "hash": "c5b9ffdaa022d8ef8c0fcbaaf2c41d8fab43e50e955acad4150630d912f03736",
     "lastmod": "2026-12-30"
   },
   "/": {
-    "hash": "202424d278a68abc889e86125a73511429525e5320c5075e186289c6b3c0128a",
+    "hash": "2f84c82eb48c4ca095730fdba23bc65bb5c671fdcd5ab0895de1f9593fc0d830",
     "lastmod": "2026-12-30"
   },
   "/codes/": {
@@ -44,7 +44,7 @@
     "lastmod": "2026-12-30"
   },
   "/updates/": {
-    "hash": "9414dfc5415e6021f2e5c9012c59e072f91758bba917aab15be401c074a1a88a",
+    "hash": "33044dfb89bdf0e93d1c6339a71d70bd44cf0e4461220eb6ee893cffcd86bd42",
     "lastmod": "2026-12-30"
   },
   "/stock/": {
@@ -64,11 +64,11 @@
     "lastmod": "2026-12-30"
   },
   "/ph/": {
-    "hash": "e4260402d86644e3644c26d26c5e869d2e007ff7c5bc71db51b359286af5b767",
+    "hash": "97476bca2c4a85e890227952106a4855ae1d2d2eec95d33fb0b3bf3bf7ae4dc1",
     "lastmod": "2026-12-30"
   },
   "/ph/calculator/": {
-    "hash": "7998fa6768154b71924a69bbb3b021ede59b4860e83e1858414b9899b6ec3572",
+    "hash": "30233404fe6c259a3f1f6f55b241ee6315ab296ad739f75c251f8d2dac216d6e",
     "lastmod": "2026-12-30"
   },
   "/ph/codes/": {
@@ -80,7 +80,7 @@
     "lastmod": "2026-12-30"
   },
   "/ph/mutations/": {
-    "hash": "a1d61862c5c79bd859e96d87dfcb7d3ca75cfc4420dc908bb2ea7b11ddf03964",
+    "hash": "84634a1c91e7dcaf5b396ac1d5c04650bfbc2183a4656b91846604dd14295ed1",
     "lastmod": "2026-12-30"
   },
   "/ph/secrets/": {
@@ -92,7 +92,7 @@
     "lastmod": "2026-12-30"
   },
   "/ph/updates/": {
-    "hash": "69401fea13346a859f7153d6b7bbd935a2d378e3deec0acdb895e99d1e29622a",
+    "hash": "5fb0b2fbc64af0706a1aeab1019ed031e8270b8471d5601631c09332686772cd",
     "lastmod": "2026-12-30"
   },
   "/ph/adminabuse/": {
@@ -100,11 +100,11 @@
     "lastmod": "2026-12-30"
   },
   "/vn/": {
-    "hash": "9056f41b2cb39075257168d9177d918846115c35eea47d69f4a8dfd108ddc6b9",
+    "hash": "66707eeec169f79dff8fd6e83c1707b4e6bd7d4bba5544b49488f263848430a4",
     "lastmod": "2026-12-30"
   },
   "/vn/calculator/": {
-    "hash": "b6d32bbe6dc284cef1ba7f7cd7f76df037de4aa142832c771914b29bf7f48930",
+    "hash": "6944675744e21b8c4211cd96d7e05d6f153c7b3d149657d42873b46cccdcc10f",
     "lastmod": "2026-12-30"
   },
   "/vn/codes/": {
@@ -116,7 +116,7 @@
     "lastmod": "2026-12-30"
   },
   "/vn/mutations/": {
-    "hash": "a80d57363c9e2ade60decf99a2d1e392d4402c4e4491d7640d5d7a0428feeda1",
+    "hash": "f236a5826fd7ba589294f06604428203763434e429e854b418450c40fcd49018",
     "lastmod": "2026-12-30"
   },
   "/vn/secrets/": {
@@ -128,7 +128,7 @@
     "lastmod": "2026-12-30"
   },
   "/vn/updates/": {
-    "hash": "5381d54bb217df0dc53ad652b1a756d6231a5d1368b7dabd8a9ede7791ab1475",
+    "hash": "32ab902684fdc5d5004830cfdb87522ede95d817ab668ae931bc57b66d9c64d2",
     "lastmod": "2026-12-30"
   },
   "/vn/adminabuse/": {
@@ -136,27 +136,27 @@
     "lastmod": "2026-12-30"
   },
   "/guides/make-money-fast/": {
-    "hash": "c49306c1f00a906b5867769d7e37f7cf5be9980277a204371144fc275549b514",
+    "hash": "4cb370c23a64f7aa012f348fed297c6c47475bd41dfab525ef9cd531afa70180",
     "lastmod": "2026-12-30"
   },
   "/guides/mutation-stacking/": {
-    "hash": "a3d439f6e5b4b365a54b51db180ab47c1eeeee8adcc6265f8290ea20fe9680e3",
+    "hash": "4943162a9593c44a93c7917cac980b19e773ec888500a86dfb46cbebd9d26de7",
     "lastmod": "2026-12-30"
   },
   "/mutations/": {
-    "hash": "5badcbb3a5c38f2774b91751e5e9c99dccec0aa84784f2b0a99ee703d07b94f8",
+    "hash": "b4e1647912080852d7b8f453138acbdd384fac54c90c79e6dea0104ea9011abe",
     "lastmod": "2026-12-30"
   },
   "/plants/": {
-    "hash": "64afb7f6a0ebc0c7c7361a645d28adbbe4e8f81bdd693a20d898ef968e524802",
+    "hash": "ac3cd3b77630d9e25dc8c8b1bbdf8dd20f56e1cddaf8b5a1c667067b8f642ada",
     "lastmod": "2026-12-30"
   },
   "/seeds/": {
-    "hash": "fb7c1186d48f6fc49865c8b9f1d0c69594222bdde411a0481ad38d9f85b8028d",
+    "hash": "1fae7d5298e1c4b40105afb02b71e0171cf4ca5226947b78cad5917afaa40c88",
     "lastmod": "2026-12-30"
   },
   "/weather/": {
-    "hash": "2bbb594378b0861f31cba276dc9c935f5db6a2e71bda3e015db8b5982b848c61",
+    "hash": "c4db0c7b045116e98ca93bd7bd8c5fd56d46182beca127e3ab499210c76e0d50",
     "lastmod": "2026-12-30"
   }
 }
