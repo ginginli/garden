@@ -997,19 +997,33 @@
             }
         });
 
-        // Highlight current language based on URL
+        // Highlight the most specific language route that matches the current URL
         const currentPath = window.location.pathname;
         const langOptions = langDropdown.querySelectorAll('.lang-option');
+        let bestOption = null;
+        let bestHref = '';
         langOptions.forEach(option => {
+            option.classList.remove('active');
             const href = option.getAttribute('href');
-            if (currentPath === href || currentPath.startsWith(href)) {
-                option.classList.add('active');
-                const langCode = option.getAttribute('data-lang');
-                const langText = langSelectorBtn.querySelector('.lang-current-text');
-                if (langText) {
-                    langText.textContent = langCode.toUpperCase();
-                }
+            const matches = href === '/'
+                ? currentPath === '/'
+                : currentPath === href || currentPath.startsWith(href);
+            if (matches && href.length > bestHref.length) {
+                bestHref = href;
+                bestOption = option;
             }
         });
+        if (!bestOption) {
+            const prefix = currentPath.startsWith('/vn/') ? '/vn/' : currentPath.startsWith('/ph/') ? '/ph/' : '/';
+            bestOption = Array.from(langOptions).find(option => option.getAttribute('href') === prefix) || null;
+        }
+        if (bestOption) {
+            bestOption.classList.add('active');
+            const langCode = bestOption.getAttribute('data-lang');
+            const langText = langSelectorBtn.querySelector('.lang-current-text');
+            if (langText) {
+                langText.textContent = langCode.toUpperCase();
+            }
+        }
     }
 })();

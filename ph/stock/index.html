@@ -3,41 +3,89 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Garden Horizons Live Stock - Real-time na pag-update ng imbentaryo ng Bill's Seeds at Molly's Gear. Subaybayan ang stock tuwing 5 minuto.">
-    <meta name="keywords" content="garden horizons live stock filipino, bill seeds molly gear pilipinas, garden horizons stock tracker">
+    <meta name="description" content="Tapat na paliwanag ng stock ng shops sa Garden Horizons: reported na 5-minutong restock cycle, embedded na YouTube stream, walang automated na Discord o in-game feed, at weather mutation table.">
     <link rel="canonical" href="https://gardenhorizons.org/ph/stock/">
     <link rel="alternate" hreflang="en" href="https://gardenhorizons.org/stock/">
     <link rel="alternate" hreflang="tl" href="https://gardenhorizons.org/ph/stock/">
     <link rel="alternate" hreflang="vi" href="https://gardenhorizons.org/vn/stock/">
     <link rel="alternate" hreflang="x-default" href="https://gardenhorizons.org/stock/">
     <link rel="icon" type="image/png" href="/icon.png">
-    <title>Live Stock | Garden Horizons Filipino</title>
+    <link rel="apple-touch-icon" href="/icon.png">
+    <title>Live Stock | Garden Horizons</title>
     <link rel="stylesheet" href="/style.css">
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QYW046RLDK"></script>
-    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QYW046RLDK');</script>
-    <script src="https://analytics.ahrefs.com/analytics.js" data-key="qkyXit7blqJxnl5ayssTNA" async></script>
-    
-    <!-- Open Graph / Discord -->
+    <link rel="stylesheet" href="/answer-pages.css">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://gardenhorizons.org/ph/stock/#webpage",
+      "url": "https://gardenhorizons.org/ph/stock/",
+      "name": "Live Stock | Garden Horizons",
+      "description": "Tapat na paliwanag ng stock ng shops sa Garden Horizons: reported na 5-minutong restock cycle, embedded na YouTube stream, walang automated na Discord o in-game feed, at weather mutation table.",
+      "isPartOf": {
+        "@id": "https://gardenhorizons.org/#website"
+      },
+      "inLanguage": "tl"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Live ba ang stock page na ito?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hindi. May embedded third-party YouTube stream ang page; walang automated inventory feed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gaano kadalas nagre-restock ang shops?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ayon sa community reports, tuwing 5 minuto; hindi pa ito nasusubok in-game dito."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://gardenhorizons.org/ph/stock/">
-    <meta property="og:title" content="Live Stock | Garden Horizons Filipino">
-    <meta property="og:description" content="Garden Horizons Live Stock - Real-time na pag-update ng imbentaryo ng Bill's Seeds at Molly's Gear. Subaybayan ang stock tuwing 5 minuto.">
+    <meta property="og:title" content="Live Stock | Garden Horizons">
+    <meta property="og:description" content="Tapat na paliwanag ng stock ng shops sa Garden Horizons: reported na 5-minutong restock cycle, embedded na YouTube stream, walang automated na Discord o in-game feed, at weather mutation table.">
     <meta property="og:image" content="https://gardenhorizons.org/hero.webp">
-    <meta property="og:site_name" content="Garden Horizons">
+    <meta property="og:site_name" content="GardenHorizons.org">
     <meta property="og:locale" content="fil_PH">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Live Stock | Garden Horizons Filipino">
-    <meta name="twitter:description" content="Real-time na pag-update ng imbentaryo ng Bill's Seeds at Molly's Gear.">
+    <meta name="twitter:title" content="Live Stock | Garden Horizons">
+    <meta name="twitter:description" content="Tapat na paliwanag ng stock ng shops sa Garden Horizons: reported na 5-minutong restock cycle, embedded na YouTube stream, walang automated na Discord o in-game feed, at weather mutation table.">
     <meta name="twitter:image" content="https://gardenhorizons.org/hero.webp">
-    <!-- Google AdSense -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7293351660638119"
-         crossorigin="anonymous"></script>
+
+    <!-- Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QYW046RLDK"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-QYW046RLDK');
+    </script>
+    <script src="https://analytics.ahrefs.com/analytics.js" data-key="qkyXit7blqJxnl5ayssTNA" async></script>
 </head>
 <body>
     <header class="header">
         <div class="container header-inner">
-            <a href="/ph/" class="logo"><span class="text-green">Garden</span> <span class="text-orange">Horizons</span></a>
-            <nav class="nav-menu" aria-label="Main navigation">
+            <a href="/ph/" class="logo">
+                <span class="text-green">Garden</span> <span class="text-orange">Horizons</span>
+            </a>
+            <nav class="nav-menu" id="navMenu" aria-label="Pangunahing nabigasyon">
                 <a href="/ph/">Home</a>
                 <a href="/ph/stock/">Live Stock</a>
                 <a href="/ph/calculator/">Calculator</a>
@@ -53,10 +101,10 @@
                     <svg class="nav-search-icon" viewBox="0 0 24 24" width="18" height="18">
                         <path fill="currentColor" d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
                     </svg>
-                    <input type="text" class="nav-search-input" id="navSearchInput" placeholder="Search pages..." autocomplete="off">
+                    <input type="text" class="nav-search-input" id="navSearchInput" placeholder="Maghanap ng pahina..." autocomplete="off">
                     <kbd class="nav-search-kbd">Ctrl+K</kbd>
                 </div>
-                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <button class="menu-toggle" id="menuToggle" aria-label="Buksan/saralin ang menu">
                     <span></span>
                     <span></span>
                     <span></span>
@@ -64,74 +112,238 @@
             </div>
         </div>
     </header>
-    <div class="lang-selector" id="langSelector">
-        <a href="/stock/" style="padding: 8px 14px; background: rgba(248,245,238,0.92); color: #2d5541; border-radius: 20px; text-decoration: none; font-weight: 700; font-size: 0.85rem; border: 2px solid rgba(132,192,97,0.4);">🇺🇸 EN</a>
-        <a href="/ph/stock/" style="padding: 8px 14px; background: rgba(132,192,97,0.3); color: #2d5541; border-radius: 20px; text-decoration: none; font-weight: 700; font-size: 0.85rem; border: 2px solid rgba(132,192,97,0.6);">🇵🇭 FIL</a>
-        <a href="/vn/stock/" style="padding: 8px 14px; background: rgba(248,245,238,0.92); color: #2d5541; border-radius: 20px; text-decoration: none; font-weight: 700; font-size: 0.85rem; border: 2px solid rgba(132,192,97,0.4);">🇻🇳 VN</a>
-    </div>
-    <main>
-        <section class="stock-hero-section">
-            <div class="container">
-                <div class="section-header">
-                    <span class="badge">Live Updates</span>
-                    <h1>Garden Horizons <span class="text-green">Live Stock</span></h1>
-                    <p>Real-time na pag-update ng imbentaryo — huwag palampasin ang mga bihirang buto!</p>
-                </div>
-            </div>
-        </section>
-        <section class="stock-main-section">
-            <div class="container">
-                <div class="live-stream-section">
-                    <div class="stream-header">
-                        <div class="stream-title">
-                            <span class="live-indicator"></span>
-                            <h3>🔴 Garden Horizons Live Stock Stream</h3>
-                        </div>
-                        <p>Panoorin ang real-time na pag-update ng stock mula sa laro</p>
-                    </div>
-                    <div class="stream-container">
-                        <iframe src="https://www.youtube.com/embed/vx6sRp7sr2g?autoplay=1&mute=1" title="Garden Horizons Live Stock Stream" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                    </div>
-                </div>
-                <div class="features-grid" style="margin-top: 48px;">
-                    <div class="feature-card">
-                        <div class="card-icon">⏱️</div>
-                        <h3>Nag-restock Tuwing 5 Minuto</h3>
-                        <p>Ang Bill's Seed Shop at Molly's Gear Shop ay nag-restock nang sabay-sabay tuwing 5 minuto. Alamin kung ano ang available ngayon.</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="card-icon">🔔</div>
-                        <h3>Real-Time na Pag-update</h3>
-                        <p>Ang data ng stock ay kinukuha mula sa opisyal na Discord server ng Garden Horizons, tinitiyak na makikita mo ang pinakabagong impormasyon.</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="card-icon">📊</div>
-                        <h3>Inayos Ayon sa Bihirang Bagay</h3>
-                        <p>Ang mga item ay awtomatikong inayos ayon sa bihirang bagay, kaya ang pinaka-bihirang mga buto at kagamitan ay laging nasa itaas.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
 
-    <!-- SEO Text Section for Long Tail Keywords -->
-    <section class="section pt-0 pb-xl seo-text-section">
+<main>
+    <section class="stock-hero-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge">Community Reported na Cycle</span>
+          <h1>Garden Horizons <span class="text-green">Live Stock</span></h1>
+          <p>Community-reported na restock schedule, embedded stream, at weather planning data. Hindi ito opisyal na live inventory feed.</p>
+        </div>
+      </div>
+    </section>
+<section class="direct-answer" id="direct-answer" aria-label="Direktang Sagot">
         <div class="container">
-            <h2 class="seo-text-title">Garden Horizons Live Stock - Shop Tracker Guide</h2>
-            <div class="seo-text-content">
-                <p>Subaybayan ang <strong>Garden Horizons Live Stock</strong> sa real-time! Ang <strong>Bill's Seed Shop</strong> at <strong>Molly's Gear Shop</strong> ay nag-restock tuwing 5 minuto. Huwag palampasin ang mga bihirang buto tulad ng Tomato (x3 available)!</p>
-                <p>Ang mga shop sa Garden Horizons ay nag-restock tuwing 5 minuto. Gamitin ang aming live stock tracker para sa iyong farm timing. Tingnan ang aming <strong>Garden Horizons Calculator</strong> para malaman ang eksaktong halaga ng iyong crops!</p>
-                <p><strong>Popular na paghahanap:</strong> Garden Horizons live stock, bill seeds stock, molly gear stock, shop inventory, kailan nag-restock ang shop.</p>
-            </div>
+            <p class="direct-answer-label">Direktang Sagot</p>
+            <p>Hindi available ang live public feed ng shop stock ng Garden Horizons sa site na ito. Ayon sa community reports, nagre-restock ang Bill&#39;s Seed Shop at Molly&#39;s Gear Shop tuwing 5 minuto, at maaaring ipakita ng embedded YouTube stream sa ibaba ang kasalukuyang stock kapag live. Hindi kumukuha ang page na ito ng inventory mula sa Discord o sa laro. Gamitin ang stream, buksan ang laro, o tingnan ang weather mutation table; Community Reported ang restock timing.</p>
         </div>
     </section>
 
-    <footer class="footer"><div class="container"><div class="footer-content">
-        <p>&copy; 2026 Garden Horizons Fan Site.</p>
-        <p class="disclaimer">Hindi opisyal na fan site. Hindi kami kaanib ng Roblox Corporation.</p>
-    </div></div></footer>
+    <section class="answer-section">
+      <div class="container">
+        <div class="section-header"><h2>Mahahalagang Katotohanan</h2></div>
+        <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Reported na Restock Cycle</th><td>Tuwing 5 minuto (Community Reported)</td></tr>
+                <tr><th scope="row">Automated Live Feed</th><td>Wala</td></tr>
+                <tr><th scope="row">Stream</th><td>Embedded YouTube stream (third-party)</td></tr>
+                <tr><th scope="row">Huling Beripikado</th><td>Hindi naitala</td></tr>
+                <tr><th scope="row">Status ng Data</th><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="live-stream-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Live Stream</h2>
+          <p>Third-party na YouTube embed; maaaring offline o lumang footage ang ipakita.</p>
+        </div>
+        <div class="stream-container">
+          <iframe src="https://www.youtube.com/embed/vx6sRp7sr2g?autoplay=1&mute=1" title="Garden Horizons Live Stock Stream" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="stock-features-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Paano Gumagana ang Stock Cycle</h2>
+          <p>Ano ang kaya at hindi kaya sabihin ng page na ito.</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card"><div class="card-icon">⏱️</div><h3>5-Minutong Shop Cycle</h3><p>Ayon sa community reports, nagre-restock ang dalawang shop tuwing 5 minuto. Hindi nakatala dito ang eksaktong reset time, kaya mag-check in-game o manood ng stream.</p></div>
+          <div class="feature-card"><div class="card-icon">📺</div><h3>Embedded Stream, Hindi API</h3><p>Ang YouTube player ay third-party embed. Hindi binabasa ng site na ito ang game memory, Discord messages, o private stock API.</p></div>
+          <div class="feature-card"><div class="card-icon">🌤️</div><h3>Magplano Gamit ang Weather Data</h3><p>Gamitin ang weather table sa ibaba para makita kung aling mutations ang naka-map sa bawat panahon. Lahat ng mappings ay Community Reported.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="weather-mutations" class="answer-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Pag-map ng Panahon at Mutation</h2>
+          <p>Mula sa unified dataset; lahat ng row ay Community Reported hanggang masubukan.</p>
+        </div>
+        <div class="table-scroll">
+            <table class="data-table">
+                <caption>Mga weather mutation mapping</caption>
+                <thead><tr><th scope="col">Panahon</th><th scope="col">Mutation</th><th scope="col">Multiplier</th><th scope="col">Status</th></tr></thead>
+                <tbody>
+                <tr><td>☀️ Sunny</td><td>—</td><td>—</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td>🌫️ Fog</td><td>🌫️ Foggy</td><td>1.25×</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td>🌧️ Rain</td><td>💧 Soaked, 🌊 Flooded</td><td>1.2×, 1.75×</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td>❄️ Snowstorm</td><td>❄️ Chilled, ⛄ Snowy</td><td>1.5×, 2×</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td>🏜️ Sandstorm</td><td>🏜️ Sandy</td><td>2.5×</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td>⛈️ Storm</td><td>⚡ Shocked</td><td>4.5×</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                <tr><td>🌠 Starfall</td><td>⭐ Starstruck</td><td>6.5×</td><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p><a href="/weather/">Buksan ang buong Weather Database →</a> o <a href="/ph/calculator/">gamitin ang Calculator →</a></p>
+      </div>
+    </section>
+
+    <section class="stock-how-to-section">
+      <div class="container">
+        <div class="section-header"><h2>Paano Tingnan ang Stock</h2></div>
+        <div class="steps-container">
+          <div class="step-card"><div class="step-number">1</div><h3>Buksan ang Stream</h3><p>Panoorin ang embedded player, kung live, para makita kung ano ang nasa shop ng streamer.</p></div>
+          <div class="step-card"><div class="step-number">2</div><h3>I-verify In-Game</h3><p>Buksan ang Garden Horizons at tingnan nang direkta ang Bill&#39;s Seed Shop o Molly&#39;s Gear Shop. Ang laro ang authoritative source.</p></div>
+          <div class="step-card"><div class="step-number">3</div><h3>Planuhin ang Mutation</h3><p>Tingnan ang weather mapping at calculator bago bumili ng seeds para sa mutation plan.</p></div>
+        </div>
+      </div>
+    </section>
+<section id="faq" class="answer-section faq-section">
+        <div class="container">
+            <div class="section-header"><h2>Mga Madalas na Tanong</h2></div>
+            <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Live ba ang stock page na ito?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Hindi. May embedded third-party YouTube stream ang page na maaaring live o hindi. Walang automated inventory feed ang site na ito.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Gaano kadalas nagre-restock ang shops?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Ayon sa community reports, tuwing 5 minuto. Community Reported ang timing na iyon at hindi pa nasusubok in-game sa site na ito.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Saan makikita ang epekto ng panahon?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Tingnan ang weather mapping table sa itaas at ang Weather Database. Lahat ng mappings ay kasalukuyang Community Reported.</p>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+<section id="verification" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Mga Pinagmulan at Beripikasyon</h2></div>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Bersyon ng Laro</th><td>Hindi naitala</td></tr>
+                <tr><th scope="row">Huling Beripikado</th><td>Hindi naitala</td></tr>
+                <tr><th scope="row">Paraan ng Pagsubok</th><td>Wala pang naitalang in-game na paraan ng pagsubok para sa pahinang ito. Ang mga value at status ay mula sa community-reported na lumang content.</td></tr>
+                <tr><th scope="row">Uri ng Pinagmulan</th><td>GardenHorizons.org legacy page archive <span class="source-type">(Community Report)</span><br><a href="https://garden-horizons.fandom.com/wiki/" target="_blank" rel="noopener">Garden Horizons Wiki (Fandom)</a> <span class="source-type">(Community Report)</span></td></tr>
+                <tr><th scope="row">Ebidensya</th><td>Wala pang naitalang ebidensya ng in-game test. Tingnan ang verification records para sa nakatakdang pagsubok.</td></tr>
+                <tr><th scope="row">Kilalang Pagbubukod</th><td>Inaangkin ng lumang page na may real-time feed mula sa Discord at nakatagong tracker na automatic na nag-uupdate. Walang ganoong feed sa repository na ito, kaya tinanggal ang claim at ang mga nakatagong placeholder.</td></tr>
+                <tr><th scope="row">Status ng Data</th><td>Community Reported</td></tr>
+                </tbody>
+            </table>
+        </div>
+        </div>
+    </section>
+<section id="related" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Mga Kaugnay na Pahina</h2></div>
+            <div class="related-grid">
+            <a class="related-card" href="/weather/">
+                <strong>Database ng Panahon</strong>
+                <span>Lahat ng panahon at community-reported na mutations</span>
+            </a>
+            <a class="related-card" href="/seeds/">
+                <strong>Database ng Buto</strong>
+                <span>Seed costs at market plant values</span>
+            </a>
+            <a class="related-card" href="/ph/calculator/">
+                <strong>Calculator ng Halaga</strong>
+                <span>Tantyahin ang halaga bago bumili sa restock</span>
+            </a>
+            <a class="related-card" href="/ph/mutations/">
+                <strong>Database ng Mutations</strong>
+                <span>Multipliers, triggers, at stacking notes</span>
+            </a>
+            </div>
+        </div>
+    </section>
+  </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-entity">
+                <p>Ang GardenHorizons.org ay independiyenteng Garden Horizons game data, calculator, at strategy resource para sa mga Roblox players.</p>
+            </div>
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>Mga Pangunahing Pahina</h4>
+                    <div class="footer-links">
+                    <a href="/ph/calculator/">Calculator ng Halaga</a>
+                    <a href="/plants/">Database ng Halaman</a>
+                    <a href="/ph/mutations/">Database ng Mutations</a>
+                    <a href="/best-crops/">Pinakamahusay na Pananim</a>
+                    <a href="/ph/codes/">Mga Aktibong Code</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Mga Gabay at Ranggo</h4>
+                    <div class="footer-links">
+                    <a href="/best-crops-for-profit/">Ranggo ng Kita</a>
+                    <a href="/guides/make-money-fast/">Gabay sa Pagkita</a>
+                    <a href="/guides/mutation-stacking/">Gabay sa Mutation Stacking</a>
+                    <a href="/weather/">Database ng Panahon</a>
+                    <a href="/seeds/">Database ng Buto</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Data at Beripikasyon</h4>
+                    <div class="footer-links">
+                    <a href="/data/">Dataset ng Data ng Laro</a>
+                    <a href="/data/changelog/">Changelog ng Data</a>
+                    <a href="/data/testing/">Ebidensya ng Pagsubok</a>
+                    <a href="/data/verification/">Status ng Beripikasyon</a>
+                    <a href="/data/citation-policy/">Patakaran sa Pagsipi</a>
+                    <a href="/about/">Tungkol at Mga Patakaran</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 GardenHorizons.org. Lahat ng karapatan ay nakalaan.</p>
+                <p class="disclaimer">Hindi opisyal na fan site ang pahinang ito para sa Garden Horizons. Hindi kami kaanib, inendorso, o sponsor ng Roblox Corporation. &quot;Roblox&quot; ay rehistradong trademark ng Roblox Corporation.</p>
+            </div>
+        </div>
+    </footer>
+    <div class="lang-selector" id="langSelector" aria-label="Pumili ng wika">
+        <button class="lang-selector-btn" id="langSelectorBtn">
+            <span class="lang-current-flag">🇵🇭</span>
+            <span class="lang-current-text">FIL</span>
+            <span class="lang-arrow">▾</span>
+        </button>
+        <div class="lang-dropdown" id="langDropdown">
+            <a href="/stock/" class="lang-option" data-lang="en">🇺🇸 English</a>
+            <a href="/ph/stock/" class="lang-option active" data-lang="fil">🇵🇭 Filipino</a>
+            <a href="/vn/stock/" class="lang-option" data-lang="vi">🇻🇳 Tiếng Việt</a>
+        </div>
+    </div>
     <script src="/main.js"></script>
     <script src="/search.js"></script>
     <script src="/highlight.js"></script>
+
 </body>
 </html>

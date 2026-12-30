@@ -18,7 +18,8 @@ const DATA_FILES = {
   gameVersions: 'game-versions.json',
   stackingRules: 'stacking-rules.json',
   verificationRecords: 'verification-records.json',
-  dataChangeLog: 'data-change-log.json'
+  dataChangeLog: 'data-change-log.json',
+  codes: 'codes.json'
 };
 
 const STATUS_LABELS = {

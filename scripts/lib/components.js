@@ -25,10 +25,10 @@ function section(id, heading, innerHtml, extraClass = '') {
     </section>`;
 }
 
-function directAnswerHtml(paragraphs) {
-  return `<section class="direct-answer" id="direct-answer" aria-label="Direct answer">
+function directAnswerHtml(paragraphs, label = 'Direct Answer') {
+  return `<section class="direct-answer" id="direct-answer" aria-label="${escapeHtml(label)}">
         <div class="container">
-            <p class="direct-answer-label">Direct Answer</p>
+            <p class="direct-answer-label">${escapeHtml(label)}</p>
             ${paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('\n            ')}
         </div>
     </section>`;

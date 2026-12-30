@@ -3,40 +3,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Magpadala ng feedback tungkol sa Garden Horizons Fan Site - Mag-ulat ng bugs, magmungkahi ng features, o ibahagi ang iyong mga saloobin.">
+    <meta name="description" content="Magpadala ng feedback, bug report, feature request, o data correction sa GardenHorizons.org na may ebidensya para sa review.">
     <link rel="canonical" href="https://gardenhorizons.org/ph/feedback/">
     <link rel="alternate" hreflang="en" href="https://gardenhorizons.org/feedback/">
     <link rel="alternate" hreflang="tl" href="https://gardenhorizons.org/ph/feedback/">
     <link rel="alternate" hreflang="vi" href="https://gardenhorizons.org/vn/feedback/">
     <link rel="alternate" hreflang="x-default" href="https://gardenhorizons.org/feedback/">
     <link rel="icon" type="image/png" href="/icon.png">
-    <title>Feedback | Garden Horizons Filipino</title>
+    <link rel="apple-touch-icon" href="/icon.png">
+    <title>Feedback | Garden Horizons</title>
     <link rel="stylesheet" href="/style.css">
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QYW046RLDK"></script>
-    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QYW046RLDK');</script>
-    <script src="https://analytics.ahrefs.com/analytics.js" data-key="qkyXit7blqJxnl5ayssTNA" async></script>
-    
-    <!-- Open Graph / Discord -->
+    <link rel="stylesheet" href="/answer-pages.css">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://gardenhorizons.org/ph/feedback/#webpage",
+      "url": "https://gardenhorizons.org/ph/feedback/",
+      "name": "Feedback | Garden Horizons",
+      "description": "Magpadala ng feedback, bug report, feature request, o data correction sa GardenHorizons.org na may ebidensya para sa review.",
+      "isPartOf": {
+        "@id": "https://gardenhorizons.org/#website"
+      },
+      "inLanguage": "tl"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Paano mag-report ng maling numero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gamitin ang form at isama ang page o dataset, kasalukuyang value, naobserbahang value, game version, petsa, at ebidensya."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Awtomatikong magiging Verified ba ang report ko?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hindi. Sinusuri ang mga report at kailangan ng test evidence bago maging Verified ang isang value."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "ContactPage",
+      "@id": "https://gardenhorizons.org/ph/feedback/#contact",
+      "url": "https://gardenhorizons.org/ph/feedback/",
+      "name": "Feedback | Garden Horizons"
+    }
+  ]
+}
+    </script>
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://gardenhorizons.org/ph/feedback/">
-    <meta property="og:title" content="Feedback | Garden Horizons Filipino">
-    <meta property="og:description" content="Magpadala ng feedback tungkol sa Garden Horizons Fan Site - Mag-ulat ng bugs, magmungkahi ng features, o ibahagi ang iyong mga saloobin.">
+    <meta property="og:title" content="Feedback | Garden Horizons">
+    <meta property="og:description" content="Magpadala ng feedback, bug report, feature request, o data correction sa GardenHorizons.org na may ebidensya para sa review.">
     <meta property="og:image" content="https://gardenhorizons.org/hero.webp">
-    <meta property="og:site_name" content="Garden Horizons">
+    <meta property="og:site_name" content="GardenHorizons.org">
     <meta property="og:locale" content="fil_PH">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Feedback | Garden Horizons Filipino">
-    <meta name="twitter:description" content="Magpadala ng feedback tungkol sa Garden Horizons Fan Site.">
+    <meta name="twitter:title" content="Feedback | Garden Horizons">
+    <meta name="twitter:description" content="Magpadala ng feedback, bug report, feature request, o data correction sa GardenHorizons.org na may ebidensya para sa review.">
     <meta name="twitter:image" content="https://gardenhorizons.org/hero.webp">
-    <!-- Google AdSense -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7293351660638119"
-         crossorigin="anonymous"></script>
+
+    <!-- Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QYW046RLDK"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-QYW046RLDK');
+    </script>
+    <script src="https://analytics.ahrefs.com/analytics.js" data-key="qkyXit7blqJxnl5ayssTNA" async></script>
 </head>
 <body>
     <header class="header">
         <div class="container header-inner">
-            <a href="/ph/" class="logo"><span class="text-green">Garden</span> <span class="text-orange">Horizons</span></a>
-            <nav class="nav-menu" aria-label="Main navigation">
+            <a href="/ph/" class="logo">
+                <span class="text-green">Garden</span> <span class="text-orange">Horizons</span>
+            </a>
+            <nav class="nav-menu" id="navMenu" aria-label="Pangunahing nabigasyon">
                 <a href="/ph/">Home</a>
                 <a href="/ph/stock/">Live Stock</a>
                 <a href="/ph/calculator/">Calculator</a>
@@ -52,10 +107,10 @@
                     <svg class="nav-search-icon" viewBox="0 0 24 24" width="18" height="18">
                         <path fill="currentColor" d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
                     </svg>
-                    <input type="text" class="nav-search-input" id="navSearchInput" placeholder="Search pages..." autocomplete="off">
+                    <input type="text" class="nav-search-input" id="navSearchInput" placeholder="Maghanap ng pahina..." autocomplete="off">
                     <kbd class="nav-search-kbd">Ctrl+K</kbd>
                 </div>
-                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <button class="menu-toggle" id="menuToggle" aria-label="Buksan/saralin ang menu">
                     <span></span>
                     <span></span>
                     <span></span>
@@ -63,63 +118,208 @@
             </div>
         </div>
     </header>
-    <div class="lang-selector" id="langSelector">
-        <a href="/feedback/" style="padding: 8px 14px; background: rgba(248,245,238,0.92); color: #2d5541; border-radius: 20px; text-decoration: none; font-weight: 700; font-size: 0.85rem; border: 2px solid rgba(132,192,97,0.4);">🇺🇸 EN</a>
-        <a href="/ph/feedback/" style="padding: 8px 14px; background: rgba(132,192,97,0.3); color: #2d5541; border-radius: 20px; text-decoration: none; font-weight: 700; font-size: 0.85rem; border: 2px solid rgba(132,192,97,0.6);">🇵🇭 FIL</a>
-        <a href="/vn/feedback/" style="padding: 8px 14px; background: rgba(248,245,238,0.92); color: #2d5541; border-radius: 20px; text-decoration: none; font-weight: 700; font-size: 0.85rem; border: 2px solid rgba(132,192,97,0.4);">🇻🇳 VN</a>
-    </div>
+
+<main>
     <section class="hero-section" style="min-height: 40vh; padding-top: 100px; padding-bottom: 20px;">
+      <div class="container">
+        <div class="hero-content" style="grid-template-columns: 1fr; text-align: center; padding: 0 24px;">
+          <div class="hero-text" style="text-align: center;">
+            <h1 style="font-size: 2.5rem; margin-bottom: 20px;">Feedback sa Garden Horizons Fan Site</h1>
+            <p style="font-size: 1.15rem; color: var(--clr-text-muted);">Mag-report ng bug, magtama ng data value, magmungkahi ng feature, o magbahagi ng feedback tungkol sa fan site na ito.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+<section class="direct-answer" id="direct-answer" aria-label="Direktang Sagot">
         <div class="container">
-            <div class="hero-content" style="grid-template-columns: 1fr; text-align: center; padding: 0 24px;">
-                <div class="hero-text" style="text-align: center;">
-                    <h1 style="font-size: 2.5rem; margin-bottom: 20px;">💬 Feedback</h1>
-                    <p style="font-size: 1.15rem; color: var(--clr-text-muted);">May mungkahi ka ba, nakahanap ng bug, o gusto mong ibahagi ang iyong mga saloobin? Gusto naming marinig ka!</p>
+            <p class="direct-answer-label">Direktang Sagot</p>
+            <p>Gamitin ang feedback form sa page na ito para mag-report ng bug, magmungkahi ng feature, magtama ng data value, o magbahagi ng general feedback tungkol sa GardenHorizons.org. Para sa data corrections, isama ang page o dataset, kasalukuyang value, naobserbahang value, game version, petsa, at screenshot o video evidence para masuri ang report. Hindi awtomatikong binabago ng feedback ang dataset; sinusuri ang corrections ayon sa correction policy at verification status labels.</p>
+        </div>
+    </section>
+
+    <section class="answer-section">
+      <div class="container">
+        <div class="section-header"><h2>Mahahalagang Katotohanan</h2></div>
+        <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Form Handler</th><td>Formspree</td></tr>
+                <tr><th scope="row">Kinakailangang Field</th><td>Mensahe</td></tr>
+                <tr><th scope="row">Awtomatikong Pagbabago sa Data</th><td>Wala</td></tr>
+                <tr><th scope="row">Status ng Data</th><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="answer-section" id="feedback-form">
+      <div class="container">
+        <div style="max-width: 700px; margin: 0 auto; background: var(--bg-glass); border: 2px solid var(--border-glass); border-radius: 20px; padding: 40px; backdrop-filter: blur(12px);">
+          <form action="https://formspree.io/f/mojnzlwq" method="POST" id="feedbackForm">
+            <input type="hidden" name="_subject" value="GardenHorizons.org feedback">
+            <input type="hidden" name="_next" value="https://gardenhorizons.org/ph/feedback/?sent=1">
+            <div style="margin-bottom: 24px;">
+              <label for="email" style="display: block; color: #fff; font-weight: 600; margin-bottom: 8px; font-size: 1rem;">Ang Email Mo (Opsyonal)</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" style="width: 100%; background: rgba(0, 0, 0, 0.3); border: 2px solid var(--border-glass); border-radius: 12px; padding: 12px 16px; color: #fff; font-size: 1rem; font-family: inherit;">
+            </div>
+            <div style="margin-bottom: 24px;">
+              <label for="message" style="display: block; color: #fff; font-weight: 600; margin-bottom: 8px; font-size: 1rem;">Ang Mensahe Mo <span style="color: #ff6b6b;">*</span></label>
+              <textarea id="message" name="message" required rows="8" placeholder="Ikwento ang nasa isip mo, kasama ang page, naobserbahang value, petsa, at ebidensya para sa data corrections..." style="width: 100%; background: rgba(0, 0, 0, 0.3); border: 2px solid var(--border-glass); border-radius: 12px; padding: 12px 16px; color: #fff; font-size: 1rem; font-family: inherit; resize: vertical;"></textarea>
+            </div>
+            <button type="submit" style="width: 100%; background: var(--clr-green-main); color: #fff; border: none; border-radius: 12px; padding: 16px; font-size: 1.1rem; font-weight: 700; cursor: pointer; transition: all 0.3s ease; font-family: inherit;">Ipadala ang Feedback</button>
+            <div id="successMessage" style="display: none; margin-top: 20px; padding: 16px; background: rgba(132, 192, 97, 0.2); border: 2px solid rgba(132, 192, 97, 0.5); border-radius: 12px; color: var(--clr-green-main); text-align: center;">✅ Salamat! Matagumpay na naipadala ang feedback mo.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="answer-section" style="background: rgba(0, 0, 0, 0.2);">
+      <div class="container">
+        <div class="section-header"><h2>Ano ang maibabahagi mo?</h2></div>
+        <div class="theories-grid">
+          <div class="theory-card">
+            <div class="theory-header"><span class="theory-icon">🐛</span><h3>Bug Reports</h3></div>
+            <p>May sirang bagay sa site? Isama ang page at kung ano ang inaasahan mong makita.</p>
+          </div>
+          <div class="theory-card">
+            <div class="theory-header"><span class="theory-icon">📊</span><h3>Mga Data Correction</h3></div>
+            <p>Isama ang dataset o page, kasalukuyang value, naobserbahang value, game version, petsa, at screenshot o video evidence.</p>
+          </div>
+          <div class="theory-card">
+            <div class="theory-header"><span class="theory-icon">💡</span><h3>Mga Feature Request</h3></div>
+            <p>Magmungkahi ng tool, page, o dataset improvement na makakatulong sa players.</p>
+          </div>
+          <div class="theory-card">
+            <div class="theory-header"><span class="theory-icon">💬</span><h3>Pangkalahatang Feedback</h3></div>
+            <p>Ibahagi ang saloobin tungkol sa tools, wording, o usability ng site.</p>
+          </div></div>
+      </div>
+    </section>
+
+    <section id="correction-policy" class="what-is-section">
+      <div class="container">
+        <div class="section-header"><h2>Paano Sinusuri ang Data Corrections</h2></div>
+        <div class="what-is-content">
+          <p>Sinusuri ang correction report ayon sa correction policy, source policy, at verification records bago baguhin ang anumang value sa dataset. Mapapalitan lamang ang Community Reported values ng Verified values kapag may naitalang in-game test na may ebidensya.</p>
+          <p>Basahin ang mga patakaran: <a href="/data/citation-policy/">Patakaran sa Pagsipi</a>, <a href="/data/verification/">Status ng Beripikasyon</a>, <a href="/about/">Tungkol at Mga Patakaran</a>.</p>
+        </div>
+      </div>
+    </section>
+<section id="faq" class="answer-section faq-section">
+        <div class="container">
+            <div class="section-header"><h2>Mga Madalas na Tanong</h2></div>
+            <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Paano mag-report ng maling numero?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Gamitin ang form at isama ang page o dataset, kasalukuyang value, naobserbahang value, game version, petsa, at screenshot o video evidence.</p>
                 </div>
             </div>
-        </div>
-    </section>
-    <section style="padding: 40px 0 80px;">
-        <div class="container">
-            <div style="max-width: 700px; margin: 0 auto; background: var(--bg-glass); border: 2px solid var(--border-glass); border-radius: 20px; padding: 40px; backdrop-filter: blur(12px);">
-                <form action="https://formspree.io/f/mojnzlwq" method="POST" id="feedbackForm">
-                    <div style="margin-bottom: 24px;">
-                        <label for="email" style="display: block; color: #fff; font-weight: 600; margin-bottom: 8px;">Email (Opsyonal)</label>
-                        <input type="email" id="email" name="email" placeholder="your@email.com" style="width: 100%; background: rgba(0,0,0,0.3); border: 2px solid var(--border-glass); border-radius: 12px; padding: 12px 16px; color: #fff; font-size: 1rem; font-family: inherit;">
-                    </div>
-                    <div style="margin-bottom: 24px;">
-                        <label for="message" style="display: block; color: #fff; font-weight: 600; margin-bottom: 8px;">Mensahe <span style="color: #ff6b6b;">*</span></label>
-                        <textarea id="message" name="message" required rows="8" placeholder="Sabihin mo sa amin ang iyong iniisip..." style="width: 100%; background: rgba(0,0,0,0.3); border: 2px solid var(--border-glass); border-radius: 12px; padding: 12px 16px; color: #fff; font-size: 1rem; font-family: inherit; resize: vertical;"></textarea>
-                    </div>
-                    <button type="submit" style="width: 100%; background: var(--clr-green-main); color: #fff; border: none; border-radius: 12px; padding: 16px; font-size: 1.1rem; font-weight: 700; cursor: pointer; font-family: inherit;">Ipadala ang Feedback</button>
-                    <div id="successMessage" style="display: none; margin-top: 20px; padding: 16px; background: rgba(132,192,97,0.2); border: 2px solid rgba(132,192,97,0.5); border-radius: 12px; color: var(--clr-green-main); text-align: center;">✅ Salamat! Natanggap na ang iyong feedback.</div>
-                </form>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Awtomatikong magiging Verified ba ang report ko?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Hindi. Sinusuri ang mga report at kailangan ng test evidence bago maging Verified ang isang value. Hanggang noon, mananatili itong Community Reported o Unverified.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Gaano kabilis ang reply?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Walang garantisadong response time. Nakatala ang mga valid correction sa data changelog kapag naisama na.</p>
+                </div>
+            </div>
             </div>
         </div>
     </section>
-
-    <!-- SEO Text Section for Long Tail Keywords -->
-    <section class="section pt-0 pb-xl seo-text-section">
+<section id="related" class="answer-section">
         <div class="container">
-            <h2 class="seo-text-title">Garden Horizons Feedback - Makipag-ugnayan sa Amin</h2>
-            <div class="seo-text-content">
-                <p>Pinahahalagahan namin ang iyong <strong>Garden Horizons feedback</strong>! Tulungan kaming mapabuti ang Garden Horizons Fan Site sa pamamagitan ng pag-uulat ng bugs, pagmumungkahi ng features, o pagbabahagi ng iyong mga saloobin.</p>
-                <p>May ideas para sa bagong features? Nakatagpo ng issue sa aming <strong>Garden Horizons Calculator</strong> o <strong>Live Stock Tracker</strong>? Ipaalam mo sa amin!</p>
-                <p><strong>Popular na paghahanap:</strong> Garden Horizons feedback, contact Garden Horizons, bug report, feature request.</p>
+            <div class="section-header"><h2>Mga Kaugnay na Pahina</h2></div>
+            <div class="related-grid">
+            <a class="related-card" href="/data/verification/">
+                <strong>Status ng Beripikasyon</strong>
+                <span>Kasalukuyang test queue at status labels</span>
+            </a>
+            <a class="related-card" href="/data/citation-policy/">
+                <strong>Patakaran sa Pagsipi</strong>
+                <span>Paano mag-cite ng data at mag-report ng error</span>
+            </a>
+            <a class="related-card" href="/about/">
+                <strong>Tungkol at Mga Patakaran</strong>
+                <span>Editorial, correction, at source policies</span>
+            </a>
             </div>
         </div>
     </section>
+  </main>
 
-    <footer class="footer"><div class="container"><div class="footer-content">
-        <p>&copy; 2026 Garden Horizons Fan Site.</p>
-        <p class="disclaimer">Hindi opisyal na fan site. Hindi kami kaanib ng Roblox Corporation.</p>
-    </div></div></footer>
-    <script>
-        document.getElementById('feedbackForm').addEventListener('submit', function() {
-            setTimeout(() => { document.getElementById('successMessage').style.display = 'block'; this.reset(); }, 1000);
-        });
-    </script>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-entity">
+                <p>Ang GardenHorizons.org ay independiyenteng Garden Horizons game data, calculator, at strategy resource para sa mga Roblox players.</p>
+            </div>
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>Mga Pangunahing Pahina</h4>
+                    <div class="footer-links">
+                    <a href="/ph/calculator/">Calculator ng Halaga</a>
+                    <a href="/plants/">Database ng Halaman</a>
+                    <a href="/ph/mutations/">Database ng Mutations</a>
+                    <a href="/best-crops/">Pinakamahusay na Pananim</a>
+                    <a href="/ph/codes/">Mga Aktibong Code</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Mga Gabay at Ranggo</h4>
+                    <div class="footer-links">
+                    <a href="/best-crops-for-profit/">Ranggo ng Kita</a>
+                    <a href="/guides/make-money-fast/">Gabay sa Pagkita</a>
+                    <a href="/guides/mutation-stacking/">Gabay sa Mutation Stacking</a>
+                    <a href="/weather/">Database ng Panahon</a>
+                    <a href="/seeds/">Database ng Buto</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Data at Beripikasyon</h4>
+                    <div class="footer-links">
+                    <a href="/data/">Dataset ng Data ng Laro</a>
+                    <a href="/data/changelog/">Changelog ng Data</a>
+                    <a href="/data/testing/">Ebidensya ng Pagsubok</a>
+                    <a href="/data/verification/">Status ng Beripikasyon</a>
+                    <a href="/data/citation-policy/">Patakaran sa Pagsipi</a>
+                    <a href="/about/">Tungkol at Mga Patakaran</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 GardenHorizons.org. Lahat ng karapatan ay nakalaan.</p>
+                <p class="disclaimer">Hindi opisyal na fan site ang pahinang ito para sa Garden Horizons. Hindi kami kaanib, inendorso, o sponsor ng Roblox Corporation. &quot;Roblox&quot; ay rehistradong trademark ng Roblox Corporation.</p>
+            </div>
+        </div>
+    </footer>
+    <div class="lang-selector" id="langSelector" aria-label="Pumili ng wika">
+        <button class="lang-selector-btn" id="langSelectorBtn">
+            <span class="lang-current-flag">🇵🇭</span>
+            <span class="lang-current-text">FIL</span>
+            <span class="lang-arrow">▾</span>
+        </button>
+        <div class="lang-dropdown" id="langDropdown">
+            <a href="/feedback/" class="lang-option" data-lang="en">🇺🇸 English</a>
+            <a href="/ph/feedback/" class="lang-option active" data-lang="fil">🇵🇭 Filipino</a>
+            <a href="/vn/feedback/" class="lang-option" data-lang="vi">🇻🇳 Tiếng Việt</a>
+        </div>
+    </div>
     <script src="/main.js"></script>
     <script src="/search.js"></script>
     <script src="/highlight.js"></script>
+    <script>(function(){var form=document.getElementById('feedbackForm');var success=document.getElementById('successMessage');if(!form||!success)return;if(new URLSearchParams(window.location.search).get('sent')==='1'){success.style.display='block';form.reset();}})();</script>
 </body>
 </html>

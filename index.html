@@ -3,8 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Garden Horizons - The ultimate Roblox farming experience with 5-minute shop cycles, dynamic weather, crop mutations, and real botanical learning. Plant, harvest, and build your garden empire!">
-    <meta name="keywords" content="Garden Horizons, Roblox, farming game, Grow a Garden, crop mutations, weather system, Flora Diary, Roblox farming, Bill's Seed Shop, Molly's Gear Shop, Lush crops, FOGGY mutations, FLOODED mutations">
+    <meta name="description" content="Independent Garden Horizons fan resource with a crop value calculator, mutation database, weather mappings, seed costs, codes, and clearly labeled verification status.">
     <link rel="canonical" href="https://gardenhorizons.org/">
     <link rel="alternate" hreflang="en" href="https://gardenhorizons.org/">
     <link rel="alternate" hreflang="tl" href="https://gardenhorizons.org/ph/">
@@ -12,102 +11,88 @@
     <link rel="alternate" hreflang="x-default" href="https://gardenhorizons.org/">
     <link rel="icon" type="image/png" href="/icon.png">
     <link rel="apple-touch-icon" href="/icon.png">
-    <title>Garden Horizons | The Ultimate Roblox Farming Experience</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Garden Horizons | Crop Calculator, Mutations &amp; Game Data</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/answer-pages.css">
 
-    <!-- Open Graph / Discord -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://gardenhorizons.org/">
-    <meta property="og:title" content="Garden Horizons | The Ultimate Roblox Farming Experience">
-    <meta property="og:description" content="Free profit calculator, live stock tracker, active codes & event countdowns for Garden Horizons on Roblox. 5-minute shop cycles, weather events & crop mutations!">
-    <meta property="og:image" content="https://gardenhorizons.org/hero.webp">
-    <meta property="og:site_name" content="Garden Horizons">
-    <meta property="og:locale" content="en_US">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Garden Horizons | The Ultimate Roblox Farming Experience">
-    <meta name="twitter:description" content="Free profit calculator, live stock tracker, active codes & event countdowns for Garden Horizons on Roblox.">
-    <meta name="twitter:image" content="https://gardenhorizons.org/hero.webp">
-
-    <!-- Schema.org Structured Data -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
       "@context": "https://schema.org",
-      "@graph": [
+      "@type": "WebPage",
+      "@id": "https://gardenhorizons.org/#webpage",
+      "url": "https://gardenhorizons.org/",
+      "name": "Garden Horizons | Crop Calculator, Mutations & Game Data",
+      "description": "Independent Garden Horizons fan resource with a crop value calculator, mutation database, weather mappings, seed costs, codes, and clearly labeled verification status.",
+      "isPartOf": {
+        "@id": "https://gardenhorizons.org/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
         {
-          "@type": "WebSite",
-          "@id": "https://gardenhorizons.org/#website",
-          "name": "Garden Horizons",
-          "url": "https://gardenhorizons.org/",
-          "description": "The ultimate fan resource for Garden Horizons on Roblox — live stock tracker, crop value calculator, active codes, and event countdowns.",
-          "potentialAction": {
-            "@type": "SearchAction",
-            "target": "https://gardenhorizons.org/?q={search_term_string}",
-            "query-input": "required name=search_term_string"
+          "@type": "Question",
+          "name": "How often do shops restock?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Community reports say Bill's Seed Shop and Molly's Gear Shop restock every 5 minutes. This site does not have an official live feed."
           }
         },
         {
-          "@type": "Organization",
-          "@id": "https://gardenhorizons.org/#organization",
-          "name": "Garden Horizons Fan Site",
-          "url": "https://gardenhorizons.org/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://gardenhorizons.org/icon.png"
-          },
-          "sameAs": []
+          "@type": "Question",
+          "name": "What do weather events do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The legacy mapping is: Fog -> Foggy 1.25×; Rain -> Soaked 1.2×, Flooded 1.75×; Snowstorm -> Chilled 1.5×, Snowy 2×; Sandstorm -> Sandy 2.5×; Storm -> Shocked 4.5×; Starfall -> Starstruck 6.5×. These are Community Reported."
+          }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://gardenhorizons.org/#webpage",
-          "url": "https://gardenhorizons.org/",
-          "name": "Garden Horizons | The Ultimate Roblox Farming Experience",
-          "description": "Garden Horizons is the ultimate Roblox farming experience with 5-minute shop cycles, dynamic weather, crop mutations, and real botanical learning.",
-          "isPartOf": { "@id": "https://gardenhorizons.org/#website" },
-          "about": { "@id": "https://gardenhorizons.org/#organization" },
-          "inLanguage": "en"
+          "@type": "Question",
+          "name": "What is the Lush ripeness stage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In the legacy calculator, Lush is the highest ripeness stage at 3× selling value. That multiplier is Community Reported."
+          }
         },
         {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "How often do shops restock in Garden Horizons?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Both Bill's Seed Shop and Molly's Gear Shop in Garden Horizons restock every 5 minutes. Stock is limited — Tomato seeds might only have x3 available, so check back frequently!"
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What do weather events do in Garden Horizons?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Rain gives +25% growth and FLOODED mutations. Fog gives +1x boost and FOGGY mutations. Storm gives +2x boost with rare mutations. Snow slows growth but creates CHILLED variants."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the Lush ripeness stage in Garden Horizons?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Crops in Garden Horizons continue ripening beyond harvest-ready. 'Lush' is the peak ripeness stage that gives 3x selling value. You can harvest early or wait for maximum profit."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is Garden Horizons free to play?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes! Garden Horizons is completely free to play on Roblox. Success comes from timing, strategy, and dedication — no paywalls or premium advantages."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Is Garden Horizons free to play?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The official Roblox listing is free to join. Optional in-game purchases may exist."
+          }
         }
       ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://gardenhorizons.org/#website",
+      "url": "https://gardenhorizons.org/",
+      "name": "GardenHorizons.org",
+      "inLanguage": "en"
     }
+  ]
+}
     </script>
-    
-    <!-- Google tag (gtag.js) -->
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gardenhorizons.org/">
+    <meta property="og:title" content="Garden Horizons | Crop Calculator, Mutations &amp; Game Data">
+    <meta property="og:description" content="Independent Garden Horizons fan resource with a crop value calculator, mutation database, weather mappings, seed costs, codes, and clearly labeled verification status.">
+    <meta property="og:image" content="https://gardenhorizons.org/hero.webp">
+    <meta property="og:site_name" content="GardenHorizons.org">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Garden Horizons | Crop Calculator, Mutations &amp; Game Data">
+    <meta name="twitter:description" content="Independent Garden Horizons fan resource with a crop value calculator, mutation database, weather mappings, seed costs, codes, and clearly labeled verification status.">
+    <meta name="twitter:image" content="https://gardenhorizons.org/hero.webp">
+
+    <!-- Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-QYW046RLDK"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -116,18 +101,15 @@
       gtag('config', 'G-QYW046RLDK');
     </script>
     <script src="https://analytics.ahrefs.com/analytics.js" data-key="qkyXit7blqJxnl5ayssTNA" async></script>
-    <!-- Google AdSense -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7293351660638119"
-         crossorigin="anonymous"></script>
 </head>
 <body>
     <header class="header">
         <div class="container header-inner">
-            <a href="#" class="logo">
+            <a href="/" class="logo">
                 <span class="text-green">Garden</span> <span class="text-orange">Horizons</span>
             </a>
             <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
-                <a href="#hero">Home</a>
+                <a href="/">Home</a>
                 <a href="/stock/">Live Stock</a>
                 <a href="/calculator/">Calculator</a>
                 <a href="/codes/">Codes</a>
@@ -154,317 +136,328 @@
         </div>
     </header>
 
-    <main>
-        <section id="hero" class="hero-section">
-            <div class="container">
-                <div class="hero-content">
-                    <div class="hero-text">
-                        <span class="badge">Official Roblox Experience</span>
-                        <h1><span class="text-green">Garden</span> <span class="text-orange">Horizons</span></h1>
-                        <p>Garden Horizons is the ultimate Roblox farming experience. Start with a plot of dirt and a handful of seeds. Plant crops, tend your garden, and watch things grow - but pay attention. Weather changes, mutations happen, and no two farms end up the same in Garden Horizons!</p>
-                        <div class="hero-actions">
-                            <a href="https://www.roblox.com/games/130594398886540/Garden-Horizons" target="_blank" class="btn btn-primary btn-large">Join Garden Horizons</a>
-                        </div>
-                    </div>
-                    
-                    <div class="hero-image">
-                        <img src="hero.webp" alt="Garden Horizons Gameplay - Roblox farming experience with crops, weather events and mutations" width="600" height="400" loading="eager">
-                    </div>
+<main>
+    <section id="hero" class="hero-section">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <span class="badge">Independent Fan Resource</span>
+            <h1><span class="text-green">Garden</span> <span class="text-orange">Horizons</span></h1>
+            <p>Garden Horizons is a Roblox farming experience where you plant crops, track weather-driven mutations, and harvest at peak ripeness. GardenHorizons.org is an independent fan resource that explains the crop value calculator, mutation data, and verification status in one place.</p>
+            <div class="hero-actions">
+              <a href="https://www.roblox.com/games/130594398886540/Garden-Horizons" target="_blank" rel="noopener" class="btn btn-primary btn-large">Join Garden Horizons</a>
+              <a href="/calculator/" class="btn btn-secondary btn-large">Open Calculator</a>
+            </div>
+          </div>
+          <div class="hero-image">
+            <img src="/hero.webp" alt="Garden Horizons gameplay with crops, weather events and mutations" width="600" height="400" loading="eager">
+          </div>
+        </div>
+      </div>
+    </section>
+<section class="direct-answer" id="direct-answer" aria-label="Direct Answer">
+        <div class="container">
+            <p class="direct-answer-label">Direct Answer</p>
+            <p>Garden Horizons is a Roblox farming game built around planting seeds, timing harvests across ripeness stages, and chasing weather-based mutations. GardenHorizons.org is an independent fan resource that explains the crop value calculator, mutation multipliers, weather mappings, seed costs, codes, and stock cycles in one place. All numeric values currently come from community-reported legacy data and are labeled Community Reported until an in-game test is recorded. Check the verification status before relying on a value.</p>
+        </div>
+    </section>
+
+    <section class="mythical-banner-section">
+      <div class="container">
+        <div class="mythical-banner">
+          <div class="banner-content">
+            <span class="banner-badge">Community Reported</span>
+            <h2 class="banner-title">
+              <span>The Mythical Update</span>
+              <a href="/updates/" class="mythical-title-link"><span>Details</span><span>→</span></a>
+            </h2>
+            <p class="banner-description">The legacy Updates page reported this update on March 14, 2026. Event details are community-reported and not independently verified.</p>
+            <div class="banner-actions">
+              <a href="/updates/" class="btn btn-primary">Read Updates</a>
+              <a href="/codes/" class="btn btn-secondary">View Codes</a>
+            </div>
+          </div>
+          <div class="banner-visual">
+            <img src="/update.png" alt="The Mythical Update reported banner for Garden Horizons" width="400" height="300" class="banner-image" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-nav-section">
+      <div class="container">
+        <div class="quick-nav-grid">
+          <a href="/calculator/" class="quick-nav-card calculator-card"><div class="quick-nav-icon" aria-hidden="true">💰</div><h3>Calculator</h3><p>Value &amp; profit</p><span class="quick-nav-badge">Popular</span></a>
+          <a href="/stock/" class="quick-nav-card stock-card"><div class="quick-nav-icon" aria-hidden="true">📊</div><h3>Live Stock</h3><p>Stream &amp; restock cycle</p><span class="quick-nav-badge">5-min cycle</span></a>
+          <a href="/codes/" class="quick-nav-card codes-card"><div class="quick-nav-icon" aria-hidden="true">🎁</div><h3>Codes</h3><p>Free rewards</p><span class="quick-nav-badge">1 Active</span></a>
+          <a href="/adminabuse/" class="quick-nav-card event-card"><div class="quick-nav-icon" aria-hidden="true">⚡</div><h3>Admin Abuse</h3><p>Event status</p><span class="quick-nav-badge">Date TBA</span></a>
+          <a href="/mutations/" class="quick-nav-card mutations-card"><div class="quick-nav-icon" aria-hidden="true">🧬</div><h3>Mutations</h3><p>Crop variants</p></a>
+          <a href="/secrets/" class="quick-nav-card secrets-card"><div class="quick-nav-icon" aria-hidden="true">🔍</div><h3>Secrets</h3><p>Hidden content</p></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="answer-section">
+      <div class="container">
+        <div class="section-header"><h2>Key Facts</h2></div>
+        <div class="container"><div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Data Status</th><td>Community Reported</td></tr>
+                <tr><th scope="row">Active Codes Listed</th><td>1 (Community Reported)</td></tr>
+                <tr><th scope="row">Plants Documented</th><td>26</td></tr>
+                <tr><th scope="row">Mutations Documented</th><td>17</td></tr>
+                <tr><th scope="row">Last Verified</th><td>Not recorded</td></tr>
+                </tbody>
+            </table>
+        </div></div>
+      </div>
+    </section>
+
+    <section id="features" class="features-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Features about Garden Horizons</h2>
+          <p>A living farming world where timing, weather, and mutations shape every harvest.</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card shop-card">
+            <div class="card-icon">⏱️</div>
+            <h3>The 5-Minute Rush</h3>
+            <p>Community reports describe a fast shop cycle with 5-minute restocks at Bill&#39;s Seed Shop and Molly&#39;s Gear Shop. These timers are a visual aid, not an official game clock.</p>
+            <div class="shop-status">
+              <div class="shop-item"><div><strong>🌱 Bill's Seed Shop</strong></div><div class="timer-badge" id="seed-timer">05:00</div></div>
+              <div class="shop-item"><div><strong>🔧 Molly's Gear Shop</strong></div><div class="timer-badge text-orange" id="gear-timer">05:00</div></div>
+            </div>
+          </div>
+          <div class="feature-card">
+            <div class="card-icon">🌫️</div>
+            <h3>Dynamic Weather</h3>
+            <p>Community-reported weather mappings: Fog -&gt; Foggy 1.25×; Rain -&gt; Soaked 1.2×, Flooded 1.75×; Snowstorm -&gt; Chilled 1.5×, Snowy 2×; Sandstorm -&gt; Sandy 2.5×; Storm -&gt; Shocked 4.5×; Starfall -&gt; Starstruck 6.5×. All multipliers are Community Reported.</p>
+          </div>
+          <div class="feature-card">
+            <div class="card-icon">📖</div>
+            <h3>Flora Diary &amp; Progression</h3>
+            <p>Community pages describe a Flora Diary, quests, and leaderboards. Check the official Roblox listing for the current feature set; this site focuses on verifiable data and clearly labeled estimates.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="what-is" class="what-is-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>What is Garden Horizons?</h2>
+          <p>A Roblox farming adventure where every harvest decision matters.</p>
+        </div>
+        <div class="what-is-content">
+          <p>Garden Horizons is a Roblox farming experience where you choose a plot, plant seeds, and grow crops through ripeness stages. The legacy calculations list these stages as Unripe 1×, Ripened 2×, Lush 3×, all Community Reported and not independently verified in-game.</p>
+          <p>Weather is tied to mutations in the unified dataset: Fog -&gt; Foggy 1.25×; Rain -&gt; Soaked 1.2×, Flooded 1.75×; Snowstorm -&gt; Chilled 1.5×, Snowy 2×; Sandstorm -&gt; Sandy 2.5×; Storm -&gt; Shocked 4.5×; Starfall -&gt; Starstruck 6.5×. Every mutation multiplier is currently Community Reported, so treat calculator results as estimates until tests are recorded.</p>
+          <p>The game page and community reports also mention a Flora Diary, quests, and leaderboards. This fan site does not claim those features as independently verified; it records the data and links to sources.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-to" class="how-to-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>How to Play Garden Horizons</h2>
+          <p>Three steps to start farming, with seed costs labeled as reported values.</p>
+        </div>
+        <div class="steps-container">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <h3>Choose &amp; Plant</h3>
+            <p>Choose a plot and buy starter seeds. The legacy data lists Carrot seed cost at 20 Shillings (Community Reported).</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <h3>Tend &amp; Ripen</h3>
+            <p>Water crops and watch the ripeness stages. The legacy calculator applies 2× for Ripened and 3× for Lush; both multipliers are Community Reported.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <h3>Harvest &amp; Expand</h3>
+            <p>Harvest at peak ripeness, sell, and reinvest. Reported seed costs include Banana 30000 and Plum 60000 Shillings. Use the calculator to compare estimated profit.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="why-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Why Garden Horizons?</h2>
+          <p>Strategy, timing, and a mutation system that keeps farms varied.</p>
+        </div>
+        <div class="why-grid">
+          <div class="why-card"><div class="why-icon">⚡</div><h3>Fast-Paced Economy</h3><p>Community reports describe 5-minute shop cycles and limited stock. Check the current stock in-game or on the embedded stream.</p></div>
+          <div class="why-card"><div class="why-icon">📈</div><h3>Ripeness Strategy</h3><p>Each ripeness stage changes estimated value. Decide whether to harvest early or wait for the Lush multiplier.</p></div>
+          <div class="why-card"><div class="why-icon">🎓</div><h3>Flora Diary</h3><p>Community pages mention botanical facts and diary entries. Use the official game page for the current in-game text.</p></div>
+          <div class="why-card"><div class="why-icon">🎲</div><h3>Mutation System</h3><p>Weather triggers documented mutations such as Fog -&gt; Foggy 1.25×; Rain -&gt; Soaked 1.2×, Flooded 1.75×; Snowstorm -&gt; Chilled 1.5×, Snowy 2×; Sandstorm -&gt; Sandy 2.5×; Storm -&gt; Shocked 4.5×; Starfall -&gt; Starstruck 6.5×. These mappings are Community Reported and may change with updates.</p></div>
+        </div>
+      </div>
+    </section>
+<section id="faq" class="answer-section faq-section">
+        <div class="container">
+            <div class="section-header"><h2>FAQ</h2></div>
+            <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    How often do shops restock?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Community reports say Bill&#39;s Seed Shop and Molly&#39;s Gear Shop restock every 5 minutes. This site does not have an official live feed; check in-game or the stream page.</p>
                 </div>
             </div>
-        </section>
-
-        <!-- Mythical Update Banner -->
-        <section class="mythical-banner-section">
-            <div class="container">
-                <div class="mythical-banner">
-                    <div class="banner-content">
-                        <span class="banner-badge">🔴 Live Update</span>
-                        <h2 class="banner-title">
-                            <span>The Mythical Update</span>
-                            <a href="/updates/" class="mythical-title-link">
-                                <span>Details</span>
-                                <span>→</span>
-                            </a>
-                        </h2>
-                        <p class="banner-description">Something ancient has awoken. The Kraken emerges this Saturday!</p>
-                        <div class="banner-actions">
-                            <a href="/adminabuse/" class="btn btn-primary">View Countdown</a>
-                            <a href="/codes/" class="btn btn-secondary">Get Codes</a>
-                        </div>
-                    </div>
-                    <div class="banner-visual">
-                        <img src="/update.png" alt="The Mythical Update for Garden Horizons - featuring Kraken event, IGMA agents, and new mythical rewards" width="400" height="300" class="banner-image">
-                    </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    What do weather events do?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>The legacy mapping is: Fog -&gt; Foggy 1.25×; Rain -&gt; Soaked 1.2×, Flooded 1.75×; Snowstorm -&gt; Chilled 1.5×, Snowy 2×; Sandstorm -&gt; Sandy 2.5×; Storm -&gt; Shocked 4.5×; Starfall -&gt; Starstruck 6.5×. These are Community Reported, not in-game verified.</p>
                 </div>
             </div>
-        </section>
-
-        <!-- Quick Navigation Cards -->
-        <section class="quick-nav-section">
-            <div class="container">
-                <div class="quick-nav-grid">
-                    <a href="/calculator/" class="quick-nav-card calculator-card">
-                        <div class="quick-nav-icon" aria-hidden="true">💰</div>
-                        <h3>Calculator</h3>
-                        <p>Value & profit</p>
-                        <span class="quick-nav-badge">Popular</span>
-                    </a>
-                    <a href="/stock/" class="quick-nav-card stock-card">
-                        <div class="quick-nav-icon" aria-hidden="true">📊</div>
-                        <h3>Live Stock</h3>
-                        <p>Seeds & gear</p>
-                        <span class="quick-nav-live">🔴 Live</span>
-                    </a>
-                    <a href="/codes/" class="quick-nav-card codes-card">
-                        <div class="quick-nav-icon" aria-hidden="true">🎁</div>
-                        <h3>Codes</h3>
-                        <p>Free rewards</p>
-                        <span class="quick-nav-badge">3 Active</span>
-                    </a>
-                    <a href="/adminabuse/" class="quick-nav-card event-card">
-                        <div class="quick-nav-icon" aria-hidden="true">⚡</div>
-                        <h3>Admin Abuse</h3>
-                        <p>Event countdown</p>
-                        <span class="quick-nav-badge">6 days</span>
-                    </a>
-                    <a href="/mutations/" class="quick-nav-card mutations-card">
-                        <div class="quick-nav-icon" aria-hidden="true">🧬</div>
-                        <h3>Mutations</h3>
-                        <p>Crop variants</p>
-                    </a>
-                    <a href="/secrets/" class="quick-nav-card secrets-card">
-                        <div class="quick-nav-icon" aria-hidden="true">🔍</div>
-                        <h3>Secrets</h3>
-                        <p>Hidden content</p>
-                    </a>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    What is the Lush ripeness stage?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>In the legacy calculator, Lush is the highest ripeness stage at 3× selling value. That multiplier is Community Reported; check the verification page for test status.</p>
                 </div>
             </div>
-        </section>
-
-        <section id="features" class="features-section">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Features about <span class="text-green">Garden Horizons</span></h2>
-                    <p>Experience a living, breathing world in Garden Horizons where every decision and every minute counts.</p>
-                </div>
-                <div class="features-grid">
-                    <div class="feature-card shop-card">
-                        <div class="card-icon">⏱️</div>
-                        <h3>The 5-Minute Rush</h3>
-                        <p>Garden Horizons features a fast-paced economy! The town's economy moves fast with 5-minute shop restocks. Grab rare seeds and upgraded gear before they sell out in Garden Horizons' dynamic marketplace.</p>
-                        <div class="shop-status">
-                            <div class="shop-item">
-                                <div>
-                                    <strong>🌱 Bill's Seed Shop</strong>
-                                </div>
-                                <div class="timer-badge" id="seed-timer">05:00</div>
-                            </div>
-                            <div class="shop-item">
-                                <div>
-                                    <strong>🔧 Molly's Gear Shop</strong>
-                                </div>
-                                <div class="timer-badge text-orange" id="gear-timer">05:00</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="feature-card">
-                        <div class="card-icon">🌫️</div>
-                        <h3>Dynamic Weather in Garden Horizons</h3>
-                        <p>Garden Horizons brings dynamic weather to life! Rain gives +25% growth. Fog brings +1x boost and FOGGY mutations. Storm delivers +2x growth with rare mutations. Snow slows growth but creates CHILLED variants in your Garden Horizons farm.</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="card-icon">📖</div>
-                        <h3>Flora Diary & Real Learning</h3>
-                        <p>Garden Horizons teaches real botanical facts! Unlock new gear, expand your Flora Diary with real botanical knowledge - did you know tomatoes are actually berries? Climb global leaderboards in Garden Horizons and show off your garden empire.</p>
-                    </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Is Garden Horizons free to play?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>The official Roblox listing is free to join. Optional in-game purchases may exist; check the official listing for current details.</p>
                 </div>
             </div>
-        </section>
-
-
-
-        <section id="what-is" class="what-is-section">
-            <div class="container">
-                <div class="section-header">
-                    <h2>What is <span class="text-green">Garden Horizons</span>?</h2>
-                    <p>A farming adventure where every choice matters and every garden tells a story.</p>
-                </div>
-                <div class="what-is-content">
-                    <p>Garden Horizons is a Roblox farming experience where you choose your plot, plant seeds, and watch crops grow through multiple ripeness stages. Unlike traditional farming games, Garden Horizons features crops that continue to ripen beyond harvest-ready, reaching 'Lush' status for 3x value. This unique ripeness system in Garden Horizons makes every harvest decision strategic.</p>
-                    <p>Garden Horizons features a living economy with 5-minute shop restocks at Bill's Seed Shop and Molly's Gear Shop. Dynamic weather events in Garden Horizons like Rain (+25% growth), Fog (FOGGY mutations), Storm (+2x growth), and Snow (FROZEN mutations) constantly change your strategy. The weather system in Garden Horizons creates endless variety and keeps gameplay exciting.</p>
-                    <p>Garden Horizons offers real botanical knowledge in your Flora Diary - learn that tomatoes are actually berries, not vegetables! Compete on global leaderboards in Garden Horizons, complete daily and weekly quests, and build your agricultural empire from a simple plot of dirt. Garden Horizons combines education with entertainment, making it perfect for players who love farming games with depth.</p>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Are the numbers on this site verified?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Not yet. Current numeric values are Community Reported and no in-game test has been recorded. See the verification page for the test queue.</p>
                 </div>
             </div>
-        </section>
-
-        <section id="how-to" class="how-to-section">
-            <div class="container">
-                <div class="section-header">
-                    <h2>How to <span class="text-orange">Play</span> Garden Horizons</h2>
-                    <p>Three simple steps to build your agricultural empire in Garden Horizons.</p>
-                </div>
-                <div class="steps-container">
-                    <div class="step-card">
-                        <div class="step-number">1</div>
-                        <h3>Choose & Plant in Garden Horizons</h3>
-                        <p>Select your plot in Garden Horizons, visit Bill's Seed Shop to buy your first carrot seeds, then plant them in your garden. Use your shovel to prepare the soil and start your Garden Horizons journey.</p>
-                    </div>
-                    <div class="step-card">
-                        <div class="step-number">2</div>
-                        <h3>Tend & Ripen</h3>
-                        <p>Water your crops with a Watering Can to speed growth in Garden Horizons. Watch them progress through ripeness stages - harvest early or wait for 'Lush' status (3x value). Weather affects growth speed in Garden Horizons!</p>
-                    </div>
-                    <div class="step-card">
-                        <div class="step-number">3</div>
-                        <h3>Harvest & Expand</h3>
-                        <p>Harvest at peak ripeness in Garden Horizons, sell at the shop, and reinvest in better seeds and gear. Unlock sprinklers ($15,000) for automation and rare seeds like Banana ($30,000) or Plum ($60,000) in Garden Horizons.</p>
-                    </div>
-                </div>
             </div>
-        </section>
-
-        <section id="why" class="why-section">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Why <span class="text-green">Garden Horizons</span>?</h2>
-                    <p>More than just another farming game.</p>
-                </div>
-                <div class="why-grid">
-                    <div class="why-card">
-                        <div class="why-icon">⚡</div>
-                        <h3>Fast-Paced Economy</h3>
-                        <p>Garden Horizons keeps you engaged with 5-minute shop cycles. Rare seeds like Tomato (x3) and Banana sell out instantly in Garden Horizons. Miss the restock and wait another 5 minutes!</p>
-                    </div>
-                    <div class="why-card">
-                        <div class="why-icon">📈</div>
-                        <h3>Ripeness Strategy</h3>
-                        <p>Crops in Garden Horizons have multiple stages: ripe, very ripe, and lush (3x value). Do you harvest early for quick cash or wait for maximum profit in Garden Horizons? Weather changes everything.</p>
-                    </div>
-                    <div class="why-card">
-                        <div class="why-icon">🎓</div>
-                        <h3>Real Learning</h3>
-                        <p>Your Flora Diary in Garden Horizons teaches real botanical facts. Discover that tomatoes are berries, learn about carrot origins (Daucus carota), and explore mushroom mycelium networks in Garden Horizons.</p>
-                    </div>
-                    <div class="why-card">
-                        <div class="why-icon">🎲</div>
-                        <h3>Mutation System</h3>
-                        <p>Weather in Garden Horizons creates unique mutations: FOGGY (1.2x), FLOODED (1.8x), CHILLED variants. No two gardens are the same in Garden Horizons - your farm is truly unique.</p>
-                    </div>
-                </div>
+        </div>
+    </section>
+<section id="verification" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Sources &amp; Verification</h2></div>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Game Version</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Last Verified</th><td>Not recorded</td></tr>
+                <tr><th scope="row">Test Method</th><td>No in-game test method has been recorded for this page yet. Values and statuses are inherited from community-reported legacy content.</td></tr>
+                <tr><th scope="row">Source Type</th><td><a href="https://garden-horizons.fandom.com/wiki/" target="_blank" rel="noopener">Garden Horizons Wiki (Fandom)</a> <span class="source-type">(Community Report)</span><br>GardenHorizons.org legacy page archive <span class="source-type">(Community Report)</span></td></tr>
+                <tr><th scope="row">Evidence</th><td>No in-game test evidence recorded yet. See the verification records for scheduled tests.</td></tr>
+                <tr><th scope="row">Known Exceptions</th><td>The legacy page repeated unverified claims (such as official status, live update dates, and player counts). Those claims were removed; this page now presents only labeled legacy data and links.</td></tr>
+                <tr><th scope="row">Data Status</th><td>Community Reported</td></tr>
+                </tbody>
+            </table>
+        </div>
+        </div>
+    </section>
+<section id="related" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Related Pages</h2></div>
+            <div class="related-grid">
+            <a class="related-card" href="/calculator/">
+                <strong>Crop Value Calculator</strong>
+                <span>Estimate crop values with ripeness and mutation multipliers</span>
+            </a>
+            <a class="related-card" href="/mutations/">
+                <strong>Mutation Database</strong>
+                <span>All 17 community-reported mutations and combinations</span>
+            </a>
+            <a class="related-card" href="/plants/">
+                <strong>Plant Database</strong>
+                <span>Searchable crop values, costs, and growth stages</span>
+            </a>
+            <a class="related-card" href="/data/verification/">
+                <strong>Verification Status</strong>
+                <span>What is verified, community reported, or still pending</span>
+            </a>
             </div>
-        </section>
-
-        <section id="faq" class="faq-section">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Frequently Asked <span class="text-green">Questions</span></h2>
-                </div>
-                <div class="faq-container">
-                    <div class="faq-item">
-                        <button class="faq-question" aria-expanded="false">
-                            How often do shops restock?
-                            <span class="icon">+</span>
-                        </button>
-                        <div class="faq-answer">
-                            <p>Both Bill's Seed Shop and Molly's Gear Shop in Garden Horizons restock every 5 minutes. Stock is limited in Garden Horizons - Tomato seeds might only have x3 available, so check back frequently!</p>
-                        </div>
-                    </div>
-                    <div class="faq-item">
-                        <button class="faq-question" aria-expanded="false">
-                            What do weather events do?
-                            <span class="icon">+</span>
-                        </button>
-                        <div class="faq-answer">
-                            <p>Rain in Garden Horizons gives +25% growth and FLOODED mutations. Fog gives +1x boost and FOGGY mutations. Storm in Garden Horizons gives +2x boost with rare mutations. Snow slows growth but creates CHILLED variants.</p>
-                        </div>
-                    </div>
-                    <div class="faq-item">
-                        <button class="faq-question" aria-expanded="false">
-                            What is the Lush ripeness stage?
-                            <span class="icon">+</span>
-                        </button>
-                        <div class="faq-answer">
-                            <p>Crops in Garden Horizons continue ripening beyond harvest-ready. 'Lush' is the peak ripeness stage in Garden Horizons that gives 3x selling value. You can harvest early or wait for maximum profit in Garden Horizons.</p>
-                        </div>
-                    </div>
-                    <div class="faq-item">
-                        <button class="faq-question" aria-expanded="false">
-                            Is Garden Horizons free to play?
-                            <span class="icon">+</span>
-                        </button>
-                        <div class="faq-answer">
-                            <p>Yes! Garden Horizons is completely free to play. Success in Garden Horizons comes from timing, strategy, and dedication - no paywalls or premium advantages in Garden Horizons.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SEO Text Section for Long Tail Keywords -->
-        <section class="section pt-0 pb-xl seo-text-section">
-            <div class="container">
-                <h2 class="seo-text-title">Garden Horizons - Complete Game Guide & Free Tools</h2>
-                <div class="seo-text-content">
-                    <p>Garden Horizons is one of the most popular <strong>Roblox farming games</strong> with over 200,000 players. Our free tools help you maximize your <strong>Garden Horizons</strong> gameplay with our <strong>Garden Horizons Calculator</strong> for calculating crop values, mutations, and ROI. Track real-time <strong>Garden Horizons Live Stock</strong> including <strong>Bill's Seed Shop</strong> and <strong>Molly's Gear Shop</strong> restock times with our 5-minute countdown timers.</p>
-                    <p>Find all active <strong>Garden Horizons Codes</strong> for free rewards and gems. Check the <strong>Admin Abuse Countdown</strong> for upcoming events like Kraken and Mythical updates. Learn about <strong>Garden Horizons Mutations</strong> including <strong>FOGGY</strong>, <strong>FLOODED</strong>, and <strong>CHILLED</strong> variants that affect crop values. Discover hidden <strong>Garden Horizons Secrets</strong> and Easter eggs.</p>
-                    <p>Weather events in Garden Horizons: Rain gives +25% growth and FLOODED mutations. Fog brings +1x boost and FOGGY mutations. Storm delivers +2x growth with rare mutations. Snow slows growth but creates CHILLED variants. Learn how to get <strong>Lush crops</strong> for 3x selling value in Garden Horizons. The Flora Diary teaches real botanical facts like tomatoes being berries!</p>
-                    <p><strong>Popular searches:</strong> Garden Horizons codes, Garden Horizons calculator, Garden Horizons stock, Garden Horizons mutations, Garden Horizons secrets, Garden Horizons admin abuse, Garden Horizons updates, Garden Horizons feedback, Garden Horizons wiki, Garden Horizons tips, Roblox farming game, Roblox Grow a Garden, Roblox farming simulator, Roblox codes, Roblox free rewards, Roblox game codes.</p>
-                </div>
-            </div>
-        </section>
-    </main>
+        </div>
+    </section>
+  </main>
 
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <p>Garden Horizons reached 200,000+ players on launch day and continues to grow! Join the Garden Horizons community today and experience the most dynamic farming game on Roblox. Whether you're a casual farmer or competitive player, Garden Horizons offers something for everyone with its unique blend of strategy, education, and fast-paced gameplay.</p>
-                
-                <div style="display: flex; gap: 20px; justify-content: center; align-items: center; margin: 30px 0; flex-wrap: wrap;">
-                    <a href="https://showmebest.ai" target="_blank" rel="noopener">
-                        <img src="https://showmebest.ai/badge/feature-badge-white.webp" alt="Featured on ShowMeBestAI" width="220" height="60">
-                    </a>
-                    <a href="https://goodaitools.com" target="_blank" rel="noopener">
-                        <img src="https://goodaitools.com/assets/images/badge.png" alt="Good AI Tools" width="200" height="54">
-                    </a>
-                    <a href="https://twelve.tools" target="_blank" rel="noopener">
-                        <img src="https://twelve.tools/badge0-white.svg" alt="Featured on Twelve Tools" width="200" height="54">
-                    </a>
-                    <a href="https://deeplaunch.io" target="_blank" rel="noopener">
-                        <img src="https://deeplaunch.io/badge/badge_light.svg" alt="Featured on DeepLaunch.io" width="200" height="54">
-                    </a>
-                    <a href="https://aidirs.org/item/gardenhorizons" target="_blank" rel="noopener noreferrer">
-                        <img src="https://aidirs.org/badges/badge-listed-dark.svg" alt="Listed on AIDirs" width="200" height="54">
-                    </a>
-                    <a href="https://turbo0.com/item/garden-horizons" target="_blank" rel="noopener noreferrer">
-                        <img src="https://img.turbo0.com/badge-listed-light.svg" alt="Listed on Turbo0" style="height: 54px; width: auto;">
-                    </a>
-                    <a href="https://www.toolpilot.ai/" target="_blank" rel="noopener noreferrer">
-                        <img src="/toolpilot.png" alt="Featured on ToolPilot" style="height: 54px; width: auto;">
-                    </a>
+            <div class="footer-entity">
+                <p>GardenHorizons.org is an independent Garden Horizons game data, calculator, and strategy resource for Roblox players.</p>
+            </div>
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>Core Pages</h4>
+                    <div class="footer-links">
+                    <a href="/calculator/">Crop Value Calculator</a>
+                    <a href="/plants/">Plant Database</a>
+                    <a href="/mutations/">Mutation Database</a>
+                    <a href="/best-crops/">Best Crops</a>
+                    <a href="/codes/">Active Codes</a>
+                    </div>
                 </div>
-                
-                <p style="text-align: center; margin-top: 20px;">
-                    <a href="https://www.seewhatnewai.com" target="_blank" rel="noopener noreferrer" style="color: var(--clr-green-main); text-decoration: none; font-weight: 500;">Listed on SeeWhatNewAI</a>
-                </p>
-                
-                <p class="footer-entity">GardenHorizons.org is an independent Garden Horizons game data, calculator, and strategy resource for Roblox players.</p>
-                <p>&copy; 2026 Garden Horizons Fan Site. All rights reserved.</p>
-                <p style="margin: 8px 0;">
-                    <a href="https://bridgerwestern.cc/" target="_blank" rel="noopener" style="color: var(--clr-green-main); text-decoration: none;">Bridger Western</a>
-                    <span style="margin: 0 8px; color: #888;">|</span>
-                    <a href="https://fantasyteamanalyzer.com/" target="_blank" rel="noopener" style="color: var(--clr-green-main); text-decoration: none;">Fantasy Team Analyzer</a>
-                </p>
-                <p class="disclaimer">
-                    <strong>Disclaimer:</strong> This is an unofficial fan and promotional site for Garden Horizons. We are not affiliated with, endorsed by, or sponsored by Roblox Corporation. "Roblox" is a registered trademark of Roblox Corporation. Garden Horizons is a Roblox experience created by independent developers.
-                </p>
+                <div class="footer-col">
+                    <h4>Guides &amp; Rankings</h4>
+                    <div class="footer-links">
+                    <a href="/best-crops-for-profit/">Profit Ranking</a>
+                    <a href="/guides/make-money-fast/">Money Making Guide</a>
+                    <a href="/guides/mutation-stacking/">Mutation Stacking Guide</a>
+                    <a href="/weather/">Weather Database</a>
+                    <a href="/seeds/">Seed Database</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Data &amp; Verification</h4>
+                    <div class="footer-links">
+                    <a href="/data/">Game Data Dataset</a>
+                    <a href="/data/changelog/">Data Changelog</a>
+                    <a href="/data/testing/">Testing Evidence</a>
+                    <a href="/data/verification/">Verification Status</a>
+                    <a href="/data/citation-policy/">Citation Policy</a>
+                    <a href="/about/">About &amp; Policies</a>
+                    </div>
+                </div>
+            </div>
+            <div style="display: flex; gap: 20px; justify-content: center; align-items: center; margin: 30px 0; flex-wrap: wrap;">
+                <a href="https://showmebest.ai" target="_blank" rel="noopener"><img src="https://showmebest.ai/badge/feature-badge-white.webp" alt="Featured on ShowMeBestAI" width="220" height="60"></a>
+                <a href="https://goodaitools.com" target="_blank" rel="noopener"><img src="https://goodaitools.com/assets/images/badge.png" alt="Good AI Tools" width="200" height="54"></a>
+                <a href="https://twelve.tools" target="_blank" rel="noopener"><img src="https://twelve.tools/badge0-white.svg" alt="Featured on Twelve Tools" width="200" height="54"></a>
+                <a href="https://deeplaunch.io" target="_blank" rel="noopener"><img src="https://deeplaunch.io/badge/badge_light.svg" alt="Featured on DeepLaunch.io" width="200" height="54"></a>
+                <a href="https://aidirs.org/item/gardenhorizons" target="_blank" rel="noopener noreferrer"><img src="https://aidirs.org/badges/badge-listed-dark.svg" alt="Listed on AIDirs" width="200" height="54"></a>
+                <a href="https://turbo0.com/item/garden-horizons" target="_blank" rel="noopener noreferrer"><img src="https://img.turbo0.com/badge-listed-light.svg" alt="Listed on Turbo0" style="height: 54px; width: auto;"></a>
+                <a href="https://www.toolpilot.ai/" target="_blank" rel="noopener noreferrer"><img src="/toolpilot.png" alt="Featured on ToolPilot" style="height: 54px; width: auto;"></a>
+            </div>
+            <p style="text-align: center; margin-top: 20px;">
+                <a href="https://www.seewhatnewai.com" target="_blank" rel="noopener noreferrer" style="color: var(--clr-green-main); text-decoration: none; font-weight: 500;">Listed on SeeWhatNewAI</a>
+            </p>
+            <p style="text-align: center; margin: 8px 0;">
+                <a href="https://bridgerwestern.cc/" target="_blank" rel="noopener" style="color: var(--clr-green-main); text-decoration: none;">Bridger Western</a>
+                <span style="margin: 0 8px; color: #888;">|</span>
+                <a href="https://fantasyteamanalyzer.com/" target="_blank" rel="noopener" style="color: var(--clr-green-main); text-decoration: none;">Fantasy Team Analyzer</a>
+            </p>
+            <div class="footer-bottom">
+                <p>© 2026 GardenHorizons.org. All rights reserved.</p>
+                <p class="disclaimer">This is an unofficial fan site for Garden Horizons. We are not affiliated with, endorsed by, or sponsored by Roblox Corporation. &quot;Roblox&quot; is a registered trademark of Roblox Corporation.</p>
             </div>
         </div>
     </footer>
-
     <div class="lang-selector" id="langSelector" aria-label="Language selector">
         <button class="lang-selector-btn" id="langSelectorBtn">
-            <span class="lang-current-flag">🌐</span>
+            <span class="lang-current-flag">🇺🇸</span>
             <span class="lang-current-text">EN</span>
             <span class="lang-arrow">▾</span>
         </button>
@@ -474,8 +467,9 @@
             <a href="/vn/" class="lang-option" data-lang="vi">🇻🇳 Tiếng Việt</a>
         </div>
     </div>
-    <script src="main.js"></script>
-    <script src="search.js"></script>
-    <script src="highlight.js"></script>
+    <script src="/main.js"></script>
+    <script src="/search.js"></script>
+    <script src="/highlight.js"></script>
+
 </body>
 </html>

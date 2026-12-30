@@ -38,5 +38,13 @@
     "url": null,
     "retrieved_at": null,
     "notes": "A second independent source or test confirming an existing value."
+  },
+  {
+    "id": "legacy-site-content",
+    "name": "GardenHorizons.org legacy page archive",
+    "type": "community_report",
+    "url": null,
+    "retrieved_at": null,
+    "notes": "Text carried over from the pre-migration hand-written pages on this site. It records what the legacy pages claimed and is not an independent or in-game verification."
   }
 ]

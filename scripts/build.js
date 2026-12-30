@@ -115,19 +115,29 @@ function validateData(data) {
       errors.push(`verification record ${record.record_id} references unknown plant ${record.plant_id}`);
     }
   }
+  unique(data.codes, 'code', 'id');
+  const codeStatuses = new Set(['active', 'expired']);
+  for (const entry of data.codes) {
+    checkEntry(entry, 'code');
+    if (!codeStatuses.has(entry.status)) errors.push(`code ${entry.id} has invalid status: ${entry.status}`);
+    if (!entry.code) errors.push(`code ${entry.id} has no code value`);
+  }
 
   if (errors.length > 0) fail('data validation errors', errors);
 }
 
 function loadPageModules() {
   const files = fs.readdirSync(PAGES_DIR).filter((file) => file.endsWith('.js')).sort();
-  return files.map((file) => {
-    const page = require(path.join(PAGES_DIR, file));
-    if (!page.route || !page.output || !page.group || typeof page.render !== 'function') {
-      fail(`page module ${file} must export route, output, group, render`);
-    }
-    if (!SITEMAP_GROUPS[page.group]) fail(`page module ${file} has unknown group ${page.group}`);
-    return Object.assign({ sourceFile: file }, page);
+  return files.flatMap((file) => {
+    const loaded = require(path.join(PAGES_DIR, file));
+    const pages = Array.isArray(loaded) ? loaded : [loaded];
+    return pages.map((page) => {
+      if (!page.route || !page.output || !page.group || typeof page.render !== 'function') {
+        fail(`page module ${file} must export route, output, group, render`);
+      }
+      if (!SITEMAP_GROUPS[page.group]) fail(`page module ${file} has unknown group ${page.group}`);
+      return Object.assign({ sourceFile: file }, page);
+    });
   });
 }
 

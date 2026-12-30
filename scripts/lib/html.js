@@ -1,52 +1,20 @@
 'use strict';
 
+const {
+  LOCALES,
+  NAV_ITEMS,
+  FOOTER_GROUPS,
+  FOOTER_TEXT,
+  ENTITY_DESCRIPTION,
+  localeInfo,
+  uiText,
+  translationBaseRoute,
+  hasLocaleVariants,
+  localizedHref,
+  variantRoutesFor
+} = require('./i18n');
+
 const BASE_URL = 'https://gardenhorizons.org';
-
-const NAV_LINKS = [
-  { href: '/', label: 'Home' },
-  { href: '/stock/', label: 'Live Stock' },
-  { href: '/calculator/', label: 'Calculator' },
-  { href: '/codes/', label: 'Codes' },
-  { href: '/adminabuse/', label: 'Admin Abuse' },
-  { href: '/updates/', label: 'Updates' },
-  { href: '/mutations/', label: 'Mutations' },
-  { href: '/secrets/', label: 'Secrets' },
-  { href: '/feedback/', label: 'Feedback' }
-];
-
-const FOOTER_LINK_GROUPS = [
-  {
-    heading: 'Core Pages',
-    links: [
-      { href: '/calculator/', label: 'Crop Value Calculator' },
-      { href: '/plants/', label: 'Plant Database' },
-      { href: '/mutations/', label: 'Mutation Database' },
-      { href: '/best-crops/', label: 'Best Crops' },
-      { href: '/codes/', label: 'Active Codes' }
-    ]
-  },
-  {
-    heading: 'Guides & Rankings',
-    links: [
-      { href: '/best-crops-for-profit/', label: 'Profit Ranking' },
-      { href: '/guides/make-money-fast/', label: 'Money Making Guide' },
-      { href: '/guides/mutation-stacking/', label: 'Mutation Stacking Guide' },
-      { href: '/weather/', label: 'Weather Database' },
-      { href: '/seeds/', label: 'Seed Database' }
-    ]
-  },
-  {
-    heading: 'Data & Verification',
-    links: [
-      { href: '/data/', label: 'Game Data Dataset' },
-      { href: '/data/changelog/', label: 'Data Changelog' },
-      { href: '/data/testing/', label: 'Testing Evidence' },
-      { href: '/data/verification/', label: 'Verification Status' },
-      { href: '/data/citation-policy/', label: 'Citation Policy' },
-      { href: '/about/', label: 'About & Policies' }
-    ]
-  }
-];
 
 function escapeHtml(value) {
   return String(value == null ? '' : value)
@@ -57,14 +25,16 @@ function escapeHtml(value) {
     .replace(/'/g, '&#39;');
 }
 
-function headerHtml() {
-  const nav = NAV_LINKS.map((link) => `<a href="${link.href}">${escapeHtml(link.label)}</a>`).join('\n                ');
+function headerHtml(locale = 'en') {
+  const nav = NAV_ITEMS.map((link) =>
+    `<a href="${localizedHref(link.href, locale)}">${escapeHtml(link.label[locale] || link.label.en)}</a>`
+  ).join('\n                ');
   return `    <header class="header">
         <div class="container header-inner">
-            <a href="/" class="logo">
+            <a href="${localizedHref('/', locale)}" class="logo">
                 <span class="text-green">Garden</span> <span class="text-orange">Horizons</span>
             </a>
-            <nav class="nav-menu" aria-label="Main navigation">
+            <nav class="nav-menu" id="navMenu" aria-label="${escapeHtml(uiText('navAria', locale))}">
                 ${nav}
             </nav>
             <div class="header-right">
@@ -72,10 +42,10 @@ function headerHtml() {
                     <svg class="nav-search-icon" viewBox="0 0 24 24" width="18" height="18">
                         <path fill="currentColor" d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
                     </svg>
-                    <input type="text" class="nav-search-input" id="navSearchInput" placeholder="Search pages..." autocomplete="off">
+                    <input type="text" class="nav-search-input" id="navSearchInput" placeholder="${escapeHtml(uiText('searchPlaceholder', locale))}" autocomplete="off">
                     <kbd class="nav-search-kbd">Ctrl+K</kbd>
                 </div>
-                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <button class="menu-toggle" id="menuToggle" aria-label="${escapeHtml(uiText('menuAria', locale))}">
                     <span></span>
                     <span></span>
                     <span></span>
@@ -85,48 +55,55 @@ function headerHtml() {
     </header>`;
 }
 
-function footerHtml(ctx) {
-  const columns = FOOTER_LINK_GROUPS.map((group) => {
+function footerHtml(ctx, locale = 'en', extraHtml = '') {
+  const columns = FOOTER_GROUPS.map((group) => {
     const links = group.links
       .filter((link) => ctx.routes.has(link.href))
-      .map((link) => `<a href="${link.href}">${escapeHtml(link.label)}</a>`)
+      .map((link) => `<a href="${localizedHref(link.href, locale)}">${escapeHtml(link.label[locale] || link.label.en)}</a>`)
       .join('\n                    ');
     if (!links) return '';
     return `                <div class="footer-col">
-                    <h4>${escapeHtml(group.heading)}</h4>
+                    <h4>${escapeHtml(group.heading[locale] || group.heading.en)}</h4>
                     <div class="footer-links">
                     ${links}
                     </div>
                 </div>`;
   }).filter(Boolean).join('\n');
+  const footerText = FOOTER_TEXT[locale] || FOOTER_TEXT.en;
 
   return `    <footer class="footer">
         <div class="container">
             <div class="footer-entity">
-                <p>${escapeHtml(ctx.data.meta.entity_description)}</p>
+                <p>${escapeHtml(ENTITY_DESCRIPTION[locale] || ENTITY_DESCRIPTION.en)}</p>
             </div>
             <div class="footer-columns">
 ${columns}
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 GardenHorizons.org. All rights reserved.</p>
-                <p class="disclaimer">This is an unofficial fan site for Garden Horizons. We are not affiliated with, endorsed by, or sponsored by Roblox Corporation. "Roblox" is a registered trademark of Roblox Corporation.</p>
+${extraHtml ? extraHtml + '\n' : ''}            <div class="footer-bottom">
+                <p>${escapeHtml(footerText.copyright)}</p>
+                <p class="disclaimer">${escapeHtml(footerText.disclaimer)}</p>
             </div>
         </div>
     </footer>`;
 }
 
-function langSelectorHtml() {
-  return `    <div class="lang-selector" id="langSelector" aria-label="Language selector">
+function langSelectorHtml(route = '/', locale = 'en') {
+  const base = hasLocaleVariants(route) ? translationBaseRoute(route) : '/';
+  const shortLang = { en: 'en', ph: 'fil', vn: 'vi' };
+  const options = Object.values(LOCALES).map((info) => {
+    const href = info.code === 'en' ? base : `${info.prefix}${base}`;
+    const active = info.code === locale ? ' active' : '';
+    return `            <a href="${href}" class="lang-option${active}" data-lang="${shortLang[info.code]}">${info.flag} ${escapeHtml(info.name)}</a>`;
+  }).join('\n');
+  const current = localeInfo(locale);
+  return `    <div class="lang-selector" id="langSelector" aria-label="${escapeHtml(uiText('langAria', locale))}">
         <button class="lang-selector-btn" id="langSelectorBtn">
-            <span class="lang-current-flag">🌐</span>
-            <span class="lang-current-text">EN</span>
+            <span class="lang-current-flag">${current.flag}</span>
+            <span class="lang-current-text">${current.uiLabel}</span>
             <span class="lang-arrow">▾</span>
         </button>
         <div class="lang-dropdown" id="langDropdown">
-            <a href="/" class="lang-option active" data-lang="en">🇺🇸 English</a>
-            <a href="/ph/" class="lang-option" data-lang="fil">🇵🇭 Filipino</a>
-            <a href="/vn/" class="lang-option" data-lang="vi">🇻🇳 Tiếng Việt</a>
+${options}
         </div>
     </div>`;
 }
@@ -139,10 +116,22 @@ function renderDocument(ctx, options) {
     jsonLd,
     mainHtml,
     stylesheets = [],
-    scripts = []
+    scripts = [],
+    locale = 'en',
+    footerExtra = ''
   } = options;
 
+  const info = localeInfo(locale);
   const canonical = BASE_URL + route;
+  const variants = variantRoutesFor(route);
+  const hreflang = variants
+    ? [
+      `    <link rel="alternate" hreflang="en" href="${BASE_URL}${variants.en}">`,
+      `    <link rel="alternate" hreflang="tl" href="${BASE_URL}${variants.tl}">`,
+      `    <link rel="alternate" hreflang="vi" href="${BASE_URL}${variants.vi}">`,
+      `    <link rel="alternate" hreflang="x-default" href="${BASE_URL}${variants.xDefault}">`
+    ].join('\n') + '\n'
+    : '';
   const extraStyles = stylesheets
     .map((href) => `    <link rel="stylesheet" href="${href}">`)
     .join('\n');
@@ -156,13 +145,13 @@ function renderDocument(ctx, options) {
     .join('\n');
 
   return `<!DOCTYPE html>
-<html lang="en">
+<html lang="${info.htmlLang}">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="${escapeHtml(metaDescription)}">
     <link rel="canonical" href="${canonical}">
-    <link rel="icon" type="image/png" href="/icon.png">
+${hreflang}    <link rel="icon" type="image/png" href="/icon.png">
     <link rel="apple-touch-icon" href="/icon.png">
     <title>${escapeHtml(title)}</title>
     <link rel="stylesheet" href="/style.css">
@@ -175,7 +164,7 @@ ${schema}    <!-- Open Graph -->
     <meta property="og:description" content="${escapeHtml(metaDescription)}">
     <meta property="og:image" content="${BASE_URL}/hero.webp">
     <meta property="og:site_name" content="GardenHorizons.org">
-    <meta property="og:locale" content="en_US">
+    <meta property="og:locale" content="${info.ogLocale}">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="${escapeHtml(title)}">
     <meta name="twitter:description" content="${escapeHtml(metaDescription)}">
@@ -192,12 +181,12 @@ ${schema}    <!-- Open Graph -->
     <script src="https://analytics.ahrefs.com/analytics.js" data-key="qkyXit7blqJxnl5ayssTNA" async></script>
 </head>
 <body>
-${headerHtml()}
+${headerHtml(locale)}
 
 ${mainHtml}
 
-${footerHtml(ctx)}
-${langSelectorHtml()}
+${footerHtml(ctx, locale, footerExtra)}
+${langSelectorHtml(route, locale)}
     <script src="/main.js"></script>
     <script src="/search.js"></script>
     <script src="/highlight.js"></script>
@@ -207,7 +196,7 @@ ${extraScripts}
 `;
 }
 
-function webPageJsonLd(route, name, description) {
+function webPageJsonLd(route, name, description, locale = 'en') {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
@@ -216,7 +205,7 @@ function webPageJsonLd(route, name, description) {
     name,
     description,
     isPartOf: { '@id': `${BASE_URL}/#website` },
-    inLanguage: 'en'
+    inLanguage: localeInfo(locale).htmlLang
   };
 }
 
@@ -237,8 +226,6 @@ function faqJsonLd(items) {
 
 module.exports = {
   BASE_URL,
-  NAV_LINKS,
-  FOOTER_LINK_GROUPS,
   escapeHtml,
   headerHtml,
   footerHtml,

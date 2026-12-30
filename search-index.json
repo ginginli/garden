@@ -2,11 +2,43 @@
   "pages": [
     {
       "url": "/",
-      "title": "Garden Horizons | The Ultimate Roblox Farming Experience",
+      "title": "Garden Horizons | Crop Calculator, Mutations & Game Data",
       "headings": [
         {
           "level": 1,
           "text": "Garden Horizons"
+        },
+        {
+          "level": 2,
+          "text": "The Mythical Update Details →"
+        },
+        {
+          "level": 3,
+          "text": "Calculator"
+        },
+        {
+          "level": 3,
+          "text": "Live Stock"
+        },
+        {
+          "level": 3,
+          "text": "Codes"
+        },
+        {
+          "level": 3,
+          "text": "Admin Abuse"
+        },
+        {
+          "level": 3,
+          "text": "Mutations"
+        },
+        {
+          "level": 3,
+          "text": "Secrets"
+        },
+        {
+          "level": 2,
+          "text": "Key Facts"
         },
         {
           "level": 2,
@@ -18,11 +50,11 @@
         },
         {
           "level": 3,
-          "text": "Dynamic Weather in Garden Horizons"
+          "text": "Dynamic Weather"
         },
         {
           "level": 3,
-          "text": "Flora Diary & Real Learning"
+          "text": "Flora Diary & Progression"
         },
         {
           "level": 2,
@@ -34,7 +66,7 @@
         },
         {
           "level": 3,
-          "text": "Choose & Plant in Garden Horizons"
+          "text": "Choose & Plant"
         },
         {
           "level": 3,
@@ -58,7 +90,7 @@
         },
         {
           "level": 3,
-          "text": "Real Learning"
+          "text": "Flora Diary"
         },
         {
           "level": 3,
@@ -66,11 +98,15 @@
         },
         {
           "level": 2,
-          "text": "Frequently Asked Questions"
+          "text": "FAQ"
         },
         {
           "level": 2,
-          "text": "Garden Horizons - Complete Game Guide & Free Tools"
+          "text": "Sources & Verification"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
         }
       ]
     },
@@ -130,31 +166,75 @@
     },
     {
       "url": "/adminabuse/",
-      "title": "Garden Horizons Admin Abuse - Event Countdown",
+      "title": "Admin Abuse Status | Garden Horizons",
       "headings": [
         {
           "level": 1,
-          "text": "Admin Abuse Event Countdown"
+          "text": "Admin Abuse Status"
         },
         {
           "level": 2,
-          "text": "The Mythical Update"
+          "text": "Key Facts"
+        },
+        {
+          "level": 2,
+          "text": "Next Admin Abuse date to be announced"
+        },
+        {
+          "level": 2,
+          "text": "Event Schedule by Timezone"
+        },
+        {
+          "level": 2,
+          "text": "What is Admin Abuse?"
+        },
+        {
+          "level": 2,
+          "text": "What to Expect (Reported)"
         },
         {
           "level": 3,
-          "text": "Countdown to Mythical Update"
+          "text": "Admin-Only Events"
+        },
+        {
+          "level": 3,
+          "text": "Weather & Mutations"
+        },
+        {
+          "level": 3,
+          "text": "Limited Rewards"
+        },
+        {
+          "level": 3,
+          "text": "Story & Map Changes"
         },
         {
           "level": 2,
-          "text": "What to Expect"
+          "text": "How to Prepare"
+        },
+        {
+          "level": 3,
+          "text": "Watch for an Official Date"
+        },
+        {
+          "level": 3,
+          "text": "Stock Seeds and Gear"
+        },
+        {
+          "level": 3,
+          "text": "Check Weather and Value"
         },
         {
           "level": 2,
-          "text": "Event Timeline"
+          "text": "FAQ"
         },
         {
           "level": 2,
-          "text": "Community Theories"
+          "text": "Sources & Verification"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
         }
       ]
     },
@@ -390,7 +470,7 @@
     },
     {
       "url": "/codes/",
-      "title": "Garden Horizons Codes - Free Rewards & Gems",
+      "title": "Active Codes | Garden Horizons",
       "headings": [
         {
           "level": 1,
@@ -398,19 +478,87 @@
         },
         {
           "level": 2,
-          "text": "Active Codes"
+          "text": "Key Facts"
         },
         {
           "level": 2,
-          "text": "Expired Codes"
+          "text": "Active Garden Horizons Codes"
+        },
+        {
+          "level": 3,
+          "text": "MONSTER"
+        },
+        {
+          "level": 2,
+          "text": "Expired Garden Horizons Codes"
+        },
+        {
+          "level": 3,
+          "text": "CONSOLE"
+        },
+        {
+          "level": 3,
+          "text": "358"
+        },
+        {
+          "level": 3,
+          "text": "ADMIN"
+        },
+        {
+          "level": 3,
+          "text": "RELEASE"
+        },
+        {
+          "level": 3,
+          "text": "DAWN"
+        },
+        {
+          "level": 3,
+          "text": "THANKYOU"
+        },
+        {
+          "level": 3,
+          "text": "DAWNFRUIT"
+        },
+        {
+          "level": 3,
+          "text": "LIVE"
+        },
+        {
+          "level": 3,
+          "text": "GIFT"
+        },
+        {
+          "level": 2,
+          "text": "What are Garden Horizons Codes?"
         },
         {
           "level": 2,
           "text": "How to Redeem Codes"
         },
         {
+          "level": 3,
+          "text": "Open the Game"
+        },
+        {
+          "level": 3,
+          "text": "Open Codes"
+        },
+        {
+          "level": 3,
+          "text": "Claim or Check"
+        },
+        {
           "level": 2,
-          "text": "Codes Information"
+          "text": "FAQ"
+        },
+        {
+          "level": 2,
+          "text": "Sources & Verification"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
         }
       ]
     },
@@ -762,27 +910,47 @@
     },
     {
       "url": "/feedback/",
-      "title": "Garden Horizons Feedback - Share Your Ideas",
+      "title": "Feedback | Garden Horizons",
       "headings": [
         {
           "level": 1,
-          "text": "Garden Horizons Feedback"
+          "text": "Garden Horizons Fan Site Feedback"
         },
         {
           "level": 2,
-          "text": "Submit Your Feedback"
+          "text": "Key Facts"
         },
         {
           "level": 2,
-          "text": "Feature Suggestions"
+          "text": "What can you share?"
         },
         {
-          "level": 2,
+          "level": 3,
           "text": "Bug Reports"
         },
         {
+          "level": 3,
+          "text": "Data Corrections"
+        },
+        {
+          "level": 3,
+          "text": "Feature Requests"
+        },
+        {
+          "level": 3,
+          "text": "General Feedback"
+        },
+        {
           "level": 2,
-          "text": "Community Ideas"
+          "text": "How Data Corrections Are Reviewed"
+        },
+        {
+          "level": 2,
+          "text": "FAQ"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
         }
       ]
     },
@@ -1062,15 +1230,47 @@
     },
     {
       "url": "/ph/",
-      "title": "Garden Horizons Philippines - Filipino Fan Site",
+      "title": "Garden Horizons | Calculator, Mutations at Data ng Laro",
       "headings": [
         {
           "level": 1,
-          "text": "Garden Horizons Philippines"
+          "text": "Garden Horizons"
         },
         {
           "level": 2,
-          "text": "Mga Tampok ng Garden Horizons"
+          "text": "Ang Mythical Update Detalye →"
+        },
+        {
+          "level": 3,
+          "text": "Calculator"
+        },
+        {
+          "level": 3,
+          "text": "Live Stock"
+        },
+        {
+          "level": 3,
+          "text": "Mga Code"
+        },
+        {
+          "level": 3,
+          "text": "Admin Abuse"
+        },
+        {
+          "level": 3,
+          "text": "Mutations"
+        },
+        {
+          "level": 3,
+          "text": "Mga Lihim"
+        },
+        {
+          "level": 2,
+          "text": "Mahahalagang Katotohanan"
+        },
+        {
+          "level": 2,
+          "text": "Mga Feature ng Garden Horizons"
         },
         {
           "level": 3,
@@ -1078,11 +1278,11 @@
         },
         {
           "level": 3,
-          "text": "Dynamic na Panahon sa Garden Horizons"
+          "text": "Dynamic na Panahon"
         },
         {
           "level": 3,
-          "text": "Flora Diary at Tunay na Pag-aaral"
+          "text": "Flora Diary at Progression"
         },
         {
           "level": 2,
@@ -1093,12 +1293,536 @@
           "text": "Paano Maglaro ng Garden Horizons"
         },
         {
+          "level": 3,
+          "text": "Pumili at Magtanim"
+        },
+        {
+          "level": 3,
+          "text": "Alagaan at Pahinugin"
+        },
+        {
+          "level": 3,
+          "text": "Mag-ani at Palawakin"
+        },
+        {
           "level": 2,
           "text": "Bakit Garden Horizons?"
         },
         {
+          "level": 3,
+          "text": "Mabilis na Economy"
+        },
+        {
+          "level": 3,
+          "text": "Strategy sa Ripeness"
+        },
+        {
+          "level": 3,
+          "text": "Flora Diary"
+        },
+        {
+          "level": 3,
+          "text": "Mutation System"
+        },
+        {
           "level": 2,
           "text": "Mga Madalas na Tanong"
+        },
+        {
+          "level": 2,
+          "text": "Mga Pinagmulan at Beripikasyon"
+        },
+        {
+          "level": 2,
+          "text": "Mga Kaugnay na Pahina"
+        }
+      ]
+    },
+    {
+      "url": "/ph/adminabuse/",
+      "title": "Status ng Admin Abuse | Garden Horizons",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Admin Abuse Status"
+        },
+        {
+          "level": 2,
+          "text": "Mahahalagang Katotohanan"
+        },
+        {
+          "level": 2,
+          "text": "Susunod na petsa ng Admin Abuse ay iaanunsyo pa"
+        },
+        {
+          "level": 2,
+          "text": "Schedule ng Event ayon sa Timezone"
+        },
+        {
+          "level": 2,
+          "text": "Ano ang Admin Abuse?"
+        },
+        {
+          "level": 2,
+          "text": "Ano ang Inaasahan (Reported)"
+        },
+        {
+          "level": 3,
+          "text": "Admin-Only Events"
+        },
+        {
+          "level": 3,
+          "text": "Panahon at Mutations"
+        },
+        {
+          "level": 3,
+          "text": "Limitadong Rewards"
+        },
+        {
+          "level": 3,
+          "text": "Story at Pagbabago sa Map"
+        },
+        {
+          "level": 2,
+          "text": "Paano Maghanda"
+        },
+        {
+          "level": 3,
+          "text": "Mag-abang ng Opisyal na Petsa"
+        },
+        {
+          "level": 3,
+          "text": "Mag-imbak ng Seeds at Gear"
+        },
+        {
+          "level": 3,
+          "text": "Tingnan ang Panahon at Halaga"
+        },
+        {
+          "level": 2,
+          "text": "Mga Madalas na Tanong"
+        },
+        {
+          "level": 2,
+          "text": "Mga Pinagmulan at Beripikasyon"
+        },
+        {
+          "level": 2,
+          "text": "Mga Kaugnay na Pahina"
+        }
+      ]
+    },
+    {
+      "url": "/ph/calculator/",
+      "title": "Garden Horizons Calculator | Halaga at Profit",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Calculator"
+        },
+        {
+          "level": 2,
+          "text": "Mahahalagang Katotohanan"
+        },
+        {
+          "level": 2,
+          "text": "Buksan ang Calculator"
+        },
+        {
+          "level": 2,
+          "text": "Paano Gumagana ang Estimate"
+        },
+        {
+          "level": 2,
+          "text": "Mga Pinagmulan at Beripikasyon"
+        },
+        {
+          "level": 2,
+          "text": "Mga Kaugnay na Pahina"
+        }
+      ]
+    },
+    {
+      "url": "/ph/codes/",
+      "title": "Mga Aktibong Code | Garden Horizons",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Codes"
+        },
+        {
+          "level": 2,
+          "text": "Mahahalagang Katotohanan"
+        },
+        {
+          "level": 2,
+          "text": "Mga Aktibong Code ng Garden Horizons"
+        },
+        {
+          "level": 3,
+          "text": "MONSTER"
+        },
+        {
+          "level": 2,
+          "text": "Mga Expired na Code ng Garden Horizons"
+        },
+        {
+          "level": 3,
+          "text": "CONSOLE"
+        },
+        {
+          "level": 3,
+          "text": "358"
+        },
+        {
+          "level": 3,
+          "text": "ADMIN"
+        },
+        {
+          "level": 3,
+          "text": "RELEASE"
+        },
+        {
+          "level": 3,
+          "text": "DAWN"
+        },
+        {
+          "level": 3,
+          "text": "THANKYOU"
+        },
+        {
+          "level": 3,
+          "text": "DAWNFRUIT"
+        },
+        {
+          "level": 3,
+          "text": "LIVE"
+        },
+        {
+          "level": 3,
+          "text": "GIFT"
+        },
+        {
+          "level": 2,
+          "text": "Ano ang mga Code ng Garden Horizons?"
+        },
+        {
+          "level": 2,
+          "text": "Paano Mag-redeem ng Codes"
+        },
+        {
+          "level": 3,
+          "text": "Buksan ang Laro"
+        },
+        {
+          "level": 3,
+          "text": "Buksan ang Codes"
+        },
+        {
+          "level": 3,
+          "text": "I-claim o I-check"
+        },
+        {
+          "level": 2,
+          "text": "Mga Madalas na Tanong"
+        },
+        {
+          "level": 2,
+          "text": "Mga Pinagmulan at Beripikasyon"
+        },
+        {
+          "level": 2,
+          "text": "Mga Kaugnay na Pahina"
+        }
+      ]
+    },
+    {
+      "url": "/ph/feedback/",
+      "title": "Feedback | Garden Horizons",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Feedback sa Garden Horizons Fan Site"
+        },
+        {
+          "level": 2,
+          "text": "Mahahalagang Katotohanan"
+        },
+        {
+          "level": 2,
+          "text": "Ano ang maibabahagi mo?"
+        },
+        {
+          "level": 3,
+          "text": "Bug Reports"
+        },
+        {
+          "level": 3,
+          "text": "Mga Data Correction"
+        },
+        {
+          "level": 3,
+          "text": "Mga Feature Request"
+        },
+        {
+          "level": 3,
+          "text": "Pangkalahatang Feedback"
+        },
+        {
+          "level": 2,
+          "text": "Paano Sinusuri ang Data Corrections"
+        },
+        {
+          "level": 2,
+          "text": "Mga Madalas na Tanong"
+        },
+        {
+          "level": 2,
+          "text": "Mga Kaugnay na Pahina"
+        }
+      ]
+    },
+    {
+      "url": "/ph/mutations/",
+      "title": "Garden Horizons Mutations | Multipliers at Triggers",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Mutations"
+        },
+        {
+          "level": 2,
+          "text": "Mahahalagang Katotohanan"
+        },
+        {
+          "level": 2,
+          "text": "Mga Mutation Multiplier"
+        },
+        {
+          "level": 2,
+          "text": "Mga Combination at Conflict"
+        },
+        {
+          "level": 2,
+          "text": "Mga Pinagmulan at Beripikasyon"
+        },
+        {
+          "level": 2,
+          "text": "Mga Kaugnay na Pahina"
+        }
+      ]
+    },
+    {
+      "url": "/ph/secrets/",
+      "title": "Mga Lihim at Easter Eggs | Garden Horizons",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Secrets & Easter Eggs"
+        },
+        {
+          "level": 2,
+          "text": "Mahahalagang Katotohanan"
+        },
+        {
+          "level": 3,
+          "text": "IGMA Trans-Receiver Device"
+        },
+        {
+          "level": 3,
+          "text": "Nakatagong Laboratory"
+        },
+        {
+          "level": 3,
+          "text": "Fountain Launch Glitch"
+        },
+        {
+          "level": 3,
+          "text": "Nakatagong Discord Code"
+        },
+        {
+          "level": 2,
+          "text": "Mga Tip sa Paghahanap ng Secrets"
+        },
+        {
+          "level": 2,
+          "text": "Mga Madalas na Tanong"
+        },
+        {
+          "level": 2,
+          "text": "Mga Pinagmulan at Beripikasyon"
+        },
+        {
+          "level": 2,
+          "text": "Mga Kaugnay na Pahina"
+        }
+      ]
+    },
+    {
+      "url": "/ph/stock/",
+      "title": "Live Stock | Garden Horizons",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Live Stock"
+        },
+        {
+          "level": 2,
+          "text": "Mahahalagang Katotohanan"
+        },
+        {
+          "level": 2,
+          "text": "Live Stream"
+        },
+        {
+          "level": 2,
+          "text": "Paano Gumagana ang Stock Cycle"
+        },
+        {
+          "level": 3,
+          "text": "5-Minutong Shop Cycle"
+        },
+        {
+          "level": 3,
+          "text": "Embedded Stream, Hindi API"
+        },
+        {
+          "level": 3,
+          "text": "Magplano Gamit ang Weather Data"
+        },
+        {
+          "level": 2,
+          "text": "Pag-map ng Panahon at Mutation"
+        },
+        {
+          "level": 2,
+          "text": "Paano Tingnan ang Stock"
+        },
+        {
+          "level": 3,
+          "text": "Buksan ang Stream"
+        },
+        {
+          "level": 3,
+          "text": "I-verify In-Game"
+        },
+        {
+          "level": 3,
+          "text": "Planuhin ang Mutation"
+        },
+        {
+          "level": 2,
+          "text": "Mga Madalas na Tanong"
+        },
+        {
+          "level": 2,
+          "text": "Mga Pinagmulan at Beripikasyon"
+        },
+        {
+          "level": 2,
+          "text": "Mga Kaugnay na Pahina"
+        }
+      ]
+    },
+    {
+      "url": "/ph/updates/",
+      "title": "Updates at Roadmap | Garden Horizons",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Updates & Roadmap"
+        },
+        {
+          "level": 2,
+          "text": "Mahahalagang Katotohanan"
+        },
+        {
+          "level": 2,
+          "text": "Ang Mythical Update (Reported)"
+        },
+        {
+          "level": 2,
+          "text": "Timeline ng Update"
+        },
+        {
+          "level": 3,
+          "text": "Mythical Update (reported)"
+        },
+        {
+          "level": 3,
+          "text": "CONSOLE code release (reported)"
+        },
+        {
+          "level": 3,
+          "text": "Launch week (reported)"
+        },
+        {
+          "level": 2,
+          "text": "Roadmap (Hindi Kumpirmado)"
+        },
+        {
+          "level": 3,
+          "text": "Ocean Expansion"
+        },
+        {
+          "level": 3,
+          "text": "Mythical Seed Line"
+        },
+        {
+          "level": 3,
+          "text": "Cooperative Events"
+        },
+        {
+          "level": 3,
+          "text": "Trading System"
+        },
+        {
+          "level": 3,
+          "text": "Seasonal Events"
+        },
+        {
+          "level": 3,
+          "text": "Advanced Automation"
+        },
+        {
+          "level": 2,
+          "text": "Mga Kahilingan ng Community"
+        },
+        {
+          "level": 3,
+          "text": "Customization ng Farm"
+        },
+        {
+          "level": 3,
+          "text": "Co-op Farming"
+        },
+        {
+          "level": 3,
+          "text": "Mga Hayop at Livestock"
+        },
+        {
+          "level": 3,
+          "text": "Mobile Optimization"
+        },
+        {
+          "level": 2,
+          "text": "Changelog ng Data"
+        },
+        {
+          "level": 3,
+          "text": "Tungkol sa Page na Ito"
+        },
+        {
+          "level": 2,
+          "text": "Mga Madalas na Tanong"
+        },
+        {
+          "level": 2,
+          "text": "Mga Pinagmulan at Beripikasyon"
+        },
+        {
+          "level": 2,
+          "text": "Mga Kaugnay na Pahina"
         }
       ]
     },
@@ -1262,39 +1986,63 @@
     },
     {
       "url": "/secrets/",
-      "title": "Garden Horizons Secrets - Hidden Easter Eggs",
+      "title": "Secrets & Easter Eggs | Garden Horizons",
       "headings": [
         {
           "level": 1,
-          "text": "Garden Horizons Secrets"
+          "text": "Garden Horizons Secrets & Easter Eggs"
         },
         {
           "level": 2,
-          "text": "Discovered Secrets"
+          "text": "Key Facts"
         },
         {
           "level": 3,
-          "text": "Secret Locations"
+          "text": "Fountain Launch Glitch"
         },
         {
           "level": 3,
-          "text": "Hidden Items"
+          "text": "The Mysterious Cave"
         },
         {
           "level": 3,
-          "text": "Easter Eggs"
+          "text": "IGMA Trans-Receiver Device"
+        },
+        {
+          "level": 3,
+          "text": "Hidden Laboratory"
+        },
+        {
+          "level": 3,
+          "text": "Secret Relaxation Spot"
+        },
+        {
+          "level": 3,
+          "text": "Mysterious Magnifying Glasses"
+        },
+        {
+          "level": 3,
+          "text": "Hidden Discord Code"
+        },
+        {
+          "level": 3,
+          "text": "Two-Barrel Mystery Room"
         },
         {
           "level": 2,
-          "text": "Community Theories"
+          "text": "Secret Hunting Tips"
         },
         {
           "level": 2,
-          "text": "Tips for Finding Secrets"
+          "text": "FAQ"
         },
         {
           "level": 2,
-          "text": "Speculation"
+          "text": "Sources & Verification"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
         }
       ]
     },
@@ -1350,95 +2098,227 @@
     },
     {
       "url": "/stock/",
-      "title": "Garden Horizons Live Stock Tracker - Real-Time Updates",
+      "title": "Live Stock | Garden Horizons",
       "headings": [
         {
           "level": 1,
-          "text": "Live Stock Tracker"
+          "text": "Garden Horizons Live Stock"
         },
         {
           "level": 2,
-          "text": "Current Stock Status"
+          "text": "Key Facts"
+        },
+        {
+          "level": 2,
+          "text": "Live Stream"
+        },
+        {
+          "level": 2,
+          "text": "How the Stock Cycle Works"
         },
         {
           "level": 3,
-          "text": "Bill's Seed Shop"
+          "text": "5-Minute Shop Cycle"
         },
         {
           "level": 3,
-          "text": "Molly's Gear Shop"
+          "text": "Embedded Stream, Not an API"
         },
         {
           "level": 3,
-          "text": "Weather System"
+          "text": "Plan With Weather Data"
         },
         {
           "level": 2,
-          "text": "What is Live Stock?"
+          "text": "Weather & Mutation Mapping"
         },
         {
           "level": 2,
-          "text": "How to Track Stock"
+          "text": "How to Check Stock"
+        },
+        {
+          "level": 3,
+          "text": "Open the Stream"
+        },
+        {
+          "level": 3,
+          "text": "Verify In-Game"
+        },
+        {
+          "level": 3,
+          "text": "Plan the Mutation"
         },
         {
           "level": 2,
-          "text": "Why Live Stock Matters"
+          "text": "FAQ"
         },
         {
           "level": 2,
-          "text": "Frequently Asked Questions"
+          "text": "Sources & Verification"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
         }
       ]
     },
     {
       "url": "/updates/",
-      "title": "Garden Horizons Updates - Latest Game News",
+      "title": "Updates & Roadmap | Garden Horizons",
       "headings": [
         {
           "level": 1,
-          "text": "Garden Horizons Updates"
+          "text": "Updates & Roadmap"
         },
         {
           "level": 2,
-          "text": "Latest Updates"
+          "text": "Key Facts"
+        },
+        {
+          "level": 2,
+          "text": "The Mythical Update (Reported)"
+        },
+        {
+          "level": 2,
+          "text": "Update Timeline"
         },
         {
           "level": 3,
-          "text": "The Mythical Update"
+          "text": "Mythical Update (reported)"
+        },
+        {
+          "level": 3,
+          "text": "CONSOLE code release (reported)"
+        },
+        {
+          "level": 3,
+          "text": "Launch week (reported)"
         },
         {
           "level": 2,
-          "text": "Update History"
+          "text": "Roadmap (Unconfirmed)"
+        },
+        {
+          "level": 3,
+          "text": "Ocean Expansion"
+        },
+        {
+          "level": 3,
+          "text": "Mythical Seed Line"
+        },
+        {
+          "level": 3,
+          "text": "Cooperative Events"
+        },
+        {
+          "level": 3,
+          "text": "Trading System"
+        },
+        {
+          "level": 3,
+          "text": "Seasonal Events"
+        },
+        {
+          "level": 3,
+          "text": "Advanced Automation"
         },
         {
           "level": 2,
-          "text": "Coming Soon"
+          "text": "Community Requests"
+        },
+        {
+          "level": 3,
+          "text": "Farm Customization"
+        },
+        {
+          "level": 3,
+          "text": "Co-op Farming"
+        },
+        {
+          "level": 3,
+          "text": "Animals & Livestock"
+        },
+        {
+          "level": 3,
+          "text": "Mobile Optimization"
+        },
+        {
+          "level": 2,
+          "text": "Data Changelog"
+        },
+        {
+          "level": 3,
+          "text": "About This Page"
+        },
+        {
+          "level": 2,
+          "text": "FAQ"
+        },
+        {
+          "level": 2,
+          "text": "Sources & Verification"
+        },
+        {
+          "level": 2,
+          "text": "Related Pages"
         }
       ]
     },
     {
       "url": "/vn/",
-      "title": "Garden Horizons Việt Nam - Trang Fan Việt",
+      "title": "Garden Horizons | Máy Tính, Đột Biến & Dữ Liệu Trò Chơi",
       "headings": [
         {
           "level": 1,
-          "text": "Garden Horizons Việt Nam"
+          "text": "Garden Horizons"
         },
         {
           "level": 2,
-          "text": "Tính Năng của Garden Horizons"
+          "text": "Bản Cập Nhật Mythical Chi Tiết →"
         },
         {
           "level": 3,
-          "text": "Cuộc Đua 5 Phút"
+          "text": "Máy Tính"
         },
         {
           "level": 3,
-          "text": "Thời Tiết Động trong Garden Horizons"
+          "text": "Kho Hàng"
         },
         {
           "level": 3,
-          "text": "Nhật Ký Thực Vật & Học Tập Thực Tế"
+          "text": "Mã Code"
+        },
+        {
+          "level": 3,
+          "text": "Admin Abuse"
+        },
+        {
+          "level": 3,
+          "text": "Mutations"
+        },
+        {
+          "level": 3,
+          "text": "Bí Mật"
+        },
+        {
+          "level": 2,
+          "text": "Thông Tin Chính"
+        },
+        {
+          "level": 2,
+          "text": "Tính Năng Của Garden Horizons"
+        },
+        {
+          "level": 3,
+          "text": "Nhịp 5 Phút"
+        },
+        {
+          "level": 3,
+          "text": "Thời Tiết Động"
+        },
+        {
+          "level": 3,
+          "text": "Nhật Ký Hệ Thực Vật & Tiến Trình"
         },
         {
           "level": 2,
@@ -1449,12 +2329,536 @@
           "text": "Cách Chơi Garden Horizons"
         },
         {
+          "level": 3,
+          "text": "Chọn & Trồng"
+        },
+        {
+          "level": 3,
+          "text": "Chăm Sóc & Ủ Chín"
+        },
+        {
+          "level": 3,
+          "text": "Thu Hoạch & Mở Rộng"
+        },
+        {
           "level": 2,
-          "text": "Tại Sao Chọn Garden Horizons?"
+          "text": "Vì Sao Garden Horizons?"
+        },
+        {
+          "level": 3,
+          "text": "Kinh Tế Nhanh"
+        },
+        {
+          "level": 3,
+          "text": "Chiến Lược Độ Chín"
+        },
+        {
+          "level": 3,
+          "text": "Nhật Ký Hệ Thực Vật"
+        },
+        {
+          "level": 3,
+          "text": "Mutation System"
         },
         {
           "level": 2,
           "text": "Câu Hỏi Thường Gặp"
+        },
+        {
+          "level": 2,
+          "text": "Nguồn & Xác Minh"
+        },
+        {
+          "level": 2,
+          "text": "Trang Liên Quan"
+        }
+      ]
+    },
+    {
+      "url": "/vn/adminabuse/",
+      "title": "Trạng Thái Admin Abuse | Garden Horizons",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Admin Abuse Trạng Thái"
+        },
+        {
+          "level": 2,
+          "text": "Thông Tin Chính"
+        },
+        {
+          "level": 2,
+          "text": "Ngày Admin Abuse tiếp theo sẽ được công bố"
+        },
+        {
+          "level": 2,
+          "text": "Lịch Sự Kiện Theo Múi Giờ"
+        },
+        {
+          "level": 2,
+          "text": "Admin Abuse là gì?"
+        },
+        {
+          "level": 2,
+          "text": "Có Thể Chờ Đợi Gì (Được Báo Cáo)"
+        },
+        {
+          "level": 3,
+          "text": "Sự Kiện Chỉ Quản Trị Viên"
+        },
+        {
+          "level": 3,
+          "text": "Thời Tiết & Đột Biến"
+        },
+        {
+          "level": 3,
+          "text": "Phần Thưởng Giới Hạn"
+        },
+        {
+          "level": 3,
+          "text": "Thay Đổi Cốt Truyện & Bản Đồ"
+        },
+        {
+          "level": 2,
+          "text": "Cách Chuẩn Bị"
+        },
+        {
+          "level": 3,
+          "text": "Chờ Ngày Chính Thức"
+        },
+        {
+          "level": 3,
+          "text": "Dự Trữ Hạt Giống và Trang Bị"
+        },
+        {
+          "level": 3,
+          "text": "Kiểm Tra Thời Tiết và Giá Trị"
+        },
+        {
+          "level": 2,
+          "text": "Câu Hỏi Thường Gặp"
+        },
+        {
+          "level": 2,
+          "text": "Nguồn & Xác Minh"
+        },
+        {
+          "level": 2,
+          "text": "Trang Liên Quan"
+        }
+      ]
+    },
+    {
+      "url": "/vn/calculator/",
+      "title": "Garden Horizons Calculator | Giá Trị & Lợi Nhuận",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Calculator"
+        },
+        {
+          "level": 2,
+          "text": "Thông Tin Chính"
+        },
+        {
+          "level": 2,
+          "text": "Mở Máy Tính"
+        },
+        {
+          "level": 2,
+          "text": "Cách Tính Ước Tính"
+        },
+        {
+          "level": 2,
+          "text": "Nguồn & Xác Minh"
+        },
+        {
+          "level": 2,
+          "text": "Trang Liên Quan"
+        }
+      ]
+    },
+    {
+      "url": "/vn/codes/",
+      "title": "Mã Code Đang Hoạt Động | Garden Horizons",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Codes"
+        },
+        {
+          "level": 2,
+          "text": "Thông Tin Chính"
+        },
+        {
+          "level": 2,
+          "text": "Mã Code Garden Horizons Đang Hoạt Động"
+        },
+        {
+          "level": 3,
+          "text": "MONSTER"
+        },
+        {
+          "level": 2,
+          "text": "Mã Code Garden Horizons Đã Hết Hạn"
+        },
+        {
+          "level": 3,
+          "text": "CONSOLE"
+        },
+        {
+          "level": 3,
+          "text": "358"
+        },
+        {
+          "level": 3,
+          "text": "ADMIN"
+        },
+        {
+          "level": 3,
+          "text": "RELEASE"
+        },
+        {
+          "level": 3,
+          "text": "DAWN"
+        },
+        {
+          "level": 3,
+          "text": "THANKYOU"
+        },
+        {
+          "level": 3,
+          "text": "DAWNFRUIT"
+        },
+        {
+          "level": 3,
+          "text": "LIVE"
+        },
+        {
+          "level": 3,
+          "text": "GIFT"
+        },
+        {
+          "level": 2,
+          "text": "Mã Code Garden Horizons là gì?"
+        },
+        {
+          "level": 2,
+          "text": "Cách Đổi Mã Code"
+        },
+        {
+          "level": 3,
+          "text": "Mở Trò Chơi"
+        },
+        {
+          "level": 3,
+          "text": "Mở Codes"
+        },
+        {
+          "level": 3,
+          "text": "Nhận hoặc Kiểm Tra"
+        },
+        {
+          "level": 2,
+          "text": "Câu Hỏi Thường Gặp"
+        },
+        {
+          "level": 2,
+          "text": "Nguồn & Xác Minh"
+        },
+        {
+          "level": 2,
+          "text": "Trang Liên Quan"
+        }
+      ]
+    },
+    {
+      "url": "/vn/feedback/",
+      "title": "Phản Hồi | Garden Horizons",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Phản Hồi Trang Fan Garden Horizons"
+        },
+        {
+          "level": 2,
+          "text": "Thông Tin Chính"
+        },
+        {
+          "level": 2,
+          "text": "Bạn có thể chia sẻ gì?"
+        },
+        {
+          "level": 3,
+          "text": "Báo Lỗi"
+        },
+        {
+          "level": 3,
+          "text": "Chỉnh Sửa Dữ Liệu"
+        },
+        {
+          "level": 3,
+          "text": "Yêu Cầu Tính Năng"
+        },
+        {
+          "level": 3,
+          "text": "Phản Hồi Chung"
+        },
+        {
+          "level": 2,
+          "text": "Cách Xem Xét Chỉnh Sửa Dữ Liệu"
+        },
+        {
+          "level": 2,
+          "text": "Câu Hỏi Thường Gặp"
+        },
+        {
+          "level": 2,
+          "text": "Trang Liên Quan"
+        }
+      ]
+    },
+    {
+      "url": "/vn/mutations/",
+      "title": "Garden Horizons Mutations | Hệ Số và Điều Kiện",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Mutations"
+        },
+        {
+          "level": 2,
+          "text": "Thông Tin Chính"
+        },
+        {
+          "level": 2,
+          "text": "Hệ Số Đột Biến"
+        },
+        {
+          "level": 2,
+          "text": "Tổ Hợp & Xung Đột"
+        },
+        {
+          "level": 2,
+          "text": "Nguồn & Xác Minh"
+        },
+        {
+          "level": 2,
+          "text": "Trang Liên Quan"
+        }
+      ]
+    },
+    {
+      "url": "/vn/secrets/",
+      "title": "Bí Mật & Easter Egg | Garden Horizons",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Secrets & Easter Eggs"
+        },
+        {
+          "level": 2,
+          "text": "Thông Tin Chính"
+        },
+        {
+          "level": 3,
+          "text": "Thiết Bị IGMA Trans-Receiver"
+        },
+        {
+          "level": 3,
+          "text": "Phòng Thí Nghiệm Ẩn"
+        },
+        {
+          "level": 3,
+          "text": "Lỗi Phóng Tại Đài Phun Nước"
+        },
+        {
+          "level": 3,
+          "text": "Mã Discord Ẩn"
+        },
+        {
+          "level": 2,
+          "text": "Mẹo Săn Bí Mật"
+        },
+        {
+          "level": 2,
+          "text": "Câu Hỏi Thường Gặp"
+        },
+        {
+          "level": 2,
+          "text": "Nguồn & Xác Minh"
+        },
+        {
+          "level": 2,
+          "text": "Trang Liên Quan"
+        }
+      ]
+    },
+    {
+      "url": "/vn/stock/",
+      "title": "Kho Hàng | Garden Horizons",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Garden Horizons Live Stock"
+        },
+        {
+          "level": 2,
+          "text": "Thông Tin Chính"
+        },
+        {
+          "level": 2,
+          "text": "Luồng Trực Tiếp"
+        },
+        {
+          "level": 2,
+          "text": "Chu Kỳ Hàng Hoạt Động Thế Nào"
+        },
+        {
+          "level": 3,
+          "text": "Chu Kỳ Cửa Hàng 5 Phút"
+        },
+        {
+          "level": 3,
+          "text": "Luồng Nhúng, Không Phải API"
+        },
+        {
+          "level": 3,
+          "text": "Lập Kế Hoạch Với Dữ Liệu Thời Tiết"
+        },
+        {
+          "level": 2,
+          "text": "Ánh Xạ Thời Tiết & Đột Biến"
+        },
+        {
+          "level": 2,
+          "text": "Cách Kiểm Tra Hàng"
+        },
+        {
+          "level": 3,
+          "text": "Mở Luồng"
+        },
+        {
+          "level": 3,
+          "text": "Xác Minh Trong Game"
+        },
+        {
+          "level": 3,
+          "text": "Lên Kế Hoạch Đột Biến"
+        },
+        {
+          "level": 2,
+          "text": "Câu Hỏi Thường Gặp"
+        },
+        {
+          "level": 2,
+          "text": "Nguồn & Xác Minh"
+        },
+        {
+          "level": 2,
+          "text": "Trang Liên Quan"
+        }
+      ]
+    },
+    {
+      "url": "/vn/updates/",
+      "title": "Cập Nhật & Lộ Trình | Garden Horizons",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Updates & Roadmap"
+        },
+        {
+          "level": 2,
+          "text": "Thông Tin Chính"
+        },
+        {
+          "level": 2,
+          "text": "Bản Cập Nhật Mythical (Được Báo Cáo)"
+        },
+        {
+          "level": 2,
+          "text": "Dòng Thời Gian Cập Nhật"
+        },
+        {
+          "level": 3,
+          "text": "Bản Cập Nhật Mythical (được báo cáo)"
+        },
+        {
+          "level": 3,
+          "text": "Phát hành mã CONSOLE (được báo cáo)"
+        },
+        {
+          "level": 3,
+          "text": "Tuần ra mắt (được báo cáo)"
+        },
+        {
+          "level": 2,
+          "text": "Lộ Trình (Chưa Xác Nhận)"
+        },
+        {
+          "level": 3,
+          "text": "Mở Rộng Đại Dương"
+        },
+        {
+          "level": 3,
+          "text": "Dòng Hạt Mythical"
+        },
+        {
+          "level": 3,
+          "text": "Sự Kiện Hợp Tác"
+        },
+        {
+          "level": 3,
+          "text": "Hệ Thống Giao Dịch"
+        },
+        {
+          "level": 3,
+          "text": "Sự Kiện Theo Mùa"
+        },
+        {
+          "level": 3,
+          "text": "Tự Động Hóa Nâng Cao"
+        },
+        {
+          "level": 2,
+          "text": "Yêu Cầu Cộng Đồng"
+        },
+        {
+          "level": 3,
+          "text": "Tùy Biến Trang Trại"
+        },
+        {
+          "level": 3,
+          "text": "Trồng Trọt Hợp Tác"
+        },
+        {
+          "level": 3,
+          "text": "Động Vật & Chăn Nuôi"
+        },
+        {
+          "level": 3,
+          "text": "Tối Ưu Di Động"
+        },
+        {
+          "level": 2,
+          "text": "Lịch Sử Thay Đổi Dữ Liệu"
+        },
+        {
+          "level": 3,
+          "text": "Về Trang Này"
+        },
+        {
+          "level": 2,
+          "text": "Câu Hỏi Thường Gặp"
+        },
+        {
+          "level": 2,
+          "text": "Nguồn & Xác Minh"
+        },
+        {
+          "level": 2,
+          "text": "Trang Liên Quan"
         }
       ]
     },

@@ -130,6 +130,7 @@
 - **TASK-038 数据引用说明**：`/data/citation-policy/`（`scripts/pages/data-citation-policy.js`）：如何引用数据（Dataset/Data Point/Calculator 示例）、如何链接具体页面（canonical URL 表）、如何引用游戏版本、Verified vs Community Reported 区分与引用措辞、如何报告数据错误、如何申请数据集使用；FAQ 6 条。
 - **TASK-040 一致的站点实体描述**：`GardenHorizons.org is an independent Garden Horizons game data, calculator, and strategy resource for Roblox players.` 已统一出现在首页 `index.html` footer、About、Calculator、`/data/` 及所有生成页 footer/JSON-LD `about`；不冒充官方 Wiki/开发者/官方背书。
 - **TASK-041 About / Editorial / Data Policy**：`/about/`（`scripts/pages/about.js`）：About GardenHorizons.org、Data Verification Policy、Editorial Policy、Correction Policy、Source Policy、Game Version Policy、更新流程与 Feedback；FAQ 6 条。
+- **补充交付（英文旧页与多语言页接入）**：`/`, `/codes/`, `/updates/`, `/stock/`, `/secrets/`, `/adminabuse/`, `/feedback/` 及 `/ph/*`、`/vn/*` 全部 18 个多语言页面现由 `scripts/lib/legacy-pages.js` + `scripts/pages/legacy.js` / `localized.js` 从 `data/*.json`（含新增 `data/codes.json`、`data/sources.json` 的 `legacy-site-content`）统一生成；新增 `assets/copy-code.js` 复用复制交互，去掉手写页面里的实时库存/自动更新/未核实日期与“官方”宣称，保留 YouTube 嵌入、5 分钟计时器、Formspree 表单与 FAQ；统一输出 Direct Answer、canonical、hreflang（en/tl/vi/x-default）、本地化导航与页脚，并补充 6 项集成测试（共 31 项通过）与本地抓取监控 40/40 通过。
 
 ### Sprint 5
 

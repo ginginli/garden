@@ -3,41 +3,89 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Garden Horizons Calculator - Kalkulahin ang halaga ng iyong mga pananim, mutations, at kita. Gamitin ang aming calculator para sa pinakamataas na kita!">
-    <meta name="keywords" content="garden horizons calculator filipino, kalkulahin halaga pananim, garden horizons profit calculator pilipinas">
+    <meta name="description" content="Gabay sa Filipino para sa Garden Horizons crop value calculator: formula, data coverage, Community Reported labels, at link sa interactive na English calculator.">
     <link rel="canonical" href="https://gardenhorizons.org/ph/calculator/">
     <link rel="alternate" hreflang="en" href="https://gardenhorizons.org/calculator/">
     <link rel="alternate" hreflang="tl" href="https://gardenhorizons.org/ph/calculator/">
     <link rel="alternate" hreflang="vi" href="https://gardenhorizons.org/vn/calculator/">
     <link rel="alternate" hreflang="x-default" href="https://gardenhorizons.org/calculator/">
     <link rel="icon" type="image/png" href="/icon.png">
-    <title>Calculator ng Halaga | Garden Horizons Filipino</title>
+    <link rel="apple-touch-icon" href="/icon.png">
+    <title>Garden Horizons Calculator | Halaga at Profit</title>
     <link rel="stylesheet" href="/style.css">
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QYW046RLDK"></script>
-    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QYW046RLDK');</script>
-    <script src="https://analytics.ahrefs.com/analytics.js" data-key="qkyXit7blqJxnl5ayssTNA" async></script>
-    
-    <!-- Open Graph / Discord -->
+    <link rel="stylesheet" href="/answer-pages.css">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://gardenhorizons.org/ph/calculator/#webpage",
+      "url": "https://gardenhorizons.org/ph/calculator/",
+      "name": "Garden Horizons Calculator | Halaga at Profit",
+      "description": "Gabay sa Filipino para sa Garden Horizons crop value calculator: formula, data coverage, Community Reported labels, at link sa interactive na English calculator.",
+      "isPartOf": {
+        "@id": "https://gardenhorizons.org/#website"
+      },
+      "inLanguage": "tl"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Available ba ang calculator sa Filipino o Vietnamese?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wala pa. Nasa English page ang interactive tool; ipinapaliwanag ng page na ito ang formula sa lokal na wika."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Beripikado ba ang mga value sa calculator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hindi. Community Reported na legacy values ang mga ito hanggang may naitalang in-game test."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://gardenhorizons.org/ph/calculator/">
-    <meta property="og:title" content="Calculator ng Halaga | Garden Horizons Filipino">
-    <meta property="og:description" content="Garden Horizons Calculator - Kalkulahin ang halaga ng iyong mga pananim, mutations, at kita. Gamitin ang aming calculator para sa pinakamataas na kita!">
+    <meta property="og:title" content="Garden Horizons Calculator | Halaga at Profit">
+    <meta property="og:description" content="Gabay sa Filipino para sa Garden Horizons crop value calculator: formula, data coverage, Community Reported labels, at link sa interactive na English calculator.">
     <meta property="og:image" content="https://gardenhorizons.org/hero.webp">
-    <meta property="og:site_name" content="Garden Horizons">
+    <meta property="og:site_name" content="GardenHorizons.org">
     <meta property="og:locale" content="fil_PH">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Calculator ng Halaga | Garden Horizons Filipino">
-    <meta name="twitter:description" content="Garden Horizons Calculator - Kalkulahin ang halaga ng iyong mga pananim, mutations, at kita.">
+    <meta name="twitter:title" content="Garden Horizons Calculator | Halaga at Profit">
+    <meta name="twitter:description" content="Gabay sa Filipino para sa Garden Horizons crop value calculator: formula, data coverage, Community Reported labels, at link sa interactive na English calculator.">
     <meta name="twitter:image" content="https://gardenhorizons.org/hero.webp">
-    <!-- Google AdSense -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7293351660638119"
-         crossorigin="anonymous"></script>
+
+    <!-- Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QYW046RLDK"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-QYW046RLDK');
+    </script>
+    <script src="https://analytics.ahrefs.com/analytics.js" data-key="qkyXit7blqJxnl5ayssTNA" async></script>
 </head>
 <body>
     <header class="header">
         <div class="container header-inner">
-            <a href="/ph/" class="logo"><span class="text-green">Garden</span> <span class="text-orange">Horizons</span></a>
-            <nav class="nav-menu" aria-label="Main navigation">
+            <a href="/ph/" class="logo">
+                <span class="text-green">Garden</span> <span class="text-orange">Horizons</span>
+            </a>
+            <nav class="nav-menu" id="navMenu" aria-label="Pangunahing nabigasyon">
                 <a href="/ph/">Home</a>
                 <a href="/ph/stock/">Live Stock</a>
                 <a href="/ph/calculator/">Calculator</a>
@@ -53,10 +101,10 @@
                     <svg class="nav-search-icon" viewBox="0 0 24 24" width="18" height="18">
                         <path fill="currentColor" d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
                     </svg>
-                    <input type="text" class="nav-search-input" id="navSearchInput" placeholder="Search pages..." autocomplete="off">
+                    <input type="text" class="nav-search-input" id="navSearchInput" placeholder="Maghanap ng pahina..." autocomplete="off">
                     <kbd class="nav-search-kbd">Ctrl+K</kbd>
                 </div>
-                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <button class="menu-toggle" id="menuToggle" aria-label="Buksan/saralin ang menu">
                     <span></span>
                     <span></span>
                     <span></span>
@@ -64,41 +112,163 @@
             </div>
         </div>
     </header>
-    <div class="lang-selector" id="langSelector">
-        <a href="/calculator/" style="padding: 8px 14px; background: rgba(248,245,238,0.92); color: #2d5541; border-radius: 20px; text-decoration: none; font-weight: 700; font-size: 0.85rem; border: 2px solid rgba(132,192,97,0.4);">🇺🇸 EN</a>
-        <a href="/ph/calculator/" style="padding: 8px 14px; background: rgba(132,192,97,0.3); color: #2d5541; border-radius: 20px; text-decoration: none; font-weight: 700; font-size: 0.85rem; border: 2px solid rgba(132,192,97,0.6);">🇵🇭 FIL</a>
-        <a href="/vn/calculator/" style="padding: 8px 14px; background: rgba(248,245,238,0.92); color: #2d5541; border-radius: 20px; text-decoration: none; font-weight: 700; font-size: 0.85rem; border: 2px solid rgba(132,192,97,0.4);">🇻🇳 VN</a>
-    </div>
-    <main style="padding-top: 100px; min-height: 80vh;">
-        <div class="container" style="text-align: center; padding: 80px 24px;">
-            <div style="background: rgba(248,245,238,0.92); border-radius: 20px; padding: 48px; max-width: 600px; margin: 0 auto; border: 2px solid rgba(220,210,195,0.5);">
-                <div style="font-size: 4rem; margin-bottom: 24px;">💰</div>
-                <h1 style="color: #2d5541; font-size: 2rem; margin-bottom: 16px;">Calculator ng Halaga</h1>
-                <p style="color: #666; font-size: 1.1rem; margin-bottom: 32px;">Ang aming calculator ay available sa English. I-click ang button sa ibaba para gamitin ito!</p>
-                <a href="/calculator/" class="btn btn-primary btn-large">Buksan ang Calculator →</a>
-                <p style="margin-top: 24px; color: #999; font-size: 0.9rem;">Ang calculator ay gumagamit ng mga numero kaya madaling gamitin kahit sa anong wika.</p>
-            </div>
-        </div>
-    </main>
 
-    <!-- SEO Text Section for Long Tail Keywords -->
-    <section class="section pt-0 pb-xl seo-text-section">
+<main>
+    <section class="hero-section answer-hero">
+      <div class="container">
+        <div class="hero-content answer-hero-content">
+          <div class="hero-text">
+            <span class="badge">Community Reported na Data</span>
+            <h1>Garden Horizons <span class="text-green">Calculator</span></h1>
+            <p>Nasa English page ang interactive tool. Ipinapaliwanag ng page na ito ang formula at status ng data sa Filipino.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+<section class="direct-answer" id="direct-answer" aria-label="Direktang Sagot">
         <div class="container">
-            <h2 class="seo-text-title">Garden Horizons Calculator - Gabay sa Halaga ng Pananim</h2>
-            <div class="seo-text-content">
-                <p>Gamitin ang aming libreng <strong>Garden Horizons Calculator</strong> para makalkula ang eksaktong halaga ng pananim, mutation multipliers, at ROI. Ang aming calculator ay gumagamit ng <strong>opisyal na Wiki formulas</strong> para sa mga 26 na halaman kasama ang Tomato, Carrot, Corn, Banana, at higit pa.</p>
-                <p>Kalkulahin ang iyong <strong>Garden Horizons profit</strong> gamit ang iba't ibang mutation combinations tulad ng <strong>FOGGY</strong> (1.2x), <strong>FLOODED</strong> (1.8x), <strong>CHILLED</strong> (1.5x), at <strong>SHOCKED</strong> (2x) multipliers.</p>
-                <p><strong>Popular na paghahanap:</strong> Garden Horizons calculator, crop value calculator, mutation calculator, ROI calculator, paano kalkulahin ang halaga ng pananim.</p>
-            </div>
+            <p class="direct-answer-label">Direktang Sagot</p>
+            <p>Ang interactive na Garden Horizons calculator ay nasa English na pahina (/calculator/). Ang estimated value ay base value × growth stage multiplier × mutation multiplier; lahat ng numeric values ay Community Reported muna hanggang may naitalang in-game test. Gamitin ang calculator bilang estimate, hindi opisyal na presyo.</p>
         </div>
     </section>
 
-    <footer class="footer"><div class="container"><div class="footer-content">
-        <p>&copy; 2026 Garden Horizons Fan Site.</p>
-        <p class="disclaimer">Hindi opisyal na fan site. Hindi kami kaanib ng Roblox Corporation.</p>
-    </div></div></footer>
+    <section class="answer-section">
+      <div class="container">
+        <div class="section-header"><h2>Mahahalagang Katotohanan</h2></div>
+        <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Formula</th><td>Base value × growth stage × mutation multiplier</td></tr>
+                <tr><th scope="row">Halaman</th><td>26</td></tr>
+                <tr><th scope="row">Mutations</th><td>17</td></tr>
+                <tr><th scope="row">Beripikadong Value</th><td>0</td></tr>
+                <tr><th scope="row">Bersyon ng Laro</th><td>Hindi naitala</td></tr>
+                <tr><th scope="row">Status ng Data</th><td><span class="status-badge status-community_reported">Community Reported</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="answer-section">
+      <div class="container">
+        <div class="section-header"><h2>Buksan ang Calculator</h2></div>
+        <p>Ang interactive calculator ay English lang muna sa ngayon.</p>
+        <p style="margin-top: 16px;"><a class="btn btn-primary btn-large" href="/calculator/">Buksan ang English Calculator</a> <a class="btn btn-secondary btn-large" href="/ph/mutations/">Tingnan ang Mutations</a></p>
+      </div>
+    </section>
+
+    <section class="what-is-section">
+      <div class="container">
+        <div class="section-header"><h2>Paano Gumagana ang Estimate</h2></div>
+        <div class="what-is-content">
+          <p>Ginagamit ng calculator ang base value ng crop, pinaparami sa napiling ripeness stage, at pagkatapos ay inilalapat ang isa o higit pang mutation multiplier. Pinagsasama-sama ng lumang stacking calculation ang mutation multipliers; may label na Conflicting ang rule na iyon dahil hindi magkasundo ang community sources.</p>
+          <p>Tingnan ang <a href="/guides/mutation-stacking/">Gabay sa Mutation Stacking</a> at <a href="/plants/">Database ng Halaman</a>.</p>
+        </div>
+      </div>
+    </section>
+<section id="verification" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Mga Pinagmulan at Beripikasyon</h2></div>
+            <div class="table-scroll">
+            <table class="data-table key-facts-table">
+                <tbody>
+                <tr><th scope="row">Bersyon ng Laro</th><td>Hindi naitala</td></tr>
+                <tr><th scope="row">Huling Beripikado</th><td>Hindi naitala</td></tr>
+                <tr><th scope="row">Paraan ng Pagsubok</th><td>Wala pang naitalang in-game na paraan ng pagsubok para sa pahinang ito. Ang mga value at status ay mula sa community-reported na lumang content.</td></tr>
+                <tr><th scope="row">Uri ng Pinagmulan</th><td><a href="https://garden-horizons.fandom.com/wiki/" target="_blank" rel="noopener">Garden Horizons Wiki (Fandom)</a> <span class="source-type">(Community Report)</span></td></tr>
+                <tr><th scope="row">Ebidensya</th><td>Wala pang naitalang ebidensya ng in-game test. Tingnan ang verification records para sa nakatakdang pagsubok.</td></tr>
+                <tr><th scope="row">Kilalang Pagbubukod</th><td>Sinabi ng lumang localized page na gumagamit ang calculator ng official Wiki formulas. Ginagamit ng kasalukuyang English calculator ang community-reported na legacy values mula sa Fandom Wiki at may label na Community Reported.</td></tr>
+                <tr><th scope="row">Status ng Data</th><td>Community Reported</td></tr>
+                </tbody>
+            </table>
+        </div>
+        </div>
+    </section>
+<section id="related" class="answer-section">
+        <div class="container">
+            <div class="section-header"><h2>Mga Kaugnay na Pahina</h2></div>
+            <div class="related-grid">
+            <a class="related-card" href="/ph/calculator/">
+                <strong>Interactive Calculator</strong>
+                <span>Buksan ang English calculator</span>
+            </a>
+            <a class="related-card" href="/ph/mutations/">
+                <strong>Database ng Mutations</strong>
+                <span>Multipliers at triggers</span>
+            </a>
+            <a class="related-card" href="/plants/">
+                <strong>Database ng Halaman</strong>
+                <span>Base values at seed costs</span>
+            </a>
+            <a class="related-card" href="/data/verification/">
+                <strong>Status ng Beripikasyon</strong>
+                <span>Test queue at labels</span>
+            </a>
+            </div>
+        </div>
+    </section>
+  </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-entity">
+                <p>Ang GardenHorizons.org ay independiyenteng Garden Horizons game data, calculator, at strategy resource para sa mga Roblox players.</p>
+            </div>
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>Mga Pangunahing Pahina</h4>
+                    <div class="footer-links">
+                    <a href="/ph/calculator/">Calculator ng Halaga</a>
+                    <a href="/plants/">Database ng Halaman</a>
+                    <a href="/ph/mutations/">Database ng Mutations</a>
+                    <a href="/best-crops/">Pinakamahusay na Pananim</a>
+                    <a href="/ph/codes/">Mga Aktibong Code</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Mga Gabay at Ranggo</h4>
+                    <div class="footer-links">
+                    <a href="/best-crops-for-profit/">Ranggo ng Kita</a>
+                    <a href="/guides/make-money-fast/">Gabay sa Pagkita</a>
+                    <a href="/guides/mutation-stacking/">Gabay sa Mutation Stacking</a>
+                    <a href="/weather/">Database ng Panahon</a>
+                    <a href="/seeds/">Database ng Buto</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Data at Beripikasyon</h4>
+                    <div class="footer-links">
+                    <a href="/data/">Dataset ng Data ng Laro</a>
+                    <a href="/data/changelog/">Changelog ng Data</a>
+                    <a href="/data/testing/">Ebidensya ng Pagsubok</a>
+                    <a href="/data/verification/">Status ng Beripikasyon</a>
+                    <a href="/data/citation-policy/">Patakaran sa Pagsipi</a>
+                    <a href="/about/">Tungkol at Mga Patakaran</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 GardenHorizons.org. Lahat ng karapatan ay nakalaan.</p>
+                <p class="disclaimer">Hindi opisyal na fan site ang pahinang ito para sa Garden Horizons. Hindi kami kaanib, inendorso, o sponsor ng Roblox Corporation. &quot;Roblox&quot; ay rehistradong trademark ng Roblox Corporation.</p>
+            </div>
+        </div>
+    </footer>
+    <div class="lang-selector" id="langSelector" aria-label="Pumili ng wika">
+        <button class="lang-selector-btn" id="langSelectorBtn">
+            <span class="lang-current-flag">🇵🇭</span>
+            <span class="lang-current-text">FIL</span>
+            <span class="lang-arrow">▾</span>
+        </button>
+        <div class="lang-dropdown" id="langDropdown">
+            <a href="/calculator/" class="lang-option" data-lang="en">🇺🇸 English</a>
+            <a href="/ph/calculator/" class="lang-option active" data-lang="fil">🇵🇭 Filipino</a>
+            <a href="/vn/calculator/" class="lang-option" data-lang="vi">🇻🇳 Tiếng Việt</a>
+        </div>
+    </div>
     <script src="/main.js"></script>
     <script src="/search.js"></script>
     <script src="/highlight.js"></script>
+
 </body>
 </html>

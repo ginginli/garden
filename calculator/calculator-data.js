@@ -55,6 +55,14 @@ window.GH_DATA = {
       "url": null,
       "retrieved_at": null,
       "notes": "A second independent source or test confirming an existing value."
+    },
+    {
+      "id": "legacy-site-content",
+      "name": "GardenHorizons.org legacy page archive",
+      "type": "community_report",
+      "url": null,
+      "retrieved_at": null,
+      "notes": "Text carried over from the pre-migration hand-written pages on this site. It records what the legacy pages claimed and is not an independent or in-game verification."
     }
   ],
   "plants": [
@@ -1868,6 +1876,182 @@ window.GH_DATA = {
         "/mutations/",
         "/data/changelog/"
       ]
+    }
+  ],
+  "codes": [
+    {
+      "id": "monster",
+      "code": "MONSTER",
+      "status": "active",
+      "reward": "5× Royal Seed Pack",
+      "description": "Get 5 Royal Seed Packs",
+      "added_date": "2026-03-14",
+      "expired_date": null,
+      "expired_label": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "legacy-site-content"
+      ],
+      "notes": [
+        "Active status is carried over from the legacy Codes page. It has not been re-checked in-game and may have expired."
+      ]
+    },
+    {
+      "id": "console",
+      "code": "CONSOLE",
+      "status": "expired",
+      "reward": "2× Royal Seed Pack, 2,500 Shillings",
+      "description": null,
+      "added_date": null,
+      "expired_date": null,
+      "expired_label": "March 2026",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "legacy-site-content"
+      ],
+      "notes": []
+    },
+    {
+      "id": "358",
+      "code": "358",
+      "status": "expired",
+      "reward": "10,000 Shillings",
+      "description": null,
+      "added_date": null,
+      "expired_date": null,
+      "expired_label": "March 2026",
+      "verification_status": "conflicting",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "legacy-site-content"
+      ],
+      "notes": [
+        "The legacy Secrets page reported 2,000 Shillings for code 358, while the legacy Codes page reported 10,000 Shillings. The reward is conflicting."
+      ]
+    },
+    {
+      "id": "admin",
+      "code": "ADMIN",
+      "status": "expired",
+      "reward": "15,000 Shillings",
+      "description": null,
+      "added_date": null,
+      "expired_date": null,
+      "expired_label": "March 2026",
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "legacy-site-content"
+      ],
+      "notes": []
+    },
+    {
+      "id": "release",
+      "code": "RELEASE",
+      "status": "expired",
+      "reward": "600 Shillings",
+      "description": "15× Carrot Seeds, 3× Corn Seeds",
+      "added_date": null,
+      "expired_date": "2026-03-03",
+      "expired_label": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "legacy-site-content"
+      ],
+      "notes": []
+    },
+    {
+      "id": "dawn",
+      "code": "DAWN",
+      "status": "expired",
+      "reward": "1× Dawnfruit Seed",
+      "description": "Required joining Dawn Digital Roblox Group",
+      "added_date": null,
+      "expired_date": "2026-03-03",
+      "expired_label": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "legacy-site-content"
+      ],
+      "notes": []
+    },
+    {
+      "id": "thankyou",
+      "code": "THANKYOU",
+      "status": "expired",
+      "reward": "Premium Seed Packs",
+      "description": "1× Premium Dawn Pack, 2× Dawn Packs, 1× Super Sprinkler",
+      "added_date": null,
+      "expired_date": "2026-03-03",
+      "expired_label": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "legacy-site-content"
+      ],
+      "notes": []
+    },
+    {
+      "id": "dawnfruit",
+      "code": "DAWNFRUIT",
+      "status": "expired",
+      "reward": "1× Dawnfruit Seed",
+      "description": "Required joining Dawn Digital Roblox Group",
+      "added_date": null,
+      "expired_date": "2026-03-03",
+      "expired_label": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "legacy-site-content"
+      ],
+      "notes": []
+    },
+    {
+      "id": "live",
+      "code": "LIVE",
+      "status": "expired",
+      "reward": "1× Dawnblossom Seed",
+      "description": "Special event reward",
+      "added_date": null,
+      "expired_date": "2026-02-22",
+      "expired_label": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "legacy-site-content"
+      ],
+      "notes": []
+    },
+    {
+      "id": "gift",
+      "code": "GIFT",
+      "status": "expired",
+      "reward": "Sprinkler Bundle",
+      "description": "1× Cabbage Seed, 3× Sprinklers (Super, Turbo, Basic)",
+      "added_date": null,
+      "expired_date": "2026-02-28",
+      "expired_label": null,
+      "verification_status": "community_reported",
+      "last_verified": null,
+      "game_version": null,
+      "source_ids": [
+        "legacy-site-content"
+      ],
+      "notes": []
     }
   ]
 };
